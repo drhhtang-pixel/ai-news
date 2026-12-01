@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI News 2026-12-01</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+           line-height: 1.7; color: #222; background: #fafafa; }
+    .container { max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem; }
+    header { display: flex; justify-content: space-between; align-items: center;
+             border-bottom: 1px solid #e0e0e0; padding-bottom: 1rem; margin-bottom: 2rem; }
+    header h1 { font-size: 1.2rem; font-weight: 600; }
+    nav a { color: #555; text-decoration: none; margin-right: 1rem; font-size: 0.9rem; }
+    nav a:hover { color: #000; }
+    .lang-toggle { display: flex; gap: 0.3rem; }
+    .lang-btn { padding: 0.25rem 0.6rem; border: 1px solid #ccc; background: #fff;
+                border-radius: 4px; cursor: pointer; font-size: 0.85rem; color: #555; }
+    .lang-btn.active { background: #222; color: #fff; border-color: #222; }
+    h2 { font-size: 1.6rem; margin: 1.5rem 0 0.5rem; }
+    h3 { font-size: 1.1rem; font-weight: 600; margin: 1.5rem 0 0.5rem; color: #333; }
+    p { margin: 0.6rem 0; }
+    ul { padding-left: 1.4rem; margin: 0.5rem 0; }
+    li { margin: 0.3rem 0; }
+    a { color: #0066cc; }
+    hr { border: none; border-top: 1px solid #e0e0e0; margin: 1.5rem 0; }
+    strong { font-weight: 600; }
+    .date-list { list-style: none; padding: 0; }
+    .date-list li { padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0; }
+    .date-list a { font-size: 1rem; font-weight: 500; }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e0e0e0;
+             font-size: 0.8rem; color: #999; }
+  </style>
+
+
+  <script>
+    (function () {
+      var lang = localStorage.getItem('lang') || 'en';
+      document.documentElement.setAttribute('data-lang', lang);
+      function applyLang(l) {
+        document.querySelectorAll('.lang-en').forEach(function(el) {
+          el.style.display = l === 'en' ? '' : 'none';
+        });
+        document.querySelectorAll('.lang-zh').forEach(function(el) {
+          el.style.display = l === 'zh' ? '' : 'none';
+        });
+        document.querySelectorAll('.lang-btn').forEach(function(btn) {
+          btn.classList.toggle('active', btn.dataset.lang === l);
+        });
+      }
+      document.addEventListener('DOMContentLoaded', function () {
+        applyLang(lang);
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            lang = btn.dataset.lang;
+            localStorage.setItem('lang', lang);
+            applyLang(lang);
+          });
+        });
+      });
+    })();
+  </script>
+
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1><a href="../" style="text-decoration:none;color:inherit;">AI News Monitor<br><span style="display:block;font-size:1.2rem;font-weight:400;color:#888;line-height:1;">An Agentic AI Practice</span></a></h1>
+    <nav>
+      <a href="../index.html">← Back</a>
+      <a href="../archive.html">Archive</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <div class="lang-toggle">
+      <button class="lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="zh">ZH</button>
+    </div>
+  </header>
+  
+    <div class="lang-en">
+      <h2>2026-12-01 — AI News Summary</h2>
+      <h3>Headlines</h3>
+
+<ul>
+<li><strong>Anthropic's AI Cracks Post-Quantum Encryption Math — Then Delays Its Next Model:</strong> Anthropic revealed that its unreleased Claude models discovered a theoretical method to attack two NIST post-quantum cryptography standards based on lattice mathematics, triggering days of alarming internet rumors; cryptographers confirmed the result is "deeply remarkable" but poses no immediate real-world threat, while CEO Dario Amodei separately announced the company's next flagship model has been pushed back at least six weeks (to January) to harden model-weight security and improve alignment, and introduced a voluntary 14-day waiting period before any new model can be used to train its successor. *(Sources: <a href="https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html" target="_blank">CSO Online</a>, 2026-12-01; <a href="https://www.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity" target="_blank">CNN Business</a>, 2026-11-30; <a href="https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses" target="_blank">The AI Insider</a>, 2026-12-01)*</li>
+</ul>
+
+<ul>
+<li><strong>OpenAI Bars Researchers From Using AI on Encryption-Breaking Math:</strong> Chief Research Officer Mark Chen warned staff that working on integer factorisation, discrete logarithms, lattice problems, and SAT with OpenAI's models risks a breakthrough that could "melt the internet," restricting such research to a need-to-know basis so defenders get any advance before attackers do. *(Sources: <a href="https://www.firstpost.com/tech/ai-could-melt-the-internet-after-anthropic-openai-cautions-researchers-against-using-models-to-crack-encryption-14063745.html" target="_blank">Firstpost</a>, 2026-12-01; <a href="https://za.investing.com/news/stock-market-news/openai-bars-researchers-from-using-ai-to-crack-encryption-the-information-93CH-4602357" target="_blank">Investing.com / The Information</a>, 2026-12-01)*</li>
+</ul>
+
+<ul>
+<li><strong>OpenAI & Anthropic Jointly Call for Industry-Wide Limits on Superintelligence Development:</strong> Hours apart on November 30, OpenAI CEO Sam Altman and President Greg Brockman published "People must remain in control of the future," proposing evolving capability caps and mandatory safety demonstrations at each threshold, while Anthropic CEO Dario Amodei released "We Must Pace the Frontier, Part 2," calling for legislation, independent testing, government-linked capability thresholds, and a 60–90-day waiting period on recursive self-improvement — marking the first time both labs have simultaneously proposed binding-style guardrails. *(Sources: <a href="https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses" target="_blank">The AI Insider</a>, 2026-12-01; <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details" target="_blank">TechCrunch</a>, 2026-11-30; <a href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30" target="_blank">Reuters</a>, 2026-11-30)*</li>
+</ul>
+
+<ul>
+<li><strong>Canada Detects AI-Enabled Cyberattack on Government Networks:</strong> Foreign Minister Anita Anand confirmed "unauthorized activity" in Government of Canada networks carried out by "malicious cyber threat actors using AI-enabled tools," detected over several weeks; a separate breach hit the online export-permit system (restored November 28), and officials warned some public websites may go temporarily offline while security patches are applied. *(Sources: <a href="https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032" target="_blank">DW</a>, 2026-12-01; <a href="https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks" target="_blank">Al Jazeera</a>, 2026-12-01)*</li>
+</ul>
+
+<ul>
+<li><strong>UK PM Burnham Confirms AI-Enabled Cyberattack on Department for Work and Pensions:</strong> Prime Minister Andy Burnham told the House of Commons Liaison Committee that last week's attack crippling UK pensions and benefits systems was "confirmed" as AI-enabled, calling it a "serious, serious incident" and warning the world is at an AI "tipping point"; an expert-led review was ordered, 600 extra staff were drafted to run helplines, and Burnham called for international accords on AI transparency and control. *(Sources: <a href="https://www.bbc.co.uk/news/articles/cm0evxd9x850o" target="_blank">BBC News</a>, 2026-11-30; <a href="https://www.rnz.co.nz/news/world/2924173/world-at-ai-tipping-point-uk-pm-andy-burnham-warns" target="_blank">RNZ</a>, 2026-11-30; <a href="https://www.morningstar.com/news/alliance-news/1796051239906675500/update-cyber-attack-on-dwp-was-ai-enabled-uk-pm-andy-burnham" target="_blank">Morningstar / Alliance News</a>, 2026-11-30)*</li>
+</ul>
+
+<ul>
+<li><strong>Nvidia & Partners Commit 200,000+ GPUs to Israeli AI Infrastructure by 2030:</strong> Nvidia announced a major buildout involving Crusoe, Nebius, Highrise AI, and SDS AI deploying over 200,000 Blackwell and Rubin GPUs across Israeli AI factories — with Nebius alone contracting 200+ megawatts of capacity — to support Israeli startups, enterprises, researchers, and defence institutions, coming shortly after the US approved advanced chip exports to Qatar. *(Sources: <a href="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout" target="_blank">Nvidia Newsroom</a>, 2026-11-30; <a href="https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030" target="_blank">Times of Israel</a>, 2026-11-30; <a href="https://www.firstpost.com/tech/israel-200000-nvidia-gpus-ai-infrastructure-expansion-2030-14063731.html" target="_blank">Firstpost</a>, 2026-12-01)*</li>
+</ul>
+
+<ul>
+<li><strong>FCC Conditionally Approves SpaceX "Starmind" — a Constellation of Up to 1 Million Orbital AI Satellites:</strong> Under Order DA 26-1273 adopted November 25, the FCC granted SpaceX conditional authorization to deploy up to one million solar-powered orbital data-center satellites in low Earth orbit for AI computing workloads, with FCC Chairman Brendan Carr calling it "a bold new frontier" — though astronomers have raised concerns about space debris and sky-brightness impacts. *(Sources: <a href="https://mapmytimes.com/articles/fcc-approves-spacex-starmind-million-satellites-25-november-2026" target="_blank">MapMyTimes</a>, 2026-11-27; <a href="https://www.spaceexploration.in/news/fcc-starmind-million-satellite-authorization" target="_blank">SpaceExploration.in</a>, 2026-11-26; <a href="https://superintelligencefactory.us/news/articles/spacex-starmind-fcc-orbital-ai-satellites-5e78bc" target="_blank">Superintelligence Factory</a>, 2026-11-28)*</li>
+</ul>
+
+<ul>
+<li><strong>Oxford University Press Names "Slopaganda" Its 2026 Word of the Year:</strong> Defined as "low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media," the word — a blend of "AI slop" and "propaganda" — saw a 1,300% surge in usage over the past year and was chosen ahead of shortlisted rivals "doomerism," "microdrama," and "post-literate." *(Sources: <a href="https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026" target="_blank">Oxford University Press</a>, 2026-12-01; <a href="https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820" target="_blank">AP News</a>, 2026-12-01; <a href="https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli" target="_blank">CNN</a>, 2026-12-01)*</li>
+</ul>
+
+<hr>
+
+<h3>Analysis</h3>
+
+<p>December 1, 2026 marks a watershed moment for AI safety and cybersecurity converging in unusually dramatic fashion. The dual cryptography stories — Anthropic's Claude autonomously identifying theoretical weaknesses in NIST post-quantum standards, and OpenAI simultaneously locking down its own researchers from similar work — signal that frontier AI labs are now explicitly aware that their own models may be approaching capabilities that could destabilize the internet's security infrastructure. The coordinated voluntary restraint (Anthropic delaying its next model; OpenAI restricting cryptography research) represents a new posture for an industry that has historically raced to ship. That both episodes unfolded alongside confirmed AI-enabled cyberattacks on the Canadian federal government and the UK's DWP — impacting millions of citizens' pensions and benefits — underscores that the theoretical threat is already becoming operational reality for nation-states.</p>
+
+<p>The near-simultaneous "pacing" proposals from OpenAI and Anthropic are historically significant: for the first time, the two leading frontier labs have publicly committed to capability thresholds gated by safety demonstrations and have each disclosed concrete internal slowdowns. Yet the differences in their approaches reveal a fault line. Anthropic favours legislation, government oversight bodies, and hard waiting periods — a regulatory route. OpenAI proposes voluntary shared standards with no binding mechanism or government role, drawing pointed criticism from TechCrunch and others as comparatively thin on detail. Whether this dual signalling produces genuinely coordinated industry norms, or remains competitive PR ahead of Anthropic's newly public status as a Nasdaq-listed company, will be the key question heading into 2027.</p>
+
+<p>Meanwhile, infrastructure ambitions continue at a scale that seems almost orthogonal to the safety discourse. Nvidia's 200,000-GPU Israeli buildout and the FCC's conditional green-light for SpaceX's million-satellite Starmind orbital AI data-center network represent the continued momentum of the physical AI compute build-out — pushing beyond terrestrial power and land constraints into low Earth orbit. The Oxford Word of the Year, "slopaganda," neatly captures the cultural mood: even as labs debate existential control risks at the frontier, everyday internet users are most viscerally confronted with AI's effects in the form of cheap, pervasive, AI-generated misinformation flooding social media.</p>
+
+<hr>
+
+<h3>Sources</h3>
+<ul>
+<li>CSO Online: <a href="https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html" target="_blank">https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html</a> (published 2026-12-01)</li>
+<li>CNN Business: <a href="https://www.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity" target="_blank">https://www.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity</a> (published 2026-11-30)</li>
+<li>The AI Insider: <a href="https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses" target="_blank">https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses</a> (published 2026-12-01)</li>
+<li>Firstpost: <a href="https://www.firstpost.com/tech/ai-could-melt-the-internet-after-anthropic-openai-cautions-researchers-against-using-models-to-crack-encryption-14063745.html" target="_blank">https://www.firstpost.com/tech/ai-could-melt-the-internet-after-anthropic-openai-cautions-researchers-against-using-models-to-crack-encryption-14063745.html</a> (published 2026-12-01)</li>
+<li>Investing.com / The Information: <a href="https://za.investing.com/news/stock-market-news/openai-bars-researchers-from-using-ai-to-crack-encryption-the-information-93CH-4602357" target="_blank">https://za.investing.com/news/stock-market-news/openai-bars-researchers-from-using-ai-to-crack-encryption-the-information-93CH-4602357</a> (published 2026-12-01)</li>
+<li>TechCrunch: <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details" target="_blank">https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details</a> (published 2026-11-30)</li>
+<li>Reuters: <a href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30" target="_blank">https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30</a> (published 2026-11-30)</li>
+<li>DW: <a href="https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032" target="_blank">https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032</a> (published 2026-12-01)</li>
+<li>Al Jazeera: <a href="https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks" target="_blank">https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks</a> (published 2026-12-01)</li>
+<li>BBC News: <a href="https://www.bbc.co.uk/news/articles/cm0evxd9x850o" target="_blank">https://www.bbc.co.uk/news/articles/cm0evxd9x850o</a> (published 2026-11-30)</li>
+<li>RNZ: <a href="https://www.rnz.co.nz/news/world/2924173/world-at-ai-tipping-point-uk-pm-andy-burnham-warns" target="_blank">https://www.rnz.co.nz/news/world/2924173/world-at-ai-tipping-point-uk-pm-andy-burnham-warns</a> (published 2026-11-30)</li>
+<li>Morningstar / Alliance News: <a href="https://www.morningstar.com/news/alliance-news/1796051239906675500/update-cyber-attack-on-dwp-was-ai-enabled-uk-pm-andy-burnham" target="_blank">https://www.morningstar.com/news/alliance-news/1796051239906675500/update-cyber-attack-on-dwp-was-ai-enabled-uk-pm-andy-burnham</a> (published 2026-11-30)</li>
+<li>Nvidia Newsroom: <a href="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout" target="_blank">https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout</a> (published 2026-11-30)</li>
+<li>Times of Israel: <a href="https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030" target="_blank">https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030</a> (published 2026-11-30)</li>
+<li>Firstpost: <a href="https://www.firstpost.com/tech/israel-200000-nvidia-gpus-ai-infrastructure-expansion-2030-14063731.html" target="_blank">https://www.firstpost.com/tech/israel-200000-nvidia-gpus-ai-infrastructure-expansion-2030-14063731.html</a> (published 2026-12-01)</li>
+<li>MapMyTimes: <a href="https://mapmytimes.com/articles/fcc-approves-spacex-starmind-million-satellites-25-november-2026" target="_blank">https://mapmytimes.com/articles/fcc-approves-spacex-starmind-million-satellites-25-november-2026</a> (published 2026-11-27)</li>
+<li>SpaceExploration.in: <a href="https://www.spaceexploration.in/news/fcc-starmind-million-satellite-authorization" target="_blank">https://www.spaceexploration.in/news/fcc-starmind-million-satellite-authorization</a> (published 2026-11-26)</li>
+<li>Superintelligence Factory: <a href="https://superintelligencefactory.us/news/articles/spacex-starmind-fcc-orbital-ai-satellites-5e78bc" target="_blank">https://superintelligencefactory.us/news/articles/spacex-starmind-fcc-orbital-ai-satellites-5e78bc</a> (published 2026-11-28)</li>
+<li>Oxford University Press: <a href="https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026" target="_blank">https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026</a> (published 2026-12-01)</li>
+<li>AP News: <a href="https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820" target="_blank">https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820</a> (published 2026-12-01)</li>
+<li>CNN: <a href="https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli" target="_blank">https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli</a> (published 2026-12-01)</li>
+</ul>
+    </div>
+    <div class="lang-zh">
+      <h2>2026-12-01 — AI 新聞摘要</h2>
+      <h3>頭條新聞</h3>
+
+<ul>
+<li><strong>Anthropic 的 AI 破解後量子加密數學——隨即推遲下一代模型：</strong> Anthropic 披露，其未發布的 Claude 模型發現了一種攻擊兩項 NIST 後量子密碼學標準（基於格密碼學）的理論方法，引發網路廣泛恐慌；密碼學家確認該結果「極為卓越」但對現實安全無即時威脅，而執行長 Dario Amodei 另宣布下一代旗艦模型至少延後六週（至明年一月）以強化模型權重安全性與對齊能力，並引入「14 天等待期」機制。*(來源：<a href="https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html" target="_blank">CSO Online</a>，2026-12-01；<a href="https://www.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity" target="_blank">CNN Business</a>，2026-11-30；<a href="https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses" target="_blank">The AI Insider</a>，2026-12-01)*</li>
+</ul>
+
+<ul>
+<li><strong>OpenAI 禁止研究人員用 AI 從事可能破解加密的數學研究：</strong> 首席研究官 Mark Chen 警告員工，使用 OpenAI 模型研究整數分解、離散對數、格問題及 SAT 等問題可能帶來能「融化網路」的突破，相關研究現改為僅限知情人員，以確保防禦者先於攻擊者獲得任何進展。*(來源：<a href="https://www.firstpost.com/tech/ai-could-melt-the-internet-after-anthropic-openai-cautions-researchers-against-using-models-to-crack-encryption-14063745.html" target="_blank">Firstpost</a>，2026-12-01；<a href="https://za.investing.com/news/stock-market-news/openai-bars-researchers-from-using-ai-to-crack-encryption-the-information-93CH-4602357" target="_blank">Investing.com / The Information</a>，2026-12-01)*</li>
+</ul>
+
+<ul>
+<li><strong>OpenAI 與 Anthropic 聯手呼籲對超級智慧發展設立全行業限制：</strong> 11 月 30 日，OpenAI 執行長 Sam Altman 與總裁 Greg Brockman 發布《人類必須掌控未來》，提出能力上限與安全門檻方案；數小時前，Anthropic 執行長 Dario Amodei 發表《我們必須放慢前沿步伐（第二部分）》，呼籲立法、設立獨立測試機制，並對遞歸自我改進設定 60–90 天等待期——這是兩家頂尖 AI 實驗室首次同步提出類約束性護欄。*(來源：<a href="https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses" target="_blank">The AI Insider</a>，2026-12-01；<a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details" target="_blank">TechCrunch</a>，2026-11-30；<a href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30" target="_blank">Reuters</a>，2026-11-30)*</li>
+</ul>
+
+<ul>
+<li><strong>加拿大偵測到 AI 賦能的政府網路遭受網路攻擊：</strong> 外交部長 Anita Anand 確認，加拿大政府網路遭「使用 AI 工具的惡意網路威脅行為者」非法入侵，活動已持續數週；出口許可線上系統亦遭單獨入侵（已於 11 月 28 日恢復），官員警告部分公共網站可能暫時下線以安裝安全更新。*(來源：<a href="https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032" target="_blank">DW</a>，2026-12-01；<a href="https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks" target="_blank">Al Jazeera</a>，2026-12-01)*</li>
+</ul>
+
+<ul>
+<li><strong>英國首相 Burnham 確認 AI 賦能攻擊癱瘓就業與養老金部門：</strong> 首相 Andy Burnham 向下議院聯絡委員會確認，上週癱瘓英國養老金及福利系統的網路攻擊已「確認」為 AI 賦能攻擊，稱此為「極其嚴重的事件」，並警告世界正處於 AI「臨界點」；政府已下令開展專家評估，另調派 600 名額外員工操作求助熱線。*(來源：<a href="https://www.bbc.co.uk/news/articles/cm0evxd9x850o" target="_blank">BBC News</a>，2026-11-30；<a href="https://www.rnz.co.nz/news/world/2924173/world-at-ai-tipping-point-uk-pm-andy-burnham-warns" target="_blank">RNZ</a>，2026-11-30；<a href="https://www.morningstar.com/news/alliance-news/1796051239906675500/update-cyber-attack-on-dwp-was-ai-enabled-uk-pm-andy-burnham" target="_blank">Morningstar / Alliance News</a>，2026-11-30)*</li>
+</ul>
+
+<ul>
+<li><strong>Nvidia 與合作夥伴承諾 2030 年前在以色列部署逾 20 萬顆 GPU：</strong> Nvidia 宣布由 Crusoe、Nebius、Highrise AI 及 SDS AI 聯合在以色列 AI 工廠部署超過 20 萬顆 Blackwell 與 Rubin GPU，Nebius 一家即簽約超過 200 兆瓦容量，將服務以色列新創企業、研究機構及國防單位，消息緊隨美國批准對卡塔爾出口先進晶片之後。*(來源：<a href="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout" target="_blank">Nvidia Newsroom</a>，2026-11-30；<a href="https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030" target="_blank">Times of Israel</a>，2026-11-30；<a href="https://www.firstpost.com/tech/israel-200000-nvidia-gpus-ai-infrastructure-expansion-2030-14063731.html" target="_blank">Firstpost</a>，2026-12-01)*</li>
+</ul>
+
+<ul>
+<li><strong>FCC 有條件批准 SpaceX「Starmind」計畫——部署多達 100 萬顆軌道 AI 衛星：</strong> 美國聯邦通信委員會於 11 月 25 日依 DA 26-1273 號命令，有條件批准 SpaceX 在低地球軌道部署最多 100 萬顆太陽能軌道資料中心衛星，專用於 AI 運算負載；FCC 主席 Brendan Carr 稱此舉「開啟大膽新疆界」，但天文學家對太空垃圾及夜空亮度影響表達憂慮。*(來源：<a href="https://mapmytimes.com/articles/fcc-approves-spacex-starmind-million-satellites-25-november-2026" target="_blank">MapMyTimes</a>，2026-11-27；<a href="https://www.spaceexploration.in/news/fcc-starmind-million-satellite-authorization" target="_blank">SpaceExploration.in</a>，2026-11-26；<a href="https://superintelligencefactory.us/news/articles/spacex-starmind-fcc-orbital-ai-satellites-5e78bc" target="_blank">Superintelligence Factory</a>，2026-11-28)*</li>
+</ul>
+
+<ul>
+<li><strong>牛津大學出版社將「Slopaganda（AI 垃圾宣傳）」選為 2026 年度詞彙：</strong> 該詞被定義為「利用生成式 AI 製作的低品質宣傳內容，並透過社群媒體大規模散播」，由「AI slop（AI 垃圾內容）」與「propaganda（宣傳）」合成，過去一年使用頻率暴增 1,300%，擊敗「doomerism」、「microdrama」及「post-literate」等候選詞。*(來源：<a href="https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026" target="_blank">Oxford University Press</a>，2026-12-01；<a href="https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820" target="_blank">AP News</a>，2026-12-01；<a href="https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli" target="_blank">CNN</a>，2026-12-01)*</li>
+</ul>
+
+<hr>
+
+<h3>分析</h3>
+
+<p>2026 年 12 月 1 日，AI 安全與網路安全以前所未見的方式同步爆發，標誌著一個重要轉折點。Anthropic 的 Claude 自主發現後量子加密標準的理論弱點，以及 OpenAI 同步限制內部密碼學研究，清楚表明頂尖 AI 實驗室已意識到自家模型正逼近可能動搖網際網路安全基礎的能力邊界。兩家公司選擇主動克制（Anthropic 延後新模型、OpenAI 設立研究禁區），代表這個長期以速度競爭的產業出現了新的自律姿態。更令人警醒的是，就在同一天，確認為 AI 賦能的網路攻擊已對加拿大聯邦政府及英國就業與養老金部造成真實損害，數百萬公民的養老金與福利服務被迫中斷——理論威脅已成為各國政府的現實危機。</p>
+
+<p>OpenAI 與 Anthropic 幾乎同步提出「放慢步伐」主張，在業界史上意義重大：這是兩家頂尖前沿實驗室首次公開承諾以安全示範作為能力躍升的前提，並各自披露了具體的內部放緩措施。然而兩者路徑存在根本分歧：Anthropic 傾向立法手段、政府監管機構與硬性等待期；OpenAI 則倡議無約束力的自願共同標準，且完全不涉及政府角色，因此被批評人士指為細節匱乏的公關之舉。在 Anthropic 剛以「ANT」代碼於那斯達克公開上市的背景下，兩家公司的表態是否能凝聚成真正的行業規範，抑或僅是競爭性的形象管理，將是 2027 年的核心觀察焦點。</p>
+
+<p>與此同時，AI 基礎設施的建設雄心依然一往無前，與安全論述形成鮮明對比。Nvidia 在以色列的 20 萬顆 GPU 部署計畫，以及 FCC 有條件批准 SpaceX 多達 100 萬顆軌道 AI 衛星的 Starmind 計畫，顯示算力擴張正突破地面電力與土地的物理限制，直奔低地球軌道而去。而牛津年度詞彙「slopaganda」則精準捕捉了這個時代的文化情緒：當實驗室精英在討論前沿存在性風險之際，普通網路用戶最切身感受到的 AI 衝擊，卻是廉價、氾濫的 AI 生成虛假訊息正以前所未有的規模淹沒社群媒體。</p>
+
+<hr>
+
+<h3>來源</h3>
+<ul>
+<li>CSO Online: <a href="https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html" target="_blank">https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html</a> (published 2026-12-01)</li>
+<li>CNN Business: <a href="https://www.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity" target="_blank">https://www.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity</a> (published 2026-11-30)</li>
+<li>The AI Insider: <a href="https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses" target="_blank">https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses</a> (published 2026-12-01)</li>
+<li>Firstpost: <a href="https://www.firstpost.com/tech/ai-could-melt-the-internet-after-anthropic-openai-cautions-researchers-against-using-models-to-crack-encryption-14063745.html" target="_blank">https://www.firstpost.com/tech/ai-could-melt-the-internet-after-anthropic-openai-cautions-researchers-against-using-models-to-crack-encryption-14063745.html</a> (published 2026-12-01)</li>
+<li>Investing.com / The Information: <a href="https://za.investing.com/news/stock-market-news/openai-bars-researchers-from-using-ai-to-crack-encryption-the-information-93CH-4602357" target="_blank">https://za.investing.com/news/stock-market-news/openai-bars-researchers-from-using-ai-to-crack-encryption-the-information-93CH-4602357</a> (published 2026-12-01)</li>
+<li>TechCrunch: <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details" target="_blank">https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details</a> (published 2026-11-30)</li>
+<li>Reuters: <a href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30" target="_blank">https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30</a> (published 2026-11-30)</li>
+<li>DW: <a href="https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032" target="_blank">https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032</a> (published 2026-12-01)</li>
+<li>Al Jazeera: <a href="https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks" target="_blank">https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks</a> (published 2026-12-01)</li>
+<li>BBC News: <a href="https://www.bbc.co.uk/news/articles/cm0evxd9x850o" target="_blank">https://www.bbc.co.uk/news/articles/cm0evxd9x850o</a> (published 2026-11-30)</li>
+<li>RNZ: <a href="https://www.rnz.co.nz/news/world/2924173/world-at-ai-tipping-point-uk-pm-andy-burnham-warns" target="_blank">https://www.rnz.co.nz/news/world/2924173/world-at-ai-tipping-point-uk-pm-andy-burnham-warns</a> (published 2026-11-30)</li>
+<li>Morningstar / Alliance News: <a href="https://www.morningstar.com/news/alliance-news/1796051239906675500/update-cyber-attack-on-dwp-was-ai-enabled-uk-pm-andy-burnham" target="_blank">https://www.morningstar.com/news/alliance-news/1796051239906675500/update-cyber-attack-on-dwp-was-ai-enabled-uk-pm-andy-burnham</a> (published 2026-11-30)</li>
+<li>Nvidia Newsroom: <a href="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout" target="_blank">https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout</a> (published 2026-11-30)</li>
+<li>Times of Israel: <a href="https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030" target="_blank">https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030</a> (published 2026-11-30)</li>
+<li>Firstpost: <a href="https://www.firstpost.com/tech/israel-200000-nvidia-gpus-ai-infrastructure-expansion-2030-14063731.html" target="_blank">https://www.firstpost.com/tech/israel-200000-nvidia-gpus-ai-infrastructure-expansion-2030-14063731.html</a> (published 2026-12-01)</li>
+<li>MapMyTimes: <a href="https://mapmytimes.com/articles/fcc-approves-spacex-starmind-million-satellites-25-november-2026" target="_blank">https://mapmytimes.com/articles/fcc-approves-spacex-starmind-million-satellites-25-november-2026</a> (published 2026-11-27)</li>
+<li>SpaceExploration.in: <a href="https://www.spaceexploration.in/news/fcc-starmind-million-satellite-authorization" target="_blank">https://www.spaceexploration.in/news/fcc-starmind-million-satellite-authorization</a> (published 2026-11-26)</li>
+<li>Superintelligence Factory: <a href="https://superintelligencefactory.us/news/articles/spacex-starmind-fcc-orbital-ai-satellites-5e78bc" target="_blank">https://superintelligencefactory.us/news/articles/spacex-starmind-fcc-orbital-ai-satellites-5e78bc</a> (published 2026-11-28)</li>
+<li>Oxford University Press: <a href="https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026" target="_blank">https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026</a> (published 2026-12-01)</li>
+<li>AP News: <a href="https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820" target="_blank">https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820</a> (published 2026-12-01)</li>
+<li>CNN: <a href="https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli" target="_blank">https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli</a> (published 2026-12-01)</li>
+</ul>
+    </div>
+    
+  <footer>Generated by AI News Monitor &middot; Designed by Drhhtang</footer>
+</div>
+</body>
+</html>
