@@ -13279,3 +13279,128 @@ AI與生物醫學研究的交匯，是當前進展最快的前沿領域之一。
 - BioSpace/GlobeNewswire: https://www.biospace.com/press-releases/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery (published 2026-12-02)
 - DeepL Press Release: https://www.deepl.com/en/press-release/aure-v2 (published 2026-11-26)
 - Futurum Group: https://futurumgroup.com/insights/deepl-aure-v2-cuts-voice-translation-latency-50-targets-enterprise-ai (published 2026-12-02)
+
+## 2026-12-03 23:21
+
+<!-- EN -->
+### Headlines
+
+- **Jensen Huang Acknowledges Nvidia Chip Smuggling Into China in Senate Testimony:** Nvidia CEO Jensen Huang publicly admitted for the first time that the company's chips have been smuggled into China during a contentious Senate Banking Committee hearing on AI export controls, where he faced sharp questioning from both parties. *(Sources: [NPR](https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony), 2026-12-03; [CNN](https://www.cnn.com/2026/12/03/politics/live-news/nvidia-jensen-huang-congress-testimony), 2026-12-03)*
+
+- **Google Launches MedGemma 2 — Its Most Capable Open Health AI Model:** Built on Gemma 4, MedGemma 2 ships in two sizes (a 26B Mixture-of-Experts server model and a compact E4B for edge/mobile devices) and adds native medical tool calling, EHR querying, and clinical calculator capabilities for healthcare developers. *(Sources: [Google Research Blog](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers), 2026-12-03; [MLQ.ai](https://mlq.ai/news/google-releases-medgemma-2-open-health-ai-models-built-on-gemma-4), 2026-12-03)*
+
+- **Macron Opens Second Adopt AI Summit in Paris, Warns Against Replacing Young Workers With AI:** French President Emmanuel Macron addressed nearly 20,000 attendees at the Grand Palais for the two-day Adopt AI Summit, calling it "stupidity" for companies to stop hiring junior staff in favour of LLMs, while taking stock of France and Europe's AI strategy. *(Sources: [Élysée](https://www.elysee.fr/en/emmanuel-macron/2026/12/03/adopt-ai-summit), 2026-12-03; [Reuters](https://www.reuters.com/technology/it-would-be-stupidity-use-ai-reason-not-hire-young-people-frances-macron-says-2026-12-03), 2026-12-03; [Le Monde](https://www.lemonde.fr/en/economy/article/2026/12/03/france-promotes-a-european-ai-team-to-counter-us-and-chinese-dominance_6793877_19.html), 2026-12-03)*
+
+- **Europe Launches EFAI — a Public-Private Sovereign AI Research Initiative With €800M in Private Commitments:** Seven European nations and the European Commission launched the European Future AI Initiative at the Paris Tech Creators Summit on December 2, pooling national computing capacity to build a nonprofit open-science AI lab intended to be operational by year-end. *(Sources: [Élysée](https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research), 2026-12-02; [Superpower Daily](https://superpowerdaily.com/posts/european-leaders-sign-paris-roadmap-to-back-homegrown-ai-and-industrial-adoption), 2026-12-03)*
+
+- **UK Regulators Warn Banks AI Could Break Encryption, Demand Contingency Plans:** PRA chief executive Katharine Braddick told Parliament's Treasury Committee she was "very concerned" that frontier AI — not just quantum computing — poses imminent risks to cryptographic systems, while FCA head Nikhil Rathi compared the moment to 1939 and warned that poor coordination could allow AI-equipped attackers to destabilise the financial system. *(Sources: [Global Banking & Finance](https://www.globalbankingandfinance.com/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks), 2026-12-01; [Dealroom](https://dealroom.co/news/177851-uk-regulator-tells-banks-to-plan-for-ai-breaking-their-encryption), 2026-12-02)*
+
+- **New York DFS Issues Request for Information on Consumer-Facing Agentic AI in Finance:** Acting Superintendent Kaitlin Asrow published a formal RFI asking banks, fintechs, and AI developers to describe how they deploy autonomous AI agents for consumer tasks — including trading, purchases, and financial advice — and what safeguards exist to protect customers. *(Sources: [NY DFS](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI), 2026-12-03)*
+
+- **NY DFS Also Issues Post-Quantum Cryptography Cybersecurity Advisory:** Alongside its agentic AI RFI, the New York Department of Financial Services separately issued a cybersecurity advisory on December 3 warning regulated entities that advances in both quantum computing and AI may compromise widely used encryption and digital signature algorithms. *(Sources: [NY DFS](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography), 2026-12-03)*
+
+- **DeepSeek Open-Sources Production Inference Code for Huawei Ascend Chips:** DeepSeek released its DeepInfer framework under Apache 2.0, enabling Chinese developers to run its V4.1 Flash model on Huawei's Ascend 950DT chips at production scale — a milestone signalling Chinese AI computing is moving from technical validation to large-scale commercial use independent of Nvidia. *(Sources: [South China Morning Post](https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny), 2026-12-02; [Caixin Global](https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html), 2026-12-02; [MLQ.ai](https://mlq.ai/news/deepseek-tunes-its-deepinfer-engine-to-serve-v41-flash-on-huawei-ascend-950-chips), 2026-12-03)*
+
+- **Waymo Signs Multiyear Deal With AMD for Robotaxi Onboard Computing:** Alphabet's Waymo selected AMD's high-performance x86 embedded processors for perception, planning, and real-time vehicle control across its autonomous driving platform in 15 US cities, sending AMD shares up 8.4% on the announcement. *(Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system), 2026-12-01; [Yahoo Finance / Unite.AI](https://finance.yahoo.com/technology/ai/articles/waymo-signs-multiyear-amd-deal-183512610.html), 2026-12-02)*
+
+- **Clay Mathematics Institute Unsure Whether AI-Assisted Proof of Riemann Hypothesis Qualifies for $1M Prize:** Anthropic mathematician Levent Alpöge, working with Claude, produced a 17-million-line Lean formal proof of the 167-year-old Riemann Hypothesis that passed automated kernel verification, but the Clay Mathematics Institute has indicated it is uncertain whether the AI-assisted work meets prize eligibility rules, and the proof has not yet been peer-reviewed. *(Sources: [Gloz News](https://gloznews.com/ai-riemann-hypothesis-proof-claude-openai-math-claims), 2026-11-28; [BBC News](https://www.bbc.com/news/articles/c6wy0pe2g1jdo), 2026-12-02)*
+
+- **Jensen Huang Calls for Agent Safety Testing Inside Digital Twins at GTC Washington:** Appearing on an agent safety panel at Nvidia's GTC Washington conference, reinstated CEO Jensen Huang argued that AI agents should be red-team tested in digital twin environments before deployment and that open models are "the ultimate democracy of technology" for enabling broad safety review. *(Sources: [Nvidia Blog](https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc), 2026-12-02; [Superpower Daily](https://superpowerdaily.com/posts/jensen-huang-makes-surprise-gtc-appearance-and-jokes-about-his-brief-nvidia-exit), 2026-12-02)*
+
+---
+
+### Analysis
+
+The week's most striking convergence is the collision between AI capability breakthroughs and institutional unpreparedness. The Riemann Hypothesis development — however contested its prize eligibility — crystallised a warning that had been building all year: AI is now operating at the frontier of fields, like cryptography and pure mathematics, that underpin critical infrastructure. The UK PRA and FCA's near-simultaneous warnings to banks, echoed within hours by New York DFS's own post-quantum advisory, show that financial regulators on both sides of the Atlantic are no longer treating AI-enabled cryptographic threats as a distant quantum-era problem. They are treating it as a present-tense AI risk requiring immediate contingency planning — a significant escalation in regulatory posture.
+
+The DeepSeek–Huawei development is equally consequential. By open-sourcing production-grade inference code proven under heavy live traffic on Huawei's Ascend chips, DeepSeek has handed China's AI ecosystem a validated on-ramp away from Nvidia's hardware and software stack. This arrives precisely as the US tightens export controls — and as Jensen Huang, testifying under oath before the Senate Banking Committee, was forced to acknowledge publicly that Nvidia chips have already reached Chinese buyers despite those controls. That admission will almost certainly intensify congressional pressure and accelerate Commerce Department action, while simultaneously validating the strategic rationale behind China's domestic chip push.
+
+Europe's twin moves — the EFAI launch and the Adopt AI Summit — represent the most ambitious European AI industrial policy since the February 2025 Paris AI Action Summit. By framing EFAI as a non-profit open-science lab pooling seven nations' compute, and by convening 2,000 business leaders in Paris the following day, Macron is attempting to position Europe not merely as a regulator of AI but as a credible producer of frontier AI paradigms. Whether the €800 million in private commitments translates into genuine model competitiveness against US and Chinese labs remains to be seen, but the political momentum behind a "European AI team" is now substantial and will shape procurement and investment policy across the bloc into 2027.
+
+---
+
+### Sources
+- NPR: https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony (published 2026-12-03)
+- CNN: https://www.cnn.com/2026/12/03/politics/live-news/nvidia-jensen-huang-congress-testimony (published 2026-12-03)
+- Google Research Blog: https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers (published 2026-12-03)
+- MLQ.ai: https://mlq.ai/news/google-releases-medgemma-2-open-health-ai-models-built-on-gemma-4 (published 2026-12-03)
+- Élysée: https://www.elysee.fr/en/emmanuel-macron/2026/12/03/adopt-ai-summit (published 2026-12-03)
+- Reuters: https://www.reuters.com/technology/it-would-be-stupidity-use-ai-reason-not-hire-young-people-frances-macron-says-2026-12-03 (published 2026-12-03)
+- Le Monde: https://www.lemonde.fr/en/economy/article/2026/12/03/france-promotes-a-european-ai-team-to-counter-us-and-chinese-dominance_6793877_19.html (published 2026-12-03)
+- Élysée: https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research (published 2026-12-02)
+- Superpower Daily: https://superpowerdaily.com/posts/european-leaders-sign-paris-roadmap-to-back-homegrown-ai-and-industrial-adoption (published 2026-12-03)
+- Global Banking & Finance: https://www.globalbankingandfinance.com/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks (published 2026-12-01)
+- Dealroom: https://dealroom.co/news/177851-uk-regulator-tells-banks-to-plan-for-ai-breaking-their-encryption (published 2026-12-02)
+- NY DFS: https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI (published 2026-12-03)
+- NY DFS: https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography (published 2026-12-03)
+- South China Morning Post: https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny (published 2026-12-02)
+- Caixin Global: https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html (published 2026-12-02)
+- MLQ.ai: https://mlq.ai/news/deepseek-tunes-its-deepinfer-engine-to-serve-v41-flash-on-huawei-ascend-950-chips (published 2026-12-03)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system (published 2026-12-01)
+- Yahoo Finance / Unite.AI: https://finance.yahoo.com/technology/ai/articles/waymo-signs-multiyear-amd-deal-183512610.html (published 2026-12-02)
+- Gloz News: https://gloznews.com/ai-riemann-hypothesis-proof-claude-openai-math-claims (published 2026-11-28)
+- BBC News: https://www.bbc.com/news/articles/c6wy0pe2g1jdo (published 2026-12-02)
+- Nvidia Blog: https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc (published 2026-12-02)
+- Superpower Daily: https://superpowerdaily.com/posts/jensen-huang-makes-surprise-gtc-appearance-and-jokes-about-his-brief-nvidia-exit (published 2026-12-02)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **黃仁勳在參議院聽證會首度承認輝達晶片遭走私至中國：** 輝達執行長黃仁勳在參議院銀行委員會就AI出口管制舉行的聽證會上，首次公開承認輝達晶片已被走私至中國，面對兩黨議員的尖銳質詢。*(來源：[NPR](https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony)，2026-12-03；[CNN](https://www.cnn.com/2026/12/03/politics/live-news/nvidia-jensen-huang-congress-testimony)，2026-12-03)*
+
+- **Google 發布 MedGemma 2 — 最強大的開源醫療 AI 模型：** MedGemma 2 建構於 Gemma 4 架構，提供 26B MoE 伺服器版與輕量 E4B 邊緣裝置版，支援原生醫療工具呼叫、電子病歷查詢及臨床計算器功能，供醫療健康開發者使用。*(來源：[Google Research Blog](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers)，2026-12-03；[MLQ.ai](https://mlq.ai/news/google-releases-medgemma-2-open-health-ai-models-built-on-gemma-4)，2026-12-03)*
+
+- **馬克宏主持第二屆 Adopt AI 高峰會，警告企業勿以 AI 取代年輕員工：** 法國總統馬克宏在巴黎大皇宮向近兩萬名與會者發表演說，斥責以大型語言模型取代初級員工的做法是「愚蠢之舉」，並盤點法國及歐洲人工智慧戰略。*(來源：[Élysée](https://www.elysee.fr/en/emmanuel-macron/2026/12/03/adopt-ai-summit)，2026-12-03；[Reuters](https://www.reuters.com/technology/it-would-be-stupidity-use-ai-reason-not-hire-young-people-frances-macron-says-2026-12-03)，2026-12-03；[Le Monde](https://www.lemonde.fr/en/economy/article/2026/12/03/france-promotes-a-european-ai-team-to-counter-us-and-chinese-dominance_6793877_19.html)，2026-12-03)*
+
+- **歐洲宣布成立 EFAI 主權 AI 研究計畫，私部門承諾出資逾 8 億歐元：** 七個歐洲國家與歐盟執委會於 12 月 2 日巴黎技術創造者峰會正式啟動歐洲未來 AI 計畫（EFAI），匯集各國算力資源，建立非營利開放科學 AI 實驗室，目標年底前正式運作。*(來源：[Élysée](https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research)，2026-12-02；[Superpower Daily](https://superpowerdaily.com/posts/european-leaders-sign-paris-roadmap-to-back-homegrown-ai-and-industrial-adoption)，2026-12-03)*
+
+- **英國監管機構警告各銀行：AI 可能破解加密技術，須制定應急方案：** 英國審慎監管局（PRA）執行長凱瑟琳·布拉迪克告知國會財政委員會，她對前沿 AI（而非僅量子運算）可能危及密碼學基礎設施深感憂慮；金融行為監管局（FCA）亦警告，若公私部門協調不足，AI武裝的攻擊者可能危及金融穩定。*(來源：[Global Banking & Finance](https://www.globalbankingandfinance.com/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks)，2026-12-01；[Dealroom](https://dealroom.co/news/177851-uk-regulator-tells-banks-to-plan-for-ai-breaking-their-encryption)，2026-12-02)*
+
+- **紐約 DFS 就金融服務業消費者端代理 AI 發布正式資訊徵集：** 代理督察官凱特琳·阿斯羅發布 RFI，要求銀行、金融科技公司及 AI 開發商說明自主 AI 代理在消費者交易、理財建議、購物等場景的部署現況及現有保護措施。*(來源：[NY DFS](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI)，2026-12-03)*
+
+- **紐約 DFS 同日發布後量子密碼學網路安全建議：** 紐約金融服務部在同日另行發布網路安全建議，警告受監管機構量子運算與 AI 的進展可能危及現行廣泛使用的加密及數位簽章演算法，要求立即採取因應行動。*(來源：[NY DFS](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography)，2026-12-03)*
+
+- **DeepSeek 開源在華為昇騰晶片上運行 AI 模型的生產級推理程式碼：** DeepSeek 以 Apache 2.0 授權公開旗下 DeepInfer 框架，使中國開發者可在華為昇騰 950DT 晶片上以生產規模運行 V4.1 Flash 模型，標誌著中國 AI 算力正式邁入大規模商業化應用階段。*(來源：[South China Morning Post](https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny)，2026-12-02；[Caixin Global](https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html)，2026-12-02；[MLQ.ai](https://mlq.ai/news/deepseek-tunes-its-deepinfer-engine-to-serve-v41-flash-on-huawei-ascend-950-chips)，2026-12-03)*
+
+- **Waymo 與 AMD 簽署多年合作協議，以 x86 晶片驅動自動駕駛計算：** Alphabet 旗下 Waymo 選用 AMD 嵌入式 x86 處理器，負責其自動駕駛平台的感知、規劃及實時車輛控制，消息一出帶動 AMD 股價單日上漲 8.4%。*(來源：[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system)，2026-12-01；[Yahoo Finance / Unite.AI](https://finance.yahoo.com/technology/ai/articles/waymo-signs-multiyear-amd-deal-183512610.html)，2026-12-02)*
+
+- **黎曼猜想 AI 輔助證明引發百萬美元獎金歸屬爭議：** Anthropic 數學家 Levent Alpöge 借助 Claude 完成一份逾 1,700 萬行的 Lean 形式化證明，通過自動核心驗證，但克雷數學研究所表示尚不確定 AI 輔助作品是否符合百萬獎金資格，且該證明尚未經過同行評審。*(來源：[Gloz News](https://gloznews.com/ai-riemann-hypothesis-proof-claude-openai-math-claims)，2026-11-28；[BBC News](https://www.bbc.com/news/articles/c6wy0pe2g1jdo)，2026-12-02)*
+
+- **黃仁勳在輝達 GTC 華盛頓峰會呼籲在數位孿生中測試代理安全：** 復職後的輝達執行長黃仁勳於 GTC 華盛頓代理安全論壇上主張，AI 代理應在數位孿生環境中完成紅隊對抗測試後再部署，並倡導開源模型是推動廣泛安全審查的「技術民主化終極形式」。*(來源：[Nvidia Blog](https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc)，2026-12-02；[Superpower Daily](https://superpowerdaily.com/posts/jensen-huang-makes-surprise-gtc-appearance-and-jokes-about-his-brief-nvidia-exit)，2026-12-02)*
+
+---
+
+### 分析
+
+本週最引人注目的交匯點，是 AI 能力突破與監管機構準備不足之間的碰撞。黎曼猜想的進展——無論獎金資格爭議如何——具體化了一個全年持續累積的警訊：AI 已在密碼學和純數學等支撐關鍵基礎設施的領域前線作業。英國 PRA 與 FCA 幾乎同步對銀行發出警告，數小時後紐約 DFS 亦發布後量子密碼學建議，顯示大西洋兩岸的金融監管機構已不再將 AI 驅動的密碼威脅視為量子時代的遠景問題，而是當下需要立即制定應急方案的 AI 風險——這是監管態度的重大升級。
+
+DeepSeek 與華為的進展同樣意義深遠。透過開源已在大量實際流量中驗證的生產級推理程式碼，DeepSeek 為中國 AI 生態系統提供了一條有效脫離輝達硬體和軟體體系的路徑。這恰好發生在美國收緊出口管制之際——而黃仁勳在參議院銀行委員會宣誓作證時被迫首度公開承認輝達晶片已繞過管制流入中國。這一承認幾乎必然將加劇國會壓力，並加速商務部的行動，同時也為中國推動自主晶片的戰略邏輯提供了佐證。
+
+歐洲的兩項舉措——EFAI 啟動與 Adopt AI 高峰會——代表了自 2025 年 2 月巴黎 AI 行動峰會以來最具雄心的歐洲 AI 產業政策。藉由將 EFAI 定位為匯集七國算力的非營利開放科學實驗室，並在翌日於巴黎召集兩千名企業領袖，馬克宏試圖將歐洲塑造成不僅是 AI 監管者，更是前沿 AI 範式的可信生產者。8 億歐元的私部門承諾能否轉化為真正與美中頂尖實驗室競爭的模型能力仍有待觀察，但「歐洲 AI 團隊」背後的政治動能已相當強勁，將深刻影響整個歐盟在 2027 年前的採購及投資政策。
+
+---
+
+### 來源
+- NPR: https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony (published 2026-12-03)
+- CNN: https://www.cnn.com/2026/12/03/politics/live-news/nvidia-jensen-huang-congress-testimony (published 2026-12-03)
+- Google Research Blog: https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers (published 2026-12-03)
+- MLQ.ai: https://mlq.ai/news/google-releases-medgemma-2-open-health-ai-models-built-on-gemma-4 (published 2026-12-03)
+- Élysée: https://www.elysee.fr/en/emmanuel-macron/2026/12/03/adopt-ai-summit (published 2026-12-03)
+- Reuters: https://www.reuters.com/technology/it-would-be-stupidity-use-ai-reason-not-hire-young-people-frances-macron-says-2026-12-03 (published 2026-12-03)
+- Le Monde: https://www.lemonde.fr/en/economy/article/2026/12/03/france-promotes-a-european-ai-team-to-counter-us-and-chinese-dominance_6793877_19.html (published 2026-12-03)
+- Élysée: https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research (published 2026-12-02)
+- Superpower Daily: https://superpowerdaily.com/posts/european-leaders-sign-paris-roadmap-to-back-homegrown-ai-and-industrial-adoption (published 2026-12-03)
+- Global Banking & Finance: https://www.globalbankingandfinance.com/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks (published 2026-12-01)
+- Dealroom: https://dealroom.co/news/177851-uk-regulator-tells-banks-to-plan-for-ai-breaking-their-encryption (published 2026-12-02)
+- NY DFS: https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI (published 2026-12-03)
+- NY DFS: https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography (published 2026-12-03)
+- South China Morning Post: https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny (published 2026-12-02)
+- Caixin Global: https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html (published 2026-12-02)
+- MLQ.ai: https://mlq.ai/news/deepseek-tunes-its-deepinfer-engine-to-serve-v41-flash-on-huawei-ascend-950-chips (published 2026-12-03)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system (published 2026-12-01)
+- Yahoo Finance / Unite.AI: https://finance.yahoo.com/technology/ai/articles/waymo-signs-multiyear-amd-deal-183512610.html (published 2026-12-02)
+- Gloz News: https://gloznews.com/ai-riemann-hypothesis-proof-claude-openai-math-claims (published 2026-11-28)
+- BBC News: https://www.bbc.com/news/articles/c6wy0pe2g1jdo (published 2026-12-02)
+- Nvidia Blog: https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc (published 2026-12-02)
+- Superpower Daily: https://superpowerdaily.com/posts/jensen-huang-makes-surprise-gtc-appearance-and-jokes-about-his-brief-nvidia-exit (published 2026-12-02)
+
