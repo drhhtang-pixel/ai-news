@@ -13632,3 +13632,70 @@ OECD的成長預測上調，為上述技術演進提供了宏觀經濟座標：A
 - R&D World: https://www.rdworldonline.com/openai-medchembench-gpt-6-astra-molecular-structures-compound-selection (published 2026-12-01)
 - C&EN / ACS: https://cen.acs.org/pharmaceuticals/drug-discovery/openai-launches-exam-ai-drug/104/web/2026/12 (published 2026-12-01)
 
+
+## 2026-12-06 05:24
+
+<!-- EN -->
+### Headlines
+
+- **MI6 Chief Warns AI Poses "Potentially Catastrophic Risks," Calls for Global Action:** In a rare public speech at the Doha Forum, MI6 head Blaise Metreweli warned that AI could accelerate development of chemical and biological weapons, enable mass cyber disruption, and undermine encryption, urging all nations to "act now" and keep humans at every critical decision point. *(Sources: [AP News](https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e), 2026-12-05; [Al Jazeera](https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai), 2026-12-05; [Reuters](https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05), 2026-12-06)*
+
+- **OpenAI Revenue Stalls at $50B Annualised Rate — Nearly 20% Below Internal Q4 Target, Triggering AI Stock Sell-Off:** The Wall Street Journal reported that OpenAI's annualised revenue was flat from September through November at ~$50 billion, blaming the muted debut of GPT-6.2 and stiff competition from Anthropic, while cash burn surged to a projected $45 billion for 2026; Nvidia fell 7.8%, AMD 8%, CoreWeave 12.2%, and the Nasdaq 2.4% on Friday. *(Sources: [CNBC](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html), 2026-12-04; [Dealroom](https://dealroom.co/news/178766-openai-s-revenue-stalls-at-a-50b-run-rate-about-20-below-its-internal-q4), 2026-12-04; [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says), 2026-12-04)*
+
+- **Jensen Huang's Top-Secret Security Clearance Was Not Restored After He Rejoined Nvidia — House Intel Classified Hearing Set for Dec. 10:** Energy Secretary Chris Wright confirmed Huang's Q-level DOE clearance lapsed when he resigned in November and has not been reinstated, with Wright saying there are "no plans" to issue a new one; Huang is nonetheless due to testify before the full House Intelligence Committee in a closed classified session on December 10. *(Sources: [The South Shore Press](https://www.southshorepress.com/national/huang-lost-his-security-clearance-ahead-of-closed-house-intelligence-session-a8b3ed82), 2026-12-06; [CNBC](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html), 2026-12-04; [The Hill](https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked), 2026-12-05)*
+
+- **Chinese Firms Are Renting AI Compute Inside U.S. Data Centers to Bypass Export Controls:** NBC News reported that Chinese companies including ByteDance, Tencent, and Alibaba are spending billions to access cutting-edge Nvidia chips by renting capacity inside American data centers — a loophole that existing export-control rules on physical chip shipments do not cover, drawing fresh calls from security experts for Washington to extend licensing requirements to remote compute access. *(Sources: [NBC News](https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234), 2026-12-06)*
+
+- **China's Top Fund Managers Pivot Away From AI After "Painful Reversal":** Bloomberg reported that China's best-performing mainland fund managers — those beating at least 90% of peers — are diversifying into innovative drugs, fuel cells, and other sectors for 2027, following a year of sharp AI-driven boom-and-bust swings in Chinese equities. *(Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal), 2026-12-06)*
+
+### Analysis
+
+The week of December 6, 2026 crystallised a tension that has quietly been building throughout the year: the gap between AI's transformative promise and the financial and security realities it is generating. OpenAI's revenue stall — flat at $50 billion annualised despite 1.2 billion weekly users and $45 billion in projected cash burn — is the most concrete signal yet that converting frontier AI capability into sustainable commercial returns is far harder than the investment boom implied. The sell-off it triggered across Nvidia, AMD, CoreWeave, and the broader Nasdaq suggests markets are finally beginning to price in AI monetisation risk alongside AI capability risk. The parallel decision by China's top fund managers to diversify away from AI after a "painful reversal" reinforces the view that AI-concentrated portfolios have become dangerously crowded on both sides of the Pacific.
+
+On the security front, the MI6 chief's unusually public speech in Doha and the NBC News exposé on Chinese firms renting U.S. data-center compute together underscore how porous the current governance architecture remains. Metreweli's warning that "a model released anywhere can pose a risk everywhere" and her call for West–China AI crisis hotlines echoes the previous week's joint OpenAI-Anthropic encryption statement — but these are still largely voluntary frameworks. The revelation that Chinese hyperscalers are routinely accessing cutting-edge Nvidia silicon through U.S.-soil data centres, while technically legal, makes clear that export controls focused exclusively on physical chip shipments are structurally incomplete. Meanwhile, the unresolved status of Jensen Huang's security clearance ahead of his December 10 House Intelligence classified hearing adds yet another dimension to the entanglement of commercial AI leadership, national security, and political accountability — a knot that Washington shows no sign of untangling quickly.
+
+### Sources
+- AP News: https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e (published 2026-12-05)
+- Al Jazeera: https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai (published 2026-12-05)
+- Reuters: https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05 (published 2026-12-06)
+- CNBC: https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html (published 2026-12-04)
+- Dealroom: https://dealroom.co/news/178766-openai-s-revenue-stalls-at-a-50b-run-rate-about-20-below-its-internal-q4 (published 2026-12-04)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says (published 2026-12-04)
+- The South Shore Press: https://www.southshorepress.com/national/huang-lost-his-security-clearance-ahead-of-closed-house-intelligence-session-a8b3ed82 (published 2026-12-06)
+- CNBC: https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html (published 2026-12-04)
+- The Hill: https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked (published 2026-12-05)
+- NBC News: https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234 (published 2026-12-06)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal (published 2026-12-06)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **MI6 局長警告 AI 具「潛在災難性風險」，呼籲全球立即採取行動：** MI6 局長布萊斯·梅特雷韋利在杜哈論壇罕見公開演講中警告，AI 可能加速化學與生物武器開發、引發大規模網路攻擊並破壞加密體系，呼籲各國「立即行動」並確保人類始終掌握關鍵決策權。*(來源：[AP News](https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e)，2026-12-05；[Al Jazeera](https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai)，2026-12-05；[Reuters](https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05)，2026-12-06)*
+
+- **OpenAI 年化營收停滯於 500 億美元，較內部第四季目標低近 20%，引發 AI 股票拋售潮：** 《華爾街日報》報導，OpenAI 年化營收自九月至十一月間幾乎毫無增長，停留在約 500 億美元，主因為 GPT-6.2 上市反應冷淡及 Anthropic 競爭加劇，同期預計現金消耗高達 450 億美元；消息公布後，Nvidia 股價下跌 7.8%、AMD 下跌 8%、CoreWeave 下跌 12.2%，納斯達克指數下滑 2.4%。*(來源：[CNBC](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)，2026-12-04；[Dealroom](https://dealroom.co/news/178766-openai-s-revenue-stalls-at-a-50b-run-rate-about-20-below-its-internal-q4)，2026-12-04；[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says)，2026-12-04)*
+
+- **黃仁勳最高機密安全許可在重返 Nvidia 後仍未恢復，眾議院情報委員會定於 12 月 10 日舉行機密聽證：** 能源部長克里斯·萊特確認，黃仁勳的 Q 級能源部許可在其十一月辭職時即告失效，目前「尚無計畫」重新核發；但黃仁勳仍預定於 12 月 10 日出席眾議院情報委員會的全體機密閉門聽證會。*(來源：[The South Shore Press](https://www.southshorepress.com/national/huang-lost-his-security-clearance-ahead-of-closed-house-intelligence-session-a8b3ed82)，2026-12-06；[CNBC](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html)，2026-12-04；[The Hill](https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked)，2026-12-05)*
+
+- **中國企業透過租用美國境內資料中心算力繞過出口管制：** NBC 新聞報導，字節跳動、騰訊、阿里巴巴等中國企業正斥資數十億美元，透過租用美國資料中心內的 Nvidia 晶片獲取尖端算力——這一途徑不受現行針對實體晶片出貨的出口管制限制，安全專家呼籲華府將遠端算力存取納入授權監管範圍。*(來源：[NBC News](https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234)，2026-12-06)*
+
+- **中國頂尖基金經理在 AI 「慘烈回撤」後轉向多元佈局：** Bloomberg 報導，業績擊敗逾九成同業的中國大陸頂尖基金經理，正將 2027 年的投資重心從 AI 分散至創新藥、燃料電池等其他板塊，以應對一年來 AI 相關股票的劇烈漲跌。*(來源：[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal)，2026-12-06)*
+
+### 分析
+
+2026 年 12 月 6 日這一週，AI 的變革性承諾與其所帶來的財務及安全現實之間的矛盾愈發尖銳。OpenAI 的營收停滯——在擁有 12 億週活躍用戶、預計燒錢 450 億美元的情況下，年化營收仍只有 500 億美元——是迄今為止最清晰的訊號：將前沿 AI 能力轉化為可持續商業回報，遠比投資熱潮所暗示的要困難得多。由此引發的 Nvidia、AMD、CoreWeave 及整體納斯達克拋售，說明市場終於開始將 AI 貨幣化風險與 AI 能力風險同等定價。中國頂尖基金經理在「慘烈回撤」後選擇分散佈局，更進一步印證了太平洋兩岸 AI 集中持倉已過度擁擠的判斷。
+
+在安全治理層面，MI6 局長在杜哈的罕見公開演講，以及 NBC 新聞揭露中國企業在美國本土資料中心租用算力的調查，共同凸顯現行治理架構的漏洞之多。梅特雷韋利「任何地方發布的模型，都可能在任何地方構成威脅」的警語，以及她呼籲建立中西方 AI 危機熱線的倡議，與前一週 OpenAI 和 Anthropic 聯合發表的加密聲明遙相呼應——但這些目前仍多為自願性框架。中國超大規模雲端企業透過美國本土資料中心常態性存取尖端 Nvidia 晶片的現實，清楚表明以實體晶片出貨為核心的出口管制在結構上存在根本性缺口。與此同時，黃仁勳安全許可懸而未決，加之 12 月 10 日即將到來的機密聽證，使商業 AI 領導力、國家安全與政治問責之間的糾葛愈發複雜，華府短期內恐難以解開這一死結。
+
+### 來源
+- AP News: https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e (published 2026-12-05)
+- Al Jazeera: https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai (published 2026-12-05)
+- Reuters: https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05 (published 2026-12-06)
+- CNBC: https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html (published 2026-12-04)
+- Dealroom: https://dealroom.co/news/178766-openai-s-revenue-stalls-at-a-50b-run-rate-about-20-below-its-internal-q4 (published 2026-12-04)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says (published 2026-12-04)
+- The South Shore Press: https://www.southshorepress.com/national/huang-lost-his-security-clearance-ahead-of-closed-house-intelligence-session-a8b3ed82 (published 2026-12-06)
+- CNBC: https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html (published 2026-12-04)
+- The Hill: https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked (published 2026-12-05)
+- NBC News: https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234 (published 2026-12-06)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal (published 2026-12-06)
+
