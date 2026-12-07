@@ -13699,3 +13699,118 @@ On the security front, the MI6 chief's unusually public speech in Doha and the N
 - NBC News: https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234 (published 2026-12-06)
 - Bloomberg: https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal (published 2026-12-06)
 
+
+## 2026-12-07 05:51
+
+<!-- EN -->
+### Headlines
+
+- **ARC-AGI-2 Grand Prize Claimed as AI Hits 91% on Benchmark:** Yi-Chia Chen of Fields Model won the $275,000 ARC-AGI-2 Grand Prize with a 91.25% score on the private test set — up from last year's best of 24.03% — with four teams total clearing the 85% threshold; the harder ARC-AGI-3's $700,000 prize remains unclaimed. *(Sources: [ARC Prize](https://arcprize.org/blog/arc-prize-2026-results-analysis), 2026-12-04; [AI Parabellum](https://aiparabellum.com/arc-prize-2026-arc-agi-2-grand-prize-awarded), 2026-12-04)*
+
+- **U.S. Attorney General Clears Nvidia and Jensen Huang of Criminal Wrongdoing:** AG Todd Blanche stated on multiple Sunday news shows that the DOJ has "absolutely no evidence" Nvidia or its CEO committed crimes, even as congressional lawmakers called Huang's conduct "willful blindness" and Senator Elizabeth Warren demanded prosecution; multiple export-control investigations into third-party server smugglers continue. *(Sources: [TechCrunch](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes), 2026-12-06; [ABC News](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442), 2026-12-06; [CNBC](https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html), 2026-12-06)*
+
+- **Apple Internally Explores Dedicated AI Agent App Store:** Bloomberg's Mark Gurman reports Apple is discussing a new marketplace — or a dedicated App Store section — where developers could bundle AI agents with their apps for Siri to integrate with, as the company races to catch up with Pixel 11 Pro's built-in Gemini agent and OpenAI's Dots framework; no timeline or announcement has been made. *(Sources: [The Tech Buzz](https://www.techbuzz.ai/articles/apple-eyes-dedicated-ai-agent-app-store-as-siri-goes-agentic), 2026-12-06; [PhoneArena](https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388), 2026-12-06; [Business Standard](https://www.business-standard.com/amp/technology/tech-news/apple-mulls-to-bring-ai-agents-to-app-store-products-to-chatbots-report-126120700214_1.html), 2026-12-07)*
+
+- **YouTube Cuts Subscription Payouts for Fully AI-Generated Music:** Starting December 4, YouTube will no longer distribute YouTube Premium subscription revenue to tracks created entirely by AI, redirecting funds to human artists; the platform also introduced a voice-clone detection tool allowing artists to request removal of AI impersonations, though AI music remains permitted and can still earn ad revenue. *(Sources: [TechCrunch](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts), 2026-12-05; [Mubert Blog](https://mubert.com/blog/youtube-ai-music-subscription-payouts-voice-detection), 2026-12-04)*
+
+- **Moore Threads Delivers 20,000 MTT S5000 GPUs for Single Chinese AI Cluster:** The Beijing-based chipmaker disclosed in a STAR Market filing that it has completed its largest-ever single-cluster GPU shipment — 20,000 MTT S5000 units now fully racked and powered on — for an unnamed customer building a large-model training and inference cluster, as the company's 9-month 2026 revenue surged 319% year-on-year to 3.29 billion yuan. *(Sources: [Unite.AI](https://www.unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch), 2026-12-07; [Investing.com](https://www.investing.com/news/stock-market-news/chinas-moore-threads-shares-jump-on-record-20000chip-delivery-5069959), 2026-12-07; [Digitimes](https://www.digitimes.com/news/a20261207VL213/moore-threads-revenue-market-gpu-data.html), 2026-12-07)*
+
+- **Second Circuit Revives Publishers' DMCA Lawsuit Against OpenAI Over Training Data:** A federal appeals court ruled 2-1 on December 4 that Raw Story Media and AlterNet Media have Article III standing to sue OpenAI under the Digital Millennium Copyright Act, finding that OpenAI's "text extraction" process — which copied articles while stripping copyright management information like author names before ChatGPT training — plausibly constitutes unauthorized copying; the ruling is procedural and does not decide infringement or fair use. *(Sources: [Unite.AI](https://www.unite.ai/second-circuit-clears-amended-dmca-claim-against-openai-to-proceed), 2026-12-04; [Courthouse News Service](https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight), 2026-12-04; [Superpower Daily](https://superpowerdaily.com/posts/appeals-court-revives-publishers-lawsuit-against-openai-over-stripped-author-names), 2026-12-04)*
+
+- **DoorDash Discloses AI-Powered Cyberattack Exposing Customer Data:** DoorDash confirmed that "unauthorized actors used AI tools" to exploit a vulnerability between October 22 and November 25, 2026, accessing names, email addresses, phone numbers, and delivery addresses for users across the US, Canada, Australia, and New Zealand; passwords and payment details were not exposed, and the company has notified law enforcement and hired an independent cybersecurity firm. *(Sources: [BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack), 2026-12-04; [CNN Business](https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk), 2026-12-04)*
+
+- **TSMC Adds $100 Billion to Arizona Campus, Bringing Total to $365 Billion:** At a groundbreaking ceremony in Phoenix attended by President Trump, TSMC CEO C.C. Wei announced a surprise additional $100 billion investment, expanding the facility to a 900-acre South Campus and bringing the total Arizona commitment to $365 billion; the site will produce chips for Nvidia, Apple, AMD, Broadcom, and Qualcomm and is projected to create 18,000 direct and 20,000 indirect jobs. *(Sources: [Fox Business](https://www.foxbusiness.com/politics/chip-giant-tsmc-announces-surprise-100b-us-investment-trump-visits-massive-arizona-construction-site), 2026-12-04; [CNBC](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html), 2026-12-04)*
+
+- **NUHS, Singtel & Ericsson to Launch World's First 6G Healthcare AI Centre in Singapore:** The National University Health System is partnering with Singtel and Ericsson to establish a first-of-its-kind centre focused on seven research areas — including ambient AI, autonomous medical robotics, and medical extended reality — building on a five-year 5G collaboration and expected to progress from 5G-Advanced toward 6G standards. *(Sources: [Healthcare IT News](https://www.healthcareitnews.com/news/asia/nuhs-launch-worlds-first-6g-healthcare-ai-centre), 2026-12-04; [Emergent](https://emergent.sh/news/nuhs-launch-world-s-first-6g-healthcare-ai), 2026-12-07)*
+
+- **Gemini 4 Neon Rolls Out in Google Search AI Mode for Subscribers:** Google is expanding Gemini 4 Neon — launched in November as a frontier-speed model with a 1-million-token context window — to Google AI Pro and Ultra subscribers in AI Mode within Google Search globally, sitting alongside Gemini 4 Hydrogen and Carbon in the model dropdown for complex, multi-step queries. *(Sources: [9to5Google](https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search), 2026-12-04; [Search Engine Roundtable](https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html), 2026-12-04)*
+
+### Analysis
+
+This week's AI headlines reveal a mounting tension between breakneck capability growth and the legal, geopolitical, and commercial guardrails struggling to keep pace. The ARC-AGI-2 prize result is a landmark signal: a jump from 24% to 91% in a single year on a benchmark explicitly designed to resist memorization suggests that symbolic reasoning and test-time adaptation — not raw scaling — are driving the current wave of progress. Meanwhile, the ARC-AGI-3 prize remains unclaimed at 72.56%, indicating that genuine open-ended intelligence is still out of reach, even as the goalposts move with remarkable speed. This rapid capability growth is precisely what is amplifying legal and regulatory urgency across the board, from the Second Circuit's revival of OpenAI's DMCA lawsuit (which puts AI training data preparation under the copyright microscope for the first time) to YouTube's decision to cut AI music out of its subscription payout pool.
+
+Geopolitics and industrial competition are equally prominent. Moore Threads' 20,000-GPU cluster delivery — made possible by a supply chain the company began localising in 2023 — is a concrete milestone in China's effort to build frontier AI infrastructure without Nvidia hardware, as US export controls tighten. TSMC's staggering $365 billion Arizona commitment running in the opposite direction signals that the US-China semiconductor decoupling is accelerating on both sides simultaneously, with each nation racing to secure its own foundational compute layer. The Nvidia-Huang saga, meanwhile, took an unexpected turn as AG Blanche publicly cleared the company of criminal wrongdoing on the same weekend Congress was demanding prosecution — illustrating how the executive and legislative branches are pulling in opposite directions on AI chip enforcement. The DoorDash breach and ongoing AI-enabled cyberattack wave serve as a reminder that the same AI capabilities powering productivity gains are lowering the barrier for adversarial actors, making defensive AI infrastructure as commercially urgent as the offensive capabilities making headlines.
+
+---
+
+### Sources
+- ARC Prize: https://arcprize.org/blog/arc-prize-2026-results-analysis (published 2026-12-04)
+- AI Parabellum: https://aiparabellum.com/arc-prize-2026-arc-agi-2-grand-prize-awarded (published 2026-12-04)
+- TechCrunch: https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes (published 2026-12-06)
+- ABC News: https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442 (published 2026-12-06)
+- CNBC: https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html (published 2026-12-06)
+- The Tech Buzz: https://www.techbuzz.ai/articles/apple-eyes-dedicated-ai-agent-app-store-as-siri-goes-agentic (published 2026-12-06)
+- PhoneArena: https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388 (published 2026-12-06)
+- Business Standard: https://www.business-standard.com/amp/technology/tech-news/apple-mulls-to-bring-ai-agents-to-app-store-products-to-chatbots-report-126120700214_1.html (published 2026-12-07)
+- TechCrunch: https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts (published 2026-12-05)
+- Mubert Blog: https://mubert.com/blog/youtube-ai-music-subscription-payouts-voice-detection (published 2026-12-04)
+- Unite.AI: https://www.unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch (published 2026-12-07)
+- Investing.com: https://www.investing.com/news/stock-market-news/chinas-moore-threads-shares-jump-on-record-20000chip-delivery-5069959 (published 2026-12-07)
+- Digitimes: https://www.digitimes.com/news/a20261207VL213/moore-threads-revenue-market-gpu-data.html (published 2026-12-07)
+- Unite.AI: https://www.unite.ai/second-circuit-clears-amended-dmca-claim-against-openai-to-proceed (published 2026-12-04)
+- Courthouse News Service: https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight (published 2026-12-04)
+- Superpower Daily: https://superpowerdaily.com/posts/appeals-court-revives-publishers-lawsuit-against-openai-over-stripped-author-names (published 2026-12-04)
+- BleepingComputer: https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack (published 2026-12-04)
+- CNN Business: https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk (published 2026-12-04)
+- Fox Business: https://www.foxbusiness.com/politics/chip-giant-tsmc-announces-surprise-100b-us-investment-trump-visits-massive-arizona-construction-site (published 2026-12-04)
+- CNBC: https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html (published 2026-12-04)
+- Healthcare IT News: https://www.healthcareitnews.com/news/asia/nuhs-launch-worlds-first-6g-healthcare-ai-centre (published 2026-12-04)
+- Emergent: https://emergent.sh/news/nuhs-launch-world-s-first-6g-healthcare-ai (published 2026-12-07)
+- 9to5Google: https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search (published 2026-12-04)
+- Search Engine Roundtable: https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html (published 2026-12-04)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **ARC-AGI-2 大獎揭曉，AI 以 91% 高分奪魁：** Fields Model 的 Yi-Chia Chen 以私有測試集 91.25% 的成績奪得 27.5 萬美元大獎，相較去年最佳成績 24.03% 大幅躍升，共四支隊伍突破 85% 門檻；難度更高的 ARC-AGI-3 大獎（70 萬美元）仍無人奪得。*(來源：[ARC Prize](https://arcprize.org/blog/arc-prize-2026-results-analysis)，2026-12-04；[AI Parabellum](https://aiparabellum.com/arc-prize-2026-arc-agi-2-grand-prize-awarded)，2026-12-04)*
+
+- **美國司法部長宣布 Nvidia 與黃仁勳無犯罪證據：** 司法部長 Todd Blanche 在週日多個新聞節目上表示，司法部「絕對沒有證據」顯示 Nvidia 或其執行長犯罪，但針對第三方晶片走私商的多項出口管制調查仍在持續；國會議員則批評黃仁勳「對其在國家安全中的角色故意視而不見」，參議員伊麗莎白·華倫更呼籲對其提起訴訟。*(來源：[TechCrunch](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes)，2026-12-06；[ABC News](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442)，2026-12-06；[CNBC](https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html)，2026-12-06)*
+
+- **蘋果內部討論建立 AI 代理人專屬 App Store：** 彭博社記者 Mark Gurman 報導，蘋果正研議打造一個全新市集或在現有 App Store 中設立專區，讓開發者將 AI 代理人與應用程式捆綁上架，供 Siri 直接整合，以追趕 Pixel 11 Pro 內建 Gemini 代理人及 OpenAI Dots 框架的競爭；目前尚無正式公告或時程表。*(來源：[The Tech Buzz](https://www.techbuzz.ai/articles/apple-eyes-dedicated-ai-agent-app-store-as-siri-goes-agentic)，2026-12-06；[PhoneArena](https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388)，2026-12-06；[Business Standard](https://www.business-standard.com/amp/technology/tech-news/apple-mulls-to-bring-ai-agents-to-app-store-products-to-chatbots-report-126120700214_1.html)，2026-12-07)*
+
+- **YouTube 宣布停止向全 AI 生成音樂支付訂閱分潤：** 自 12 月 4 日起，YouTube 將不再把 Premium 訂閱收入分配給完全由 AI 生成的音樂，資金將轉歸人類創作者；平台同步推出聲音克隆偵測工具，讓藝人申請下架 AI 仿聲作品，但 AI 音樂仍被允許在平台上架並可賺取廣告收入。*(來源：[TechCrunch](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts)，2026-12-05；[Mubert Blog](https://mubert.com/blog/youtube-ai-music-subscription-payouts-voice-detection)，2026-12-04)*
+
+- **摩爾線程向單一中國 AI 叢集交付 2 萬張 MTT S5000 GPU：** 這家北京晶片商在 STAR 市場公告中披露，已完成其史上最大單一叢集 GPU 交付——2 萬張 MTT S5000 全數上架通電，服務一家匿名客戶的大型模型訓練與推論叢集；公司 2026 年前九個月營收年增 319%，達 32.89 億元人民幣。*(來源：[Unite.AI](https://www.unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch)，2026-12-07；[Investing.com](https://www.investing.com/news/stock-market-news/chinas-moore-threads-shares-jump-on-record-20000chip-delivery-5069959)，2026-12-07；[Digitimes](https://www.digitimes.com/news/a20261207VL213/moore-threads-revenue-market-gpu-data.html)，2026-12-07)*
+
+- **第二巡迴上訴法院恢復出版商對 OpenAI 的 DMCA 訴訟：** 聯邦上訴法院以 2 比 1 裁定，Raw Story Media 和 AlterNet Media 具備依《數位千禧年著作權法》起訴 OpenAI 的原告資格，認定 OpenAI 在爬取文章訓練 ChatGPT 前，透過「文字擷取」程序刪除著作權管理資訊（如作者姓名）的行為，可能構成未授權複製；此裁定屬程序性勝訴，尚未認定侵權或裁決合理使用抗辯。*(來源：[Unite.AI](https://www.unite.ai/second-circuit-clears-amended-dmca-claim-against-openai-to-proceed)，2026-12-04；[Courthouse News Service](https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight)，2026-12-04；[Superpower Daily](https://superpowerdaily.com/posts/appeals-court-revives-publishers-lawsuit-against-openai-over-stripped-author-names)，2026-12-04)*
+
+- **DoorDash 披露 AI 驅動網路攻擊致客戶資料外洩：** DoorDash 確認，不明攻擊者於 2026 年 10 月 22 日至 11 月 25 日間「使用 AI 工具」入侵系統漏洞，存取了美國、加拿大、澳洲及紐西蘭用戶的姓名、電郵、電話號碼及送貨地址；密碼與支付資料未受影響，公司已通報執法機關並委託獨立資安公司協助。*(來源：[BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack)，2026-12-04；[CNN Business](https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk)，2026-12-04)*
+
+- **台積電宣布再增 1,000 億美元投資，亞利桑那園區總額達 3,650 億美元：** 台積電董事長暨執行長魏哲家在川普總統出席的鳳凰城動土典禮上宣布追加 1,000 億美元投資，將廠區擴建為 900 英畝南園區，總承諾金額達 3,650 億美元；該廠將為 Nvidia、蘋果、AMD、博通及高通生產晶片，預計創造 1.8 萬個直接就業機會。*(來源：[Fox Business](https://www.foxbusiness.com/politics/chip-giant-tsmc-announces-surprise-100b-us-investment-trump-visits-massive-arizona-construction-site)，2026-12-04；[CNBC](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html)，2026-12-04)*
+
+- **新加坡 NUHS 聯手新電信與愛立信籌建全球首個 6G 醫療 AI 中心：** 國立大學醫療系統計劃攜手新電信與愛立信，建立全球首個以醫療場景為核心的 6G AI 研究中心，聚焦環境 AI、自主醫療機器人及醫療延展實境等七大研究領域，在五年 5G 合作基礎上向 6G 標準推進。*(來源：[Healthcare IT News](https://www.healthcareitnews.com/news/asia/nuhs-launch-worlds-first-6g-healthcare-ai-centre)，2026-12-04；[Emergent](https://emergent.sh/news/nuhs-launch-world-s-first-6g-healthcare-ai)，2026-12-07)*
+
+- **Google 搜尋 AI Mode 向訂閱用戶推出 Gemini 4 Neon：** Google 將上月發布的 Gemini 4 Neon（具備百萬 token 上下文視窗的前沿速度模型）部署至 Google Search 的 AI Mode，供 Google AI Pro 及 Ultra 訂閱用戶從模型下拉選單中選用，可用於複雜多步驟查詢，與 Gemini 4 Hydrogen 和 Carbon 並列。*(來源：[9to5Google](https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search)，2026-12-04；[Search Engine Roundtable](https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html)，2026-12-04)*
+
+### 分析
+
+本週 AI 要聞揭示出能力躍升與法律、地緣政治及商業監管機制之間日益激烈的張力。ARC-AGI-2 大獎結果是一個里程碑式的信號：一年內從 24% 躍升至 91%，顯示以符號推理和測試時自適應為核心的技術路線——而非單純的規模擴張——正在驅動當前進展。與此同時，更高難度的 ARC-AGI-3 大獎仍無人問津，說明真正的開放式通用智慧依然遙不可及，即便評估標準已以驚人速度向前推移。這股快速的能力增長，也正是在全面放大法律與監管的緊迫性：第二巡迴法院恢復的 OpenAI DMCA 訴訟，首次將 AI 訓練資料的前處理步驟置於著作權顯微鏡下；YouTube 切斷 AI 音樂訂閱分潤的決定，則標誌著平台開始主動在人類創作者與 AI 生成內容之間劃定商業邊界。
+
+地緣政治與產業競爭格局同樣引人矚目。摩爾線程 2 萬張 GPU 叢集的交付——得益於公司自 2023 年起推進的供應鏈本土化——是中國在美國出口管制持續收緊下建構前沿 AI 基礎設施的具體里程碑。台積電 3,650 億美元的亞利桑那承諾則朝反方向發力，顯示美中半導體脫鉤正在雙邊同步加速，各自競相鞏固本國算力根基。Nvidia 黃仁勳事件亦出現耐人尋味的轉折：司法部長公開為其無罪背書，卻在同一週末面對國會的強烈譴責，折射出行政與立法兩個分支在 AI 晶片執法上南轅北轍的立場。DoorDash 資料外洩事件，以及持續擴散的 AI 驅動網路攻擊浪潮，則再次提醒業界：推動生產力躍升的 AI 能力，同時也在大幅降低惡意行為者的攻擊門檻，防禦性 AI 基礎建設的商業迫切性已不亞於那些佔據頭版的進攻性能力。
+
+### 來源
+- ARC Prize: https://arcprize.org/blog/arc-prize-2026-results-analysis (published 2026-12-04)
+- AI Parabellum: https://aiparabellum.com/arc-prize-2026-arc-agi-2-grand-prize-awarded (published 2026-12-04)
+- TechCrunch: https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes (published 2026-12-06)
+- ABC News: https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442 (published 2026-12-06)
+- CNBC: https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html (published 2026-12-06)
+- The Tech Buzz: https://www.techbuzz.ai/articles/apple-eyes-dedicated-ai-agent-app-store-as-siri-goes-agentic (published 2026-12-06)
+- PhoneArena: https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388 (published 2026-12-06)
+- Business Standard: https://www.business-standard.com/amp/technology/tech-news/apple-mulls-to-bring-ai-agents-to-app-store-products-to-chatbots-report-126120700214_1.html (published 2026-12-07)
+- TechCrunch: https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts (published 2026-12-05)
+- Mubert Blog: https://mubert.com/blog/youtube-ai-music-subscription-payouts-voice-detection (published 2026-12-04)
+- Unite.AI: https://www.unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch (published 2026-12-07)
+- Investing.com: https://www.investing.com/news/stock-market-news/chinas-moore-threads-shares-jump-on-record-20000chip-delivery-5069959 (published 2026-12-07)
+- Digitimes: https://www.digitimes.com/news/a20261207VL213/moore-threads-revenue-market-gpu-data.html (published 2026-12-07)
+- Unite.AI: https://www.unite.ai/second-circuit-clears-amended-dmca-claim-against-openai-to-proceed (published 2026-12-04)
+- Courthouse News Service: https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight (published 2026-12-04)
+- Superpower Daily: https://superpowerdaily.com/posts/appeals-court-revives-publishers-lawsuit-against-openai-over-stripped-author-names (published 2026-12-04)
+- BleepingComputer: https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack (published 2026-12-04)
+- CNN Business: https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk (published 2026-12-04)
+- Fox Business: https://www.foxbusiness.com/politics/chip-giant-tsmc-announces-surprise-100b-us-investment-trump-visits-massive-arizona-construction-site (published 2026-12-04)
+- CNBC: https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html (published 2026-12-04)
+- Healthcare IT News: https://www.healthcareitnews.com/news/asia/nuhs-launch-worlds-first-6g-healthcare-ai-centre (published 2026-12-04)
+- Emergent: https://emergent.sh/news/nuhs-launch-world-s-first-6g-healthcare-ai (published 2026-12-07)
+- 9to5Google: https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search (published 2026-12-04)
+- Search Engine Roundtable: https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html (published 2026-12-04)
+
