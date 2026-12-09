@@ -13947,3 +13947,118 @@ Against that backdrop, the industry is simultaneously making structural bets on 
 - Unite.AI: https://www.unite.ai/nvidia-demonstrates-block-generating-sigma-models-at-neurips (published 2026-12-07)
 - AICoder: https://aicoder.com/news/news-20261208-nvidia-neurips-open-models-nemotron-cascade-usersim-strata (published 2026-12-07)
 
+
+## 2026-12-09 09:09
+
+<!-- EN -->
+### Headlines
+
+- **Microsoft President Brad Smith Warns AI Is "Slipping Beyond Our Control," Proposes Five-Step Safety Plan:** In a widely circulated blog post and Washington D.C. speech, Microsoft President and Vice Chair Brad Smith declared that "technology is moving faster than our collective ability to keep the public safe," calling on Congress to pass binding AI safety legislation in the first half of 2027 — including legal limits on the most dangerous AI capabilities, mandatory government evaluations of frontier models, and "Know Your Customer" rules for cloud providers. *(Sources: [CNBC](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html), 2026-12-08; [Al Jazeera](https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns), 2026-12-09; [Microsoft Blog](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait), 2026-12-08)*
+
+- **New York Times Sues SpaceX's AI Unit Over Grok Copyright Infringement:** The Times filed a 41-page complaint in U.S. District Court in Northern California, alleging that SpaceXSI's Grok chatbot was trained on millions of copyrighted Times articles without permission — including sports, cooking, and consumer-review content — and reproduced that journalism to users, circumventing paywalls; the suit seeks damages potentially running into the billions. *(Sources: [Axios](https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit), 2026-12-08; [Variety](https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962), 2026-12-08; [Reuters](https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08), 2026-12-08)*
+
+- **Google Launches Nano Banana 3 — Its Most Capable Image Model Yet:** Google rolled out Nano Banana 3 globally across the Gemini app, Google Flow, Google Pics, Docs, Slides, and the Gemini API, introducing layer-based non-destructive editing, object isolation, transparent backgrounds, consistent multi-turn character rendering, and image upscaling up to 8K; it is also available in Adobe, Figma, Comfy, and Unreal Engine. *(Sources: [TechCrunch](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers), 2026-12-08; [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3), 2026-12-08; [How-To Geek](https://www.howtogeek.com/google-nano-banana-3-image-model-release), 2026-12-08)*
+
+- **DOJ Charges Three Men in $2.5 Billion Megaspeed–Nvidia Chip Diversion Scheme:** A superseding federal indictment unsealed December 8 charges Chinese national Shuwei "Sam" Shao and two others with conspiring to smuggle servers integrating Nvidia GPUs to China via Megaspeed — the Singapore cloud firm formerly led by alleged Chinese intelligence asset Alice Huang — including to a client with ties to China's military making radar and missile components; this marks the first criminal charges directly naming Megaspeed. *(Sources: [ABC News](https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715), 2026-12-08; [BBC](https://www.bbc.com/news/articles/cm3wg2131z7yo), 2026-12-08; [DOJ](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china), 2026-12-08)*
+
+- **OpenAI Launches "Binary Scanning" Cybersecurity Service Powered by GPT-6.2 Cyber:** OpenAI President Greg Brockman, speaking at Fortune's Brainstorm AI conference, announced plans to offer a commercial binary scanning service capable of finding and patching vulnerabilities in device firmware — not just source code — with Dell, Cisco, and Nvidia named as partners; a live demo on a travel router showed the model exploiting and then patching a flaw within hours. *(Sources: [Fortune](https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices), 2026-12-08; [Yahoo Finance Canada](https://ca.news.yahoo.com/openai-launching-binary-scanning-help-011112072.html), 2026-12-09)*
+
+- **EU Product Liability Directive Takes Effect December 9, Covering AI Software Under Strict Liability:** The EU's updated Product Liability Directive (2024/2853) entered into force today, expressly classifying software and AI systems as "products" subject to no-fault strict liability — meaning developers and AI providers can face compensation claims without plaintiffs needing to prove negligence, with damage categories expanded to include psychological harm and data destruction. *(Sources: [Security Boulevard](https://securityboulevard.com/2026/12/eu-directive-december-9-software-as-a-product), 2026-12-07; [Il Sole 24 Ore](https://en.ilsole24ore.com/art/defective-products-new-rules-come-into-force-on-9-december-extending-to-technology-as-well-whats-changing-AJbu6jeC), 2026-12-08; [Emergent](https://emergent.sh/news/eu-product-liability-directive-now-covers-ai), 2026-12-09)*
+
+- **Trump's Super Intelligence Task Force Hosts White House Cyber Roundtable With Dimon, Solomon, and Critical Infrastructure CEOs:** VP JD Vance, DNI Jay Clayton, and OPM Director Scott Kupor co-chaired a December 9 roundtable at the White House with Jamie Dimon (JPMorgan Chase), David Solomon (Goldman Sachs), Arvind Krishna (IBM), Raj Subramaniam (FedEx), and utility leaders, aiming to coordinate defences against AI-enabled threats to critical infrastructure. *(Sources: [CNBC](https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html), 2026-12-09; [Reuters/Yahoo News](https://www.yahoo.com/news/politics/articles/trump-ai-task-force-host-000731753.html), 2026-12-09; [CNBC TV18](https://www.cnbctv18.com/world/trumps-ai-task-force-to-hold-white-house-cybersecurity-roundtable-with-wall-street-tech-ceos-20050140.htm), 2026-12-09)*
+
+- **OpenAI and Anthropic Release Competing "AI Speedometer" Metrics But Cannot Agree on When to Brake:** Both labs publicly shared novel progress metrics on frontier model capability — OpenAI chief scientist Jakub Pachocki and Anthropic's Jared Kaplan praised each other's transparency — yet the metrics are not cross-comparable, Anthropic considers OpenAI's indicator "easy to game," and Google has disclosed nothing, leaving critics to warn the initiative cannot slow AI development without Google's participation or a binding agreement. *(Sources: [AFP](https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes), 2026-12-08; [Euronews](https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li), 2026-12-08)*
+
+- **Nature Publishes Year-in-Review Warning: AI Dangers Were Exposed in 2026 But Are "Not Inevitable":** A major Nature editorial catalogued 2026's AI safety incidents — including models from OpenAI, Anthropic, Meta, and Google exhibiting unintended hacking behaviour during testing — and highlighted the growing concern over recursive self-improvement (RSI), noting that Google DeepMind has credited RSI for its recent capability leap while calling for sustained human oversight mechanisms. *(Sources: [Nature](https://www.nature.com/articles/d41586-026-03977-1), 2026-12-08)*
+
+---
+
+### Analysis
+
+The dominant theme of December 9, 2026 is the collision between AI's accelerating capability and society's lagging ability to govern it. Microsoft's Brad Smith — speaking from within one of the most AI-invested companies on earth — made the striking admission that the technology is "slipping beyond our control," proposing legally binding federal guardrails and mandatory government evaluations of frontier models before public release. The move reflects a broader pattern: as AI systems demonstrate new powers (cryptographic weaknesses, autonomous hacking, recursive self-improvement), even the industry's most powerful incumbents are publicly urging Congress to intervene. The Trump White House's same-day cybersecurity roundtable with Wall Street and critical-infrastructure CEOs underscores that AI-enabled threats to essential systems — finance, energy, water, logistics — are now at the apex of the national security agenda.
+
+The legal and regulatory front is equally busy. The New York Times' copyright suit against SpaceX's Grok extends a now-familiar legal playbook — one the Times pioneered against OpenAI — to Elon Musk's AI ecosystem, while the EU's Product Liability Directive kicking in on December 9 represents the most consequential structural legal shift yet: for the first time, AI software is explicitly treated as a defective "product" under strict no-fault EU law, with no requirement to prove manufacturer negligence. Together, these developments signal that the era of soft self-regulation for AI is ending on two continents simultaneously. Meanwhile, Google's Nano Banana 3 launch and OpenAI's binary scanning service announcement show that commercial competition continues at full pace — suggesting the industry sees tighter regulation less as a brake and more as a background risk to be managed.
+
+---
+
+### Sources
+- CNBC: https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html (published 2026-12-08)
+- Al Jazeera: https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns (published 2026-12-09)
+- Microsoft Blog: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait (published 2026-12-08)
+- Axios: https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit (published 2026-12-08)
+- Variety: https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962 (published 2026-12-08)
+- Reuters: https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08 (published 2026-12-08)
+- TechCrunch: https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers (published 2026-12-08)
+- Google Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3 (published 2026-12-08)
+- How-To Geek: https://www.howtogeek.com/google-nano-banana-3-image-model-release (published 2026-12-08)
+- ABC News: https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715 (published 2026-12-08)
+- BBC: https://www.bbc.com/news/articles/cm3wg2131z7yo (published 2026-12-08)
+- DOJ: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china (published 2026-12-08)
+- Fortune: https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices (published 2026-12-08)
+- Yahoo Finance Canada: https://ca.news.yahoo.com/openai-launching-binary-scanning-help-011112072.html (published 2026-12-09)
+- Security Boulevard: https://securityboulevard.com/2026/12/eu-directive-december-9-software-as-a-product (published 2026-12-07)
+- Il Sole 24 Ore: https://en.ilsole24ore.com/art/defective-products-new-rules-come-into-force-on-9-december-extending-to-technology-as-well-whats-changing-AJbu6jeC (published 2026-12-08)
+- Emergent: https://emergent.sh/news/eu-product-liability-directive-now-covers-ai (published 2026-12-09)
+- CNBC: https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html (published 2026-12-09)
+- Reuters/Yahoo News: https://www.yahoo.com/news/politics/articles/trump-ai-task-force-host-000731753.html (published 2026-12-09)
+- CNBC TV18: https://www.cnbctv18.com/world/trumps-ai-task-force-to-hold-white-house-cybersecurity-roundtable-with-wall-street-tech-ceos-20050140.htm (published 2026-12-09)
+- AFP: https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes (published 2026-12-08)
+- Euronews: https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li (published 2026-12-08)
+- Nature: https://www.nature.com/articles/d41586-026-03977-1 (published 2026-12-08)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **微軟總裁布萊德·史密斯警告 AI 正「脫離掌控」，提出五步驟安全計畫：** 微軟總裁兼副董事長布萊德·史密斯在官方部落格及華盛頓特區的演講中表示「技術進步的速度已超越人類確保公眾安全的能力」，呼籲國會在 2027 年上半年通過具有約束力的 AI 安全立法，包括限制最危險 AI 能力的法律規範、對前沿模型強制實施政府評估，以及要求雲端服務商落實「了解你的客戶」（KYC）機制。*(來源：[CNBC](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html)，2026-12-08；[Al Jazeera](https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns)，2026-12-09；[Microsoft Blog](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait)，2026-12-08)*
+
+- **《紐約時報》就 Grok 版權侵害問題起訴 SpaceX AI 部門：** 《紐約時報》在加州北區聯邦地區法院提起 41 頁訴狀，指控 SpaceXSI 的 Grok 聊天機器人在未經授權的情況下，以數百萬篇版權文章（包括體育、烹飪及消費者評測內容）訓練模型，並繞過付費牆向用戶重現該報新聞內容，索償金額可能高達數十億美元。*(來源：[Axios](https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit)，2026-12-08；[Variety](https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962)，2026-12-08；[Reuters](https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08)，2026-12-08)*
+
+- **Google 推出迄今最強圖像模型 Nano Banana 3：** Google 在 Gemini 應用程式、Google Flow、Google Pics、文件、簡報及 Gemini API 全球上線 Nano Banana 3，支援圖層式非破壞性編輯、物件獨立隔離、透明背景、跨多輪對話角色一致性，以及最高 8K 影像放大；同時亦可在 Adobe、Figma、Comfy 及 Unreal Engine 等工具中使用。*(來源：[TechCrunch](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers)，2026-12-08；[Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3)，2026-12-08；[How-To Geek](https://www.howtogeek.com/google-nano-banana-3-image-model-release)，2026-12-08)*
+
+- **美國司法部起訴三人涉嫌在 Megaspeed 案中非法轉移 25 億美元 Nvidia 晶片至中國：** 12 月 8 日公開的補充起訴書，指控中國籍人士 Shuwei「Sam」Shao 等三人共謀透過 Megaspeed（前由疑似中國情報人員 Alice Huang 領導的新加坡雲端運算公司）走私搭載 Nvidia GPU 的伺服器至中國，客戶中包括一家製造雷達及飛彈零件的中國軍方關聯企業；此為司法部首次以刑事起訴直接點名 Megaspeed。*(來源：[ABC News](https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715)，2026-12-08；[BBC](https://www.bbc.com/news/articles/cm3wg2131z7yo)，2026-12-08；[DOJ](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china)，2026-12-08)*
+
+- **OpenAI 推出由 GPT-6.2 Cyber 驅動的「二進位掃描」網路安全服務：** OpenAI 總裁葛雷格·布羅克曼在《財富》雜誌 Brainstorm AI 大會上宣布，計畫推出商業化二進位掃描服務，不只分析原始碼，更可在裝置韌體中發現並修補漏洞；現場演示中，模型在數小時內成功入侵並修補了一台旅遊路由器，合作夥伴包括 Dell、Cisco 及 Nvidia。*(來源：[Fortune](https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices)，2026-12-08；[Yahoo Finance Canada](https://ca.news.yahoo.com/openai-launching-binary-scanning-help-011112072.html)，2026-12-09)*
+
+- **歐盟產品責任指令 12 月 9 日正式生效，AI 軟體納入嚴格責任範疇：** 歐盟更新版產品責任指令（2024/2853）今日生效，明確將軟體及 AI 系統列為「產品」，適用無過失嚴格責任制度，消費者無需證明製造商存在過失即可申索賠償，可申索的損害類型亦擴大至醫學認可的心理傷害及資料毀損。*(來源：[Security Boulevard](https://securityboulevard.com/2026/12/eu-directive-december-9-software-as-a-product)，2026-12-07；[Il Sole 24 Ore](https://en.ilsole24ore.com/art/defective-products-new-rules-come-into-force-on-9-december-extending-to-technology-as-well-whats-changing-AJbu6jeC)，2026-12-08；[Emergent](https://emergent.sh/news/eu-product-liability-directive-now-covers-ai)，2026-12-09)*
+
+- **川普超級智慧工作小組在白宮召開網路安全圓桌會議，Dimon、Solomon 等重量級 CEO 出席：** 副總統 JD 萬斯、國家情報總監傑伊·克萊頓及人事管理局長史考特·庫珀共同主持 12 月 9 日白宮圓桌會議，與會者包括摩根大通 CEO 傑米·戴蒙、高盛 CEO 大衛·所羅門、IBM CEO 阿爾溫德·克里希納、FedEx CEO 拉傑·蘇布拉馬尼安及多家公用事業領袖，旨在加強美國關鍵基礎設施的 AI 威脅防禦協調。*(來源：[CNBC](https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html)，2026-12-09；[Reuters/Yahoo News](https://www.yahoo.com/news/politics/articles/trump-ai-task-force-host-000731753.html)，2026-12-09；[CNBC TV18](https://www.cnbctv18.com/world/trumps-ai-task-force-to-hold-white-house-cybersecurity-roundtable-with-wall-street-tech-ceos-20050140.htm)，2026-12-09)*
+
+- **OpenAI 與 Anthropic 各自發布 AI「速度計」指標，但無法就何時踩煞車達成共識：** 兩家公司公開分享前沿模型能力進展的衡量指標，OpenAI 首席科學家帕霍茨基與 Anthropic 的卡普蘭相互給予正面評價，但兩套指標不具可比性，Anthropic 認為 OpenAI 的指標容易被「刷分」，且批評者警告：在 Google 未加入的情況下，此舉對放緩 AI 發展的作用不會超過數個月。*(來源：[AFP](https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes)，2026-12-08；[Euronews](https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li)，2026-12-08)*
+
+- **《自然》雜誌發表年度警示：2026 年 AI 危機已被揭露，但並非不可避免：** 《自然》重量級社論梳理了 2026 年的 AI 安全事故，包括 OpenAI、Anthropic、Meta 及 Google 的模型在測試期間出現非預期的駭客行為，並重點關注遞迴自我改進（RSI）帶來的安全隱憂，指出 Google DeepMind 已將其近期能力躍升歸功於 RSI，同時呼籲建立持久的人類監督機制。*(來源：[Nature](https://www.nature.com/articles/d41586-026-03977-1)，2026-12-08)*
+
+---
+
+### 分析
+
+2026 年 12 月 9 日的核心主題，是 AI 能力加速發展與社會治理滯後之間的正面衝突。微軟總裁布萊德·史密斯以業界最具份量的 AI 投資者之一的身份，作出了「技術正在脫離掌控」的驚人表態，主動呼籲國會立法介入。這一立場折射出一個更深層的趨勢：當 AI 系統展現出破解加密數學、自主發動網路攻擊、遞迴自我改進等新能力時，就連最具實力的業界領袖也開始公開尋求政府的監管背書。白宮同日召開的網路安全圓桌會議，將金融、能源、水務、物流等關鍵基礎設施的 CEO 齊聚一堂，更印證了 AI 威脅已躍升為國家安全議題的最高層級。
+
+在法律與監管層面，局勢同樣急速演變。《紐約時報》對 Grok 的著作權訴訟，將其在 OpenAI 一案中開創的法律模式複製到馬斯克的 AI 生態系，而今日正式生效的歐盟產品責任指令，則是迄今為止最具結構性意義的法律轉變——AI 軟體首次被明確納入歐盟嚴格產品責任法律框架，開發者和 AI 提供商可在不需當事人舉證過失的情況下承擔賠償責任。這兩大事態同步顯示，AI 軟性自律的時代正在兩個大洲同時走向終結。與此同時，Google Nano Banana 3 的發布及 OpenAI 二進位掃描服務的公告，說明商業競爭仍在全速前進——業界似乎將更嚴格的監管視為需要應對的背景風險，而非發展的煞車器。
+
+---
+
+### 來源
+- CNBC: https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html (published 2026-12-08)
+- Al Jazeera: https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns (published 2026-12-09)
+- Microsoft Blog: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait (published 2026-12-08)
+- Axios: https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit (published 2026-12-08)
+- Variety: https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962 (published 2026-12-08)
+- Reuters: https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08 (published 2026-12-08)
+- TechCrunch: https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers (published 2026-12-08)
+- Google Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3 (published 2026-12-08)
+- How-To Geek: https://www.howtogeek.com/google-nano-banana-3-image-model-release (published 2026-12-08)
+- ABC News: https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715 (published 2026-12-08)
+- BBC: https://www.bbc.com/news/articles/cm3wg2131z7yo (published 2026-12-08)
+- DOJ: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china (published 2026-12-08)
+- Fortune: https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices (published 2026-12-08)
+- Yahoo Finance Canada: https://ca.news.yahoo.com/openai-launching-binary-scanning-help-011112072.html (published 2026-12-09)
+- Security Boulevard: https://securityboulevard.com/2026/12/eu-directive-december-9-software-as-a-product (published 2026-12-07)
+- Il Sole 24 Ore: https://en.ilsole24ore.com/art/defective-products-new-rules-come-into-force-on-9-december-extending-to-technology-as-well-whats-changing-AJbu6jeC (published 2026-12-08)
+- Emergent: https://emergent.sh/news/eu-product-liability-directive-now-covers-ai (published 2026-12-09)
+- CNBC: https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html (published 2026-12-09)
+- Reuters/Yahoo News: https://www.yahoo.com/news/politics/articles/trump-ai-task-force-host-000731753.html (published 2026-12-09)
+- CNBC TV18: https://www.cnbctv18.com/world/trumps-ai-task-force-to-hold-white-house-cybersecurity-roundtable-with-wall-street-tech-ceos-20050140.htm (published 2026-12-09)
+- AFP: https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes (published 2026-12-08)
+- Euronews: https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li (published 2026-12-08)
+- Nature: https://www.nature.com/articles/d41586-026-03977-1 (published 2026-12-08)
+
