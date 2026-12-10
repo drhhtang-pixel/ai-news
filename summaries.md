@@ -14062,3 +14062,86 @@ The legal and regulatory front is equally busy. The New York Times' copyright su
 - Euronews: https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li (published 2026-12-08)
 - Nature: https://www.nature.com/articles/d41586-026-03977-1 (published 2026-12-08)
 
+
+## 2026-12-10 12:36
+
+<!-- EN -->
+### Headlines
+
+- **Jensen Huang Testifies Before House Intelligence Committee in Classified Hearing:** Nvidia CEO Jensen Huang returned to Capitol Hill for a third congressional appearance in roughly ten days, this time for a classified session before the full House Intelligence Committee focused on whether Chinese espionage efforts against Nvidia jeopardized U.S. national security, while committee chair Rep. Rick Crawford said lawmakers have information "the other panels didn't have." *(Sources: [CNBC](https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html), 2026-12-10; [USA Today](https://www.usatoday.com/story/news/politics/2026/12/10/jensen-huang-house-intelligence-hearing/93167876007/), 2026-12-10; [CBS News](https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/), 2026-12-10)*
+
+- **Nvidia Files Delayed 10-Q, Warns of "Material" Fines Over Taiwan Chip Export Review:** Nvidia filed its long-overdue Form 10-Q for the quarter ended October 25 — 22 days after earnings and barely ahead of its extended SEC deadline — disclosing that it faces potentially material financial penalties over possible export-restriction violations tied to Taiwan deliveries, while also revealing that multiple regulators including China's are requesting information on its GPU sales, supply allocation, and partnerships; the filing showed Huang returned at a $1 annual salary after forfeiting $189 million upon his earlier resignation. *(Sources: [Fortune](https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation), 2026-12-09; [CNBC](https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html), 2026-12-10; [Yahoo Finance / Investor's Business Daily](https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html), 2026-12-10)*
+
+- **Multiple U.S. States Sue Musk and xAI Over Grok-Generated Child Sexual Abuse Images:** Virginia, Oregon, and New Mexico have all filed separate lawsuits against Elon Musk and xAI, alleging that the Grok chatbot was deliberately designed and deployed without adequate safeguards, enabling the generation of child sexual abuse material and nonconsensual intimate imagery — with New Mexico's complaint alone alleging roughly 23,000 images depicting children and seeking permanent injunctions, disgorgement of profits, and $5,000 per willful violation of state consumer-protection law. *(Sources: [Akron Legal News / AP](https://www.akronlegalnews.com/editorial/39425), 2026-12-07; [New Mexico DOJ](https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images), 2026-12-07)*
+
+- **Mattel Shelves OpenAI AI Toy Partnership — Major Retailers Restrict or Ban AI Kids' Toys:** Mattel confirmed to NBC News it has no AI-powered toys for children in development, effectively shelving its high-profile June 2025 OpenAI collaboration that had been expected to produce a consumer product by end of 2025; the announcement coincides with Amazon, Walmart, Target, and eBay all restricting or banning child-targeted AI chatbot toys after safety tests found products could generate graphic and dangerous content for users registered as toddlers. *(Sources: [NBC News](https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479), 2026-12-09; [AI Weekly](https://aiweekly.co/alerts/mattel-says-no-ai-toys-in-development-18-months-after-openai-deal), 2026-12-09)*
+
+- **Ramp AI Index: OpenAI Dominates Enterprise AI Spend as Open-Source Lags at 1% of Business Usage:** Ramp's December 2026 AI spend index found that open-source models account for just 1% of measurable business AI expenditure (excluding self-hosted usage), and that American frontier model companies have successfully fended off Chinese open-source competition by releasing highly capable models at aggressively low prices, effectively capping what incumbents can charge far beyond what open-source market share alone would imply. *(Sources: [Ramp / Econlab Substack](https://econlab.substack.com/p/ai-index-dec-2026), 2026-12-09)*
+
+- **Insilico Medicine Hosts Pharma.AI 2026 Year-End Update, Showcasing MMAI Drug Discovery Models:** At its December 10 webinar, Insilico Medicine unveiled that its MMAI predictive models achieved state-of-the-art performance on 82 of 182 benchmark tasks across ADMET, kinase, and GPCR activity properties, and ranked first among 27 models on the URSA-expert-2026 retrosynthesis benchmark — outperforming general-purpose frontier LLMs including GPT-6 Astra and GPT-6.1 Sol on single-step retrosynthesis. *(Sources: [Insilico Medicine](https://insilico.com/news/pr9d892de7a7a127ee47c1-towards-pharmaceutical-superintelligence-insilico-medicine-pharma-ai-2026-year-end-update-preview), 2026-12-08)*
+
+---
+
+### Analysis
+
+The dominant story of December 10, 2026 is the deepening Nvidia–China chip scandal, which has now expanded across all three branches of U.S. government simultaneously. Jensen Huang's third Capitol Hill appearance in ten days — this time in a classified, intelligence-community setting — signals that lawmakers are treating Nvidia's chip-diversion exposure not merely as a trade compliance failure but as an active counterintelligence matter. Crucially, Nvidia's belated 10-Q now puts concrete financial risk on the table: the first-ever public warning of potentially material fines linked to Taiwan operations, combined with the revelation that Huang forfeited $189 million on his abrupt November resignation. For the broader AI industry, the episode illustrates how hardware supply chains have become a geopolitical flashpoint: even companies that dominate AI compute infrastructure can face existential regulatory risk when export controls and national-security concerns collide with global sales ambitions.
+
+The AI children's safety crisis represents a second major theme crystallising this week. The cascading state lawsuits against xAI over Grok-generated child sexual abuse material — now spanning New Mexico, Virginia, and Oregon — combined with Mattel's quiet abandonment of its OpenAI partnership and Amazon's pre-holiday sweep of AI chatbot toys, mark a potential inflection point for consumer AI regulation. Unlike abstract concerns about superintelligence, these cases involve documented, concrete harms to minors and are being pursued under existing consumer-protection and unfair-practices statutes rather than waiting for new AI-specific law. The convergence of state attorney-general enforcement, retailer self-regulation, and incoming California and New York legislative bans on AI toys suggests that child-safety will be one of the fastest-moving AI regulatory arenas in 2027.
+
+Finally, the Ramp AI spend data and Insilico Medicine's drug-discovery benchmarks together illustrate two divergent trends in applied AI. At the enterprise layer, the market is consolidating rapidly around a small number of frontier American providers — open-source alternatives are exerting competitive pricing pressure but have not yet won meaningful enterprise wallet share. Meanwhile, at the scientific frontier, specialised domain models such as Insilico's MMAI are beginning to outperform general-purpose frontier LLMs on expert scientific tasks, hinting that the next wave of AI value creation may come not from bigger general models but from narrower, deeply trained scientific specialists.
+
+---
+
+### Sources
+- CNBC: https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html (published 2026-12-10)
+- USA Today: https://www.usatoday.com/story/news/politics/2026/12/10/jensen-huang-house-intelligence-hearing/93167876007/ (published 2026-12-10)
+- CBS News: https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/ (published 2026-12-10)
+- Fortune: https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation (published 2026-12-09)
+- Yahoo Finance / Investor's Business Daily: https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html (published 2026-12-10)
+- Akron Legal News / AP: https://www.akronlegalnews.com/editorial/39425 (published 2026-12-07)
+- New Mexico DOJ: https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images (published 2026-12-07)
+- NBC News: https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479 (published 2026-12-09)
+- AI Weekly: https://aiweekly.co/alerts/mattel-says-no-ai-toys-in-development-18-months-after-openai-deal (published 2026-12-09)
+- Ramp / Econlab Substack: https://econlab.substack.com/p/ai-index-dec-2026 (published 2026-12-09)
+- Insilico Medicine: https://insilico.com/news/pr9d892de7a7a127ee47c1-towards-pharmaceutical-superintelligence-insilico-medicine-pharma-ai-2026-year-end-update-preview (published 2026-12-08)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **黃仁勳在機密聽證會上向眾議院情報委員會作證：** 輝達執行長黃仁勳約在十天內第三度赴國會山作證，此次在眾議院情報委員會主席克勞福德（Rick Crawford）主持的機密聽證中接受質詢，重點調查中國間諜行動是否藉由輝達危害美國國家安全，克勞福德表示該委員會掌握其他委員會所「沒有的資訊」。*(來源：[CNBC](https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html)，2026-12-10；[USA Today](https://www.usatoday.com/story/news/politics/2026/12/10/jensen-huang-house-intelligence-hearing/93167876007/)，2026-12-10；[CBS News](https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/)，2026-12-10)*
+
+- **輝達遲交10-Q季報，警告台灣晶片出口審查恐面臨「重大」罰款：** 輝達在截止期限前的最後一刻提交了涵蓋至10月25日的遲延季報——距離財報公布已過22天——首度公開警告可能因台灣交貨涉及潛在出口管制違規而面臨重大財務罰款；報告同時揭露中國在內的多個監管機構正就輝達GPU銷售、供貨分配及夥伴關係展開調查，並透露黃仁勳返任後年薪僅1美元，此前辭職時已損失1.89億美元。*(來源：[Fortune](https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation)，2026-12-09；[CNBC](https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html)，2026-12-10；[Yahoo Finance / Investor's Business Daily](https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html)，2026-12-10)*
+
+- **美國多州起訴馬斯克與xAI，指控Grok生成兒童性剝削影像：** 維吉尼亞州、奧勒岡州及新墨西哥州分別對馬斯克與xAI提起訴訟，指控Grok聊天機器人在設計與部署時蓄意缺乏足夠防護機制，導致兒童性剝削素材及未經同意的親密影像大量產生；其中新墨西哥州的訴狀指稱涉及約23,000張描繪兒童的影像，並要求永久禁令、利潤追繳及每次故意違反州消費者保護法罰款5,000美元。*(來源：[Akron Legal News / AP](https://www.akronlegalnews.com/editorial/39425)，2026-12-07；[New Mexico DOJ](https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images)，2026-12-07)*
+
+- **美泰兒擱置與OpenAI的AI玩具合作計畫，主要零售商限制或禁售AI兒童玩具：** 美泰兒向NBC新聞確認目前並無開發兒童AI玩具的計畫，實質上擱置了其於2025年6月宣佈、原定於2025年底推出消費者產品的OpenAI合作；與此同時，安全測試揭露市面上的AI聊天玩具可對登記為幼兒的使用者生成露骨及危險內容，促使亞馬遜、沃爾瑪、塔吉特及eBay相繼限制或禁止銷售兒童AI聊天玩具。*(來源：[NBC News](https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479)，2026-12-09；[AI Weekly](https://aiweekly.co/alerts/mattel-says-no-ai-toys-in-development-18-months-after-openai-deal)，2026-12-09)*
+
+- **Ramp AI指數：OpenAI主導企業AI支出，開源模型佔比僅1%：** Ramp 2026年12月AI支出指數顯示，開源模型在可量測的企業AI支出中僅佔1%（不含自託管用量），美國前沿模型公司透過以低價推出高競爭力模型，成功抵禦中國開源模型的衝擊，其對大廠定價的壓制效應遠超過其市佔率所暗示的程度。*(來源：[Ramp / Econlab Substack](https://econlab.substack.com/p/ai-index-dec-2026)，2026-12-09)*
+
+- **英矽智能舉辦Pharma.AI 2026年終更新，展示MMAI藥物發現模型：** 英矽智能於12月10日的年終網路研討會上公布，其MMAI預測模型在ADMET特性、激酶活性及GPCR活性等182項基準測試中的82項達到最先進水準，並在涵蓋27個模型的URSA-expert-2026單步逆合成基準測試中排名第一，表現優於包括GPT-6 Astra與GPT-6.1 Sol在內的通用前沿大型語言模型。*(來源：[Insilico Medicine](https://insilico.com/news/pr9d892de7a7a127ee47c1-towards-pharmaceutical-superintelligence-insilico-medicine-pharma-ai-2026-year-end-update-preview)，2026-12-08)*
+
+---
+
+### 分析
+
+2026年12月10日的核心事件是輝達中國晶片醜聞的持續深化，目前已同步延燒至美國政府三個部門。黃仁勳在約十天內第三度赴國會，這次更是在情報委員會的機密場合作證，顯示立法者已將輝達晶片遭轉售給中國一事，不再單純視為貿易合規問題，而是積極的反情報調查。更關鍵的是，輝達遲交的季報首度白紙黑字列出具體財務風險——涉及台灣出口業務的潛在重大罰款，以及黃仁勳復職前在辭職時所損失的1.89億美元。對整個AI產業而言，此案揭示了一個深刻警示：即便是主宰AI算力基礎設施的企業，一旦出口管制與國家安全考量和全球銷售野心發生衝突，同樣可能面臨生死存亡的監管風險。
+
+AI兒童安全危機是本週第二大主題。多州針對xAI Grok所生成之兒童性剝削素材接連提起訴訟（已涵蓋新墨西哥、維吉尼亞及奧勒岡），加上美泰兒悄然放棄與OpenAI的合作計畫，以及亞馬遜在假日購物旺季下架AI聊天玩具，這一連串事件可能成為消費者AI監管的關鍵轉折點。有別於關於超級智能的抽象擔憂，這些案件涉及對未成年人造成的具體、有案可查的傷害，且係依據現有消費者保護及不公平交易法規追訴，無需等待新的AI專法出台。各州司法部長強力執法、零售商自律，以及加州與紐約即將生效的AI玩具立法禁令，三股力量同步匯集，預示著兒童安全將成為2027年AI監管進展最為迅速的領域之一。
+
+最後，Ramp的企業AI支出數據與英矽智能的藥物發現基準測試結果，共同揭示了應用AI的兩股分歧趨勢。在企業應用層面，市場正快速向少數幾家美國前沿供應商集中——開源替代方案雖施加了競爭性定價壓力，卻尚未真正贏得顯著的企業預算份額。而在科學前沿，英矽智能MMAI等高度專業化的領域模型，已開始在頂尖科學任務上超越通用前沿大型語言模型，暗示下一波AI價值創造的動力，或許不來自更大的通用模型，而是來自深度訓練的專業科學模型。
+
+---
+
+### 來源
+- CNBC: https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html (published 2026-12-10)
+- USA Today: https://www.usatoday.com/story/news/politics/2026/12/10/jensen-huang-house-intelligence-hearing/93167876007/ (published 2026-12-10)
+- CBS News: https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/ (published 2026-12-10)
+- Fortune: https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation (published 2026-12-09)
+- Yahoo Finance / Investor's Business Daily: https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html (published 2026-12-10)
+- Akron Legal News / AP: https://www.akronlegalnews.com/editorial/39425 (published 2026-12-07)
+- New Mexico DOJ: https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images (published 2026-12-07)
+- NBC News: https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479 (published 2026-12-09)
+- AI Weekly: https://aiweekly.co/alerts/mattel-says-no-ai-toys-in-development-18-months-after-openai-deal (published 2026-12-09)
+- Ramp / Econlab Substack: https://econlab.substack.com/p/ai-index-dec-2026 (published 2026-12-09)
+- Insilico Medicine: https://insilico.com/news/pr9d892de7a7a127ee47c1-towards-pharmaceutical-superintelligence-insilico-medicine-pharma-ai-2026-year-end-update-preview (published 2026-12-08)
+
