@@ -14244,3 +14244,98 @@ The product and infrastructure news tells a parallel story of intense competitiv
 - Globe and Mail: https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9229774/nvidias-private-investments-jumped-from-8-billion-to-62-billion-in-a-year (published 2026-12-10)
 - InvestmentNews: https://www.investmentnews.com/equities/nvidias-jensen-huang-pay-slashed-to-1-amid-sec-investigation/269409 (published 2026-12-10)
 
+
+## 2026-12-12 13:24
+
+<!-- EN -->
+### Headlines
+
+- **OpenAI Launches GPT-6.3 Astra — New Flagship With Native Audio/Video Perception and 24-Hour Persistent Mode:** OpenAI released GPT-6.3 Astra, its new flagship model featuring native simultaneous audio and video comprehension, a "Persistent mode" allowing autonomous work for over 24 hours, and benchmark-topping performance on coding and professional tasks at one-tenth the cost-per-task of Claude Fable 5.2. *(Sources: [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra), 2026-12-12; [VentureBeat](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode), 2026-12-11; [Fortune](https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not), 2026-12-11)*
+
+- **California Governor Newsom Issues Executive Order With AI Emergency Shutoff and RSI Caps:** Governor Gavin Newsom signed a sweeping executive order directing state agencies to prepare for mandatory AI safety standards including emergency shutdown authority for dangerous systems, formal limits on recursive self-improvement (RSI), and stronger encryption requirements, feeding into pending state legislation. *(Sources: [Office of the Governor of California](https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation), 2026-12-11)*
+
+- **Maryland Governor Declares State of Emergency Over AI-Driven Cyberattacks:** Governor Wes Moore declared a statewide emergency in response to a wave of AI-driven cybersecurity incidents, including one that knocked Maryland's Unemployment Insurance system (BEACON) offline, pledging a whole-of-government response to harden critical infrastructure against AI-enabled threats. *(Sources: [Office of Governor Wes Moore (Maryland)](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc), 2026-12-11)*
+
+- **CIA Begins Sharing Classified Intelligence on China's AI Program With U.S. Tech Firms:** The CIA has established a new internal unit to brief top American AI companies — reportedly including OpenAI, Anthropic, Google, Meta, and xAI — on classified intelligence about China's AI activities, breaking with a longstanding policy against using espionage-gathered information for private commercial advantage. *(Sources: [Anadolu Agency](https://www.aa.com.tr/en/world/cia-sharing-classified-intelligence-on-chinas-ai-activities-with-us-tech-companies-report/4152618), 2026-12-09; [Fox News](https://www.foxnews.com/us/former-cia-executive-details-top-secret-chinese-intel-ai-firms-openai-anthropic-receiving), 2026-12-11)*
+
+- **Congress Holds Twin AI Hearings: Policy Landscape and Encryption Readiness:** The House Judiciary Subcommittee held "Agents of Change: The Current State of Artificial Intelligence Policy" while the House Homeland Security Subcommittee simultaneously convened "Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident," with witnesses warning that a major AI-enabled cyberattack on U.S. critical infrastructure is now more likely than not in 2027. *(Sources: [House Judiciary Committee](https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy), 2026-12-08; [AI Now Institute](https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security), 2026-12-10; [South China Morning Post](https://www.scmp.com/news/us/article/3377658/ai-accelerates-encryption-deadlines-us-lawmakers-warn-chinese-cyber-threats), date unknown)*
+
+- **House Minority Leader Jeffries Vows Aggressive AI Safety Legislation in Democrats' First 100 Days:** Incoming House Speaker Hakeem Jeffries pledged that Democrats will move decisively on AI safety within the first 100 days of the new Congress starting January 3, citing rogue AI agents, recursive self-improvement, and frontier model risks as urgent threats to "the American way of life." *(Sources: [The Hill](https://thehill.com/homenews/6275524-democrats-plan-ai-legislation), 2026-12-11)*
+
+- **Ai2 and Google Cloud Preview Next OLMo — a 72.6B-Parameter Open MoE Model Trained on 3,072 TPUs:** At NeurIPS 2026 in Atlanta, the Allen Institute for AI revealed its next OLMo model, a 72.6-billion-parameter mixture-of-experts system pretrained on 14 trillion tokens in just 17.8 days using 3,072 Cloud TPU v4 chips, using roughly 70% less compute than its predecessor, with a full open release of weights, data, and code targeted for early 2027. *(Sources: [Ai2](https://allenai.org/blog/google-cloud-neurips), 2026-12-10; [Emergent](https://emergent.sh/news/ai2-previews-next-olmo-targeting-early-2027-release), 2026-12-12; [MLQ.ai](https://mlq.ai/news/ai2-and-google-cloud-pretrain-726b-olmo-moe-on-14-trillion-tokens-in-178-days-using-3072-tpus), 2026-12-10)*
+
+- **OECD–Google Global AI Survey: 60–75% of Adults Use Generative AI, But Only 6% Do So Daily for Work:** The OECD's landmark Global Economic Survey on AI, developed with Google and Ipsos across 62 countries and 70,000+ respondents, finds generative AI adoption is widespread but "still shallow," with daily workplace use averaging just 6% of adults — though current adoption already implies productivity gains of 0.2–0.6 percentage points of annual multifactor productivity growth. *(Sources: [OECD](https://www.oecd.org/en/about/news/media-advisories/2026/12/oecd-to-launch-global-economic-survey-on-ai-on-11-december-in-London.html), 2026-12-08; [Wall Street Journal](https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53), 2026-12-11)*
+
+- **Naver Prepares to Launch "Bud" Personal AI Agent as Early as December 16:** South Korean internet giant Naver is completing final employee testing of a standalone personal AI agent named "Bud," with industry sources citing December 16 as the most likely launch date, as the company targets a 2026 release. *(Sources: [Emergent](https://emergent.sh/news/naver-bud-ai-agent-could-launch-december-16), 2026-12-12)*
+
+### Analysis
+
+The release of OpenAI's GPT-6.3 Astra — arriving just 24 days after GPT-6.2 Astra amid user complaints — underscores how the frontier model race has entered a phase of rapid, iterative releases rather than milestone-based launches. The model's "Persistent mode" (24-hour autonomous task execution) and native audio-video perception represent architectural steps toward true agentic operation, moving beyond patched-together pipelines. This compressed release cadence creates compounding pressure on rivals Anthropic and Google, both of whom are explicitly named as performance benchmarks in OpenAI's announcement. Meanwhile, Ai2's OLMo preview at NeurIPS shows the open-source community matching closed-frontier capability curves using dramatically less compute, suggesting efficiency is becoming the new frontier battleground — a trend that could reshape the cost economics of AI for every actor in the ecosystem.
+
+The governance picture is becoming simultaneously more urgent and more fragmented. Within a single week: California's governor issued an executive order with emergency AI shutoff powers and RSI limits; Maryland's governor declared a cyber-emergency directly attributable to AI-driven attacks; two House subcommittees held back-to-back hearings warning of imminent AI-enabled infrastructure catastrophe; and the CIA quietly broke with decades of policy to begin sharing classified China AI intelligence with private companies. These developments collectively signal that the gap between AI capability and institutional readiness to manage it is now being felt at the state and federal level in real, operational terms — not just in policy debates. The incoming Democratic majority's pledge to legislate on AI safety within its first 100 days adds yet another legislative vector to an already crowded field, setting the stage for a potential clash with the Trump administration's pro-development stance in early 2027.
+
+### Sources
+- OpenAI: https://openai.com/index/introducing-gpt-6-3-astra (published 2026-12-12)
+- VentureBeat: https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode (published 2026-12-11)
+- Fortune: https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not (published 2026-12-11)
+- Office of the Governor of California: https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation (published 2026-12-11)
+- Office of Governor Wes Moore (Maryland): https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc (published 2026-12-11)
+- Anadolu Agency: https://www.aa.com.tr/en/world/cia-sharing-classified-intelligence-on-chinas-ai-activities-with-us-tech-companies-report/4152618 (published 2026-12-09)
+- Fox News: https://www.foxnews.com/us/former-cia-executive-details-top-secret-chinese-intel-ai-firms-openai-anthropic-receiving (published 2026-12-11)
+- House Judiciary Committee: https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy (published 2026-12-08)
+- AI Now Institute: https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security (published 2026-12-10)
+- South China Morning Post: https://www.scmp.com/news/us/article/3377658/ai-accelerates-encryption-deadlines-us-lawmakers-warn-chinese-cyber-threats (published date unknown)
+- The Hill: https://thehill.com/homenews/6275524-democrats-plan-ai-legislation (published 2026-12-11)
+- Ai2: https://allenai.org/blog/google-cloud-neurips (published 2026-12-10)
+- Emergent: https://emergent.sh/news/ai2-previews-next-olmo-targeting-early-2027-release (published 2026-12-12)
+- MLQ.ai: https://mlq.ai/news/ai2-and-google-cloud-pretrain-726b-olmo-moe-on-14-trillion-tokens-in-178-days-using-3072-tpus (published 2026-12-10)
+- OECD: https://www.oecd.org/en/about/news/media-advisories/2026/12/oecd-to-launch-global-economic-survey-on-ai-on-11-december-in-London.html (published 2026-12-08)
+- Wall Street Journal: https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53 (published 2026-12-11)
+- Emergent: https://emergent.sh/news/naver-bud-ai-agent-could-launch-december-16 (published 2026-12-12)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **OpenAI 發布 GPT-6.3 Astra——具備原生音訊/視訊感知及 24 小時持續作業模式的新旗艦：** OpenAI 推出最新旗艦模型 GPT-6.3 Astra，具備原生同步音訊與視訊理解能力，新增「持續模式」可自主運作超過 24 小時，並在編碼和專業任務基準測試中超越競爭對手，每項任務成本僅為 Claude Fable 5.2 的十分之一。*(來源：[OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)，2026-12-12；[VentureBeat](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode)，2026-12-11；[Fortune](https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not)，2026-12-11)*
+
+- **加州州長 Newsom 簽署行政命令，設立 AI 緊急關閉機制及遞歸自我改善上限：** 加州州長 Gavin Newsom 簽署了一項全面的行政命令，指示州政府機構準備強制性 AI 安全標準，包括對危險系統的緊急關閉授權、對遞歸自我改善（RSI）的正式限制，以及更強的加密要求，以推動相關立法進展。*(來源：[Office of the Governor of California](https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation)，2026-12-11)*
+
+- **馬里蘭州長就 AI 驅動網路攻擊宣布緊急狀態：** 州長 Wes Moore 針對一連串 AI 驅動的網路安全事件宣布全州緊急狀態，其中包括令馬里蘭州失業保險系統（BEACON）下線的攻擊，誓言以全政府方式強化關鍵基礎設施抵禦 AI 威脅。*(來源：[Office of Governor Wes Moore (Maryland)](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc)，2026-12-11)*
+
+- **CIA 開始向美國科技公司分享中國 AI 計畫的機密情報：** 中情局成立了一個新內部單位，向包括 OpenAI、Anthropic、Google、Meta 和 xAI 在內的頂尖美國 AI 公司提供有關中國 AI 活動的機密情報，打破了長期以來禁止將間諜情報用於商業目的的政策。*(來源：[Anadolu Agency](https://www.aa.com.tr/en/world/cia-sharing-classified-intelligence-on-chinas-ai-activities-with-us-tech-companies-report/4152618)，2026-12-09；[Fox News](https://www.foxnews.com/us/former-cia-executive-details-top-secret-chinese-intel-ai-firms-openai-anthropic-receiving)，2026-12-11)*
+
+- **國會召開雙重 AI 聽證會：政策格局與加密準備程度：** 眾議院司法小委員會舉行「變革推手：人工智慧政策現況」聽證，與此同時眾議院國土安全小委員會同步召開「不是如果，而是何時：前沿 AI、加密風險與美國應對重大事件的準備」聽證，證人警告 2027 年 AI 驅動的重大網路攻擊打擊美國關鍵基礎設施的可能性已超過五成。*(來源：[House Judiciary Committee](https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy)，2026-12-08；[AI Now Institute](https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security)，2026-12-10；[South China Morning Post](https://www.scmp.com/news/us/article/3377658/ai-accelerates-encryption-deadlines-us-lawmakers-warn-chinese-cyber-threats)，日期不明)*
+
+- **眾議院少數黨領袖 Jeffries 承諾在民主黨執政百日內推動積極 AI 安全立法：** 即將接任眾議院議長的 Hakeem Jeffries 承諾，民主黨將在 1 月 3 日新國會開議後百日內果斷行動，應對 AI 安全危機，點名流氓 AI 代理、遞歸自我改善及前沿模型風險為迫切威脅。*(來源：[The Hill](https://thehill.com/homenews/6275524-democrats-plan-ai-legislation)，2026-12-11)*
+
+- **Ai2 與 Google Cloud 在 NeurIPS 展示下一代 OLMo——726 億參數開源混合專家模型：** 艾倫人工智慧研究所在亞特蘭大 NeurIPS 2026 大會上揭示下一代 OLMo 模型，這是一個擁有 726 億總參數的混合專家系統，使用 3,072 個 Cloud TPU v4 晶片在 17.8 天內完成 14 兆 token 的預訓練，計算量較前代節省約 70%，計畫於 2027 年初全面開源發布。*(來源：[Ai2](https://allenai.org/blog/google-cloud-neurips)，2026-12-10；[Emergent](https://emergent.sh/news/ai2-previews-next-olmo-targeting-early-2027-release)，2026-12-12；[MLQ.ai](https://mlq.ai/news/ai2-and-google-cloud-pretrain-726b-olmo-moe-on-14-trillion-tokens-in-178-days-using-3072-tpus)，2026-12-10)*
+
+- **OECD–Google 全球 AI 調查：60–75% 成年人使用生成式 AI，但每日工作使用率僅 6%：** OECD 聯合 Google 和 Ipsos 在 62 國超過 7 萬名受訪者中進行的里程碑式全球 AI 調查發現，生成式 AI 採用廣泛但「仍屬淺層」，成年人每日在工作中使用 AI 的比例平均僅 6%，但現有採用程度已意味著每年多因素生產率可提升 0.2 至 0.6 個百分點。*(來源：[OECD](https://www.oecd.org/en/about/news/media-advisories/2026/12/oecd-to-launch-global-economic-survey-on-ai-on-11-december-in-London.html)，2026-12-08；[Wall Street Journal](https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53)，2026-12-11)*
+
+- **韓國 Naver 最快將於 12 月 16 日推出「Bud」個人 AI 代理：** 韓國網路巨頭 Naver 正在完成名為「Bud」的獨立個人 AI 代理的員工內部測試，業界消息人士指出 12 月 16 日最有可能是發布日期，公司目標在 2026 年底前推出。*(來源：[Emergent](https://emergent.sh/news/naver-bud-ai-agent-could-launch-december-16)，2026-12-12)*
+
+### 分析
+
+OpenAI 推出 GPT-6.3 Astra——距 GPT-6.2 Astra 僅 24 天，且在用戶投訴後火速回應——說明前沿模型競爭已進入快速迭代發布的新階段，而非過去的里程碑式大版本更新。「持續模式」（24 小時自主任務執行）與原生音訊視訊感知代表了真正代理操作的架構性躍進，超越了過去拼湊式的工具管線設計。這種壓縮的發布節奏對 Anthropic 和 Google 形成複合壓力，兩者均被明確列為 OpenAI 公告中的性能比較標的。與此同時，Ai2 在 NeurIPS 展示的 OLMo 預覽顯示，開源社群正以大幅更少的算力追上閉源前沿能力，暗示效率已成為新的競爭前線——這一趨勢可能重塑整個生態系統的 AI 成本經濟學。
+
+在治理層面，局勢同時變得更加緊迫也更加碎片化。短短一週內：加州州長簽署行政命令授予 AI 緊急關閉權及 RSI 限制；馬里蘭州長宣布直接歸因於 AI 攻擊的網路緊急狀態；兩個眾議院小委員會連續舉行聽證，警告 AI 驅動基礎設施災難的迫在眉睫；CIA 也悄悄打破數十年慣例，開始向私人企業分享中國 AI 機密情報。這些發展共同表明，AI 能力與機構管控能力之間的鴻溝，已在州和聯邦層面以真實、可操作的方式顯現，而非停留於政策辯論。即將掌權的民主黨多數派承諾在百日內立法應對 AI 安全，又在已然擁擠的政策領域增添新的立法向量，為 2027 年初與特朗普政府的親發展立場爆發潛在衝突埋下伏筆。
+
+### 來源
+- OpenAI: https://openai.com/index/introducing-gpt-6-3-astra (published 2026-12-12)
+- VentureBeat: https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode (published 2026-12-11)
+- Fortune: https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not (published 2026-12-11)
+- Office of the Governor of California: https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation (published 2026-12-11)
+- Office of Governor Wes Moore (Maryland): https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc (published 2026-12-11)
+- Anadolu Agency: https://www.aa.com.tr/en/world/cia-sharing-classified-intelligence-on-chinas-ai-activities-with-us-tech-companies-report/4152618 (published 2026-12-09)
+- Fox News: https://www.foxnews.com/us/former-cia-executive-details-top-secret-chinese-intel-ai-firms-openai-anthropic-receiving (published 2026-12-11)
+- House Judiciary Committee: https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy (published 2026-12-08)
+- AI Now Institute: https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security (published 2026-12-10)
+- South China Morning Post: https://www.scmp.com/news/us/article/3377658/ai-accelerates-encryption-deadlines-us-lawmakers-warn-chinese-cyber-threats (published date unknown)
+- The Hill: https://thehill.com/homenews/6275524-democrats-plan-ai-legislation (published 2026-12-11)
+- Ai2: https://allenai.org/blog/google-cloud-neurips (published 2026-12-10)
+- Emergent: https://emergent.sh/news/ai2-previews-next-olmo-targeting-early-2027-release (published 2026-12-12)
+- MLQ.ai: https://mlq.ai/news/ai2-and-google-cloud-pretrain-726b-olmo-moe-on-14-trillion-tokens-in-178-days-using-3072-tpus (published 2026-12-10)
+- OECD: https://www.oecd.org/en/about/news/media-advisories/2026/12/oecd-to-launch-global-economic-survey-on-ai-on-11-december-in-London.html (published 2026-12-08)
+- Wall Street Journal: https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53 (published 2026-12-11)
+- Emergent: https://emergent.sh/news/naver-bud-ai-agent-could-launch-december-16 (published 2026-12-12)
+
