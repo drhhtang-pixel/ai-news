@@ -14339,3 +14339,92 @@ OpenAI 推出 GPT-6.3 Astra——距 GPT-6.2 Astra 僅 24 天，且在用戶投�
 - Wall Street Journal: https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53 (published 2026-12-11)
 - Emergent: https://emergent.sh/news/naver-bud-ai-agent-could-launch-december-16 (published 2026-12-12)
 
+
+## 2026-12-13 11:17
+
+<!-- EN -->
+### Headlines
+
+- **GPT-6.3 Astra Scores Perfect 20/20 on Hardest Radiology Cases, Outperforming 230 Radiologists:** OpenAI president Greg Brockman amplified a user benchmark showing GPT-6.3 Astra answered all 20 of the most difficult radiology cases correctly — the first AI model to do so — outperforming a cohort of 230 human radiologists, though the result is an informal test rather than a peer-reviewed clinical study. *(Sources: [CryptoBriefing](https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim), 2026-12-12; [TokenPost](https://www.tokenpost.com/news/technology/73909), 2026-12-12)*
+
+- **AI Firm Finds Chinese Code in 22 Security-Vetted US Military Software Packages; Air Force Locks Down Platform One:** American Intelligence, an AI-focused national security company, identified software dependencies linked to Alibaba, Huawei, Tencent, and Baidu — plus components from Russia's Yandex — inside Iron Bank, the US Air Force's vetted software repository for weapons systems; the Air Force subsequently restricted access to its Platform One delivery system. *(Sources: [Yahoo News](https://www.yahoo.com/news/us/articles/ai-firm-found-chinese-code-173548337.html), 2026-12-11; [Modern Diplomacy](https://moderndiplomacy.eu/2026/12/11/chinese-code-discovery-prompts-us-air-force-to-tighten-software-security), 2026-12-11)*
+
+- **VP Vance Warns CEOs of "Revolution" If AI Gains Are Not Shared With Workers:** At the G20 Business Roundtable in Miami on December 12, Vice President JD Vance urged more than 250 top executives to give workers equity stakes as AI-driven productivity rises, explicitly rejecting universal basic income and warning of social unrest if wealth remains concentrated at the top. *(Sources: [Axios](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains), 2026-12-12; [NY Post](https://nypost.com/2026/12/12/us-news/jd-vance-warns-ceos-of-revolution-if-ai-boom-fails-to-lift-workers-wages), 2026-12-12; [ExplainX.ai](https://explainx.ai/blog/jd-vance-g20-ceos-worker-stock-ai-productivity-revolution-december-2026), 2026-12-13)*
+
+- **Australia PM Presses Altman, Amodei, and Pichai to Combat AI-Fueled Cyberattack Wave at G20:** Australian Prime Minister Anthony Albanese arrived in Miami ahead of the G20 summit and held bilateral meetings with OpenAI's Sam Altman, Anthropic's Dario Amodei, and Google's Sundar Pichai, warning AI firms they must "be a solution, not an accelerant" after a surge of AI-enabled cyberattacks hit Woolworths, National Australia Bank, and Australia Post. *(Sources: [ABC Australia](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938), 2026-12-13; [Australian Financial Review](https://www.afr.com/politics/federal/us-tech-giants-must-help-stop-the-cyber-hacks-pm-will-tell-ai-bosses-20261213-p61m0h), 2026-12-13; [Anadolu Agency](https://aa.com.tr/en/asia-pacific/australian-premier-urges-us-ai-companies-to-help-combat-global-hacking-wave-ahead-of-g20-summit/4157189), 2026-12-13)*
+
+- **DeepSeek Eyes $250 Billion Valuation in Planned Shanghai IPO:** Reuters reported that Chinese AI lab DeepSeek is internally targeting a ~$250 billion valuation for a listing on Shanghai's STAR Market, nearly triple its October valuation of ~$90 billion, with an application filing target of February 6, 2027 and a potential debut around mid-2027 — though the timetable and figures are not yet finalised. *(Sources: [Silicon Republic](https://www.siliconrepublic.com/business/reuters-deepseek-china-250bn-ai-us-2027-february), 2026-12-10; [MLQ.ai](https://mlq.ai/news/deepseek-targets-250-billion-shanghai-star-market-ipo-with-february-filing-reuters-reports), 2026-12-10)*
+
+- **MiniMax Delays Open Weights for M4 Flagship Over Encryption-Breaking Capabilities:** MiniMax AI safety head Atum Li told the South China Morning Post that the company is withholding public weights for its 2.74-trillion-parameter M4 model — originally billed as open-weight — after internal tests found it could compromise encryption algorithms previously submitted to NIST; a restricted "Cyber edition" will be made available only to vetted research institutions. *(Sources: [MLQ.ai](https://mlq.ai/news/chinese-ai-lab-minimax-restricts-m4-capabilities-and-delays-open-weights-over-encryption-breaking-risks), 2026-12-07; [Hardware Busters](https://hwbusters.com/news/minimax-m4-weights-go-on-hold-as-the-lab-fences-off-its-codebreaking-skills-and-deepseek-weighs-the-same-move), 2026-12-10)*
+
+- **OpenAI Launches Dotmail, Giving ChatGPT Dots Their Own Email Addresses:** OpenAI began rolling out Dotmail on December 8, assigning each ChatGPT Dot agent its own permanent email address (e.g., name@dotmail.com), allowing users to CC, forward threads, or assign tasks directly by email without connecting a Gmail or Outlook inbox; the feature is live for Pro and Business subscribers, with Plus to follow. *(Sources: [9to5Mac](https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up), 2026-12-08; [MLQ.ai](https://mlq.ai/news/openai-gives-chatgpt-dots-their-own-email-addresses-with-dotmail), 2026-12-09; [Testing Catalog](https://www.testingcatalog.com/openai-gives-chatgpt-dots-their-own-email-with-dotmail), 2026-12-09)*
+
+### Analysis
+
+This week's news reflects a sharp acceleration in AI's collision with two deeply sensitive domains: national security and economic equity. The discovery of Chinese and Russian code inside 22 US Air Force software packages — flagged by an AI-powered audit tool — underscores that the same AI capabilities being used to defend systems are also creating new attack surfaces and supply-chain vulnerabilities. Simultaneously, MiniMax's decision to withhold the weights of its M4 model because it can break candidate NIST encryption algorithms is a watershed moment: a leading Chinese open-weight lab is now voluntarily restricting its own release over dual-use fears, echoing moves already seen from DeepSeek and mirroring US lab behaviour. These parallel decisions suggest a rare and emerging global consensus that the most capable AI systems may be too dangerous to distribute freely — regardless of the lab's country of origin.
+
+On the geopolitical and economic fronts, the G20 summit in Miami is shaping up as a pivotal AI governance moment. Australia's prime minister personally lobbying the CEOs of OpenAI, Anthropic, and Google to help stop AI-fuelled cyberattacks illustrates how governments are now treating frontier AI labs as quasi-sovereign actors whose cooperation is essential for national resilience. Meanwhile, VP Vance's "revolution" warning to Business Roundtable CEOs signals that the Trump administration is acutely aware of the political backlash risk from AI-driven inequality — and is reaching for a worker-ownership model rather than regulation or redistribution as the safety valve. DeepSeek's reported $250 billion IPO ambitions, nearly triple its October valuation, adds a further competitive dimension: a successful Shanghai listing would give China's leading AI lab the capital firepower to challenge US incumbents on compute, talent, and model capability at precisely the moment Washington is tightening export controls.
+
+---
+
+### Sources
+- CryptoBriefing: https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim (published 2026-12-12)
+- TokenPost: https://www.tokenpost.com/news/technology/73909 (published 2026-12-12)
+- Yahoo News: https://www.yahoo.com/news/us/articles/ai-firm-found-chinese-code-173548337.html (published 2026-12-11)
+- Modern Diplomacy: https://moderndiplomacy.eu/2026/12/11/chinese-code-discovery-prompts-us-air-force-to-tighten-software-security (published 2026-12-11)
+- Axios: https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains (published 2026-12-12)
+- NY Post: https://nypost.com/2026/12/12/us-news/jd-vance-warns-ceos-of-revolution-if-ai-boom-fails-to-lift-workers-wages (published 2026-12-12)
+- ExplainX.ai: https://explainx.ai/blog/jd-vance-g20-ceos-worker-stock-ai-productivity-revolution-december-2026 (published 2026-12-13)
+- ABC Australia: https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938 (published 2026-12-13)
+- Australian Financial Review: https://www.afr.com/politics/federal/us-tech-giants-must-help-stop-the-cyber-hacks-pm-will-tell-ai-bosses-20261213-p61m0h (published 2026-12-13)
+- Anadolu Agency: https://aa.com.tr/en/asia-pacific/australian-premier-urges-us-ai-companies-to-help-combat-global-hacking-wave-ahead-of-g20-summit/4157189 (published 2026-12-13)
+- Silicon Republic: https://www.siliconrepublic.com/business/reuters-deepseek-china-250bn-ai-us-2027-february (published 2026-12-10)
+- MLQ.ai: https://mlq.ai/news/deepseek-targets-250-billion-shanghai-star-market-ipo-with-february-filing-reuters-reports (published 2026-12-10)
+- MLQ.ai: https://mlq.ai/news/chinese-ai-lab-minimax-restricts-m4-capabilities-and-delays-open-weights-over-encryption-breaking-risks (published 2026-12-07)
+- Hardware Busters: https://hwbusters.com/news/minimax-m4-weights-go-on-hold-as-the-lab-fences-off-its-codebreaking-skills-and-deepseek-weighs-the-same-move (published 2026-12-10)
+- 9to5Mac: https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up (published 2026-12-08)
+- MLQ.ai: https://mlq.ai/news/openai-gives-chatgpt-dots-their-own-email-addresses-with-dotmail (published 2026-12-09)
+- Testing Catalog: https://www.testingcatalog.com/openai-gives-chatgpt-dots-their-own-email-with-dotmail (published 2026-12-09)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **GPT-6.3 Astra 在最難放射科案例中獲得滿分，超越 230 位放射科醫師：** OpenAI 總裁 Greg Brockman 轉發用戶測試結果，顯示 GPT-6.3 Astra 在 20 道最高難度放射科題目中全部答對，成為首個做到此成績的 AI 模型，表現超越 230 位人類放射科醫師，惟該測試為非正式評估，並非經同行評審的臨床研究。*(來源：[CryptoBriefing](https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim)，2026-12-12；[TokenPost](https://www.tokenpost.com/news/technology/73909)，2026-12-12)*
+
+- **AI 公司在 22 個通過安全審查的美軍軟體包中發現中國程式碼，美國空軍封鎖 Platform One：** 專注國家安全的 AI 公司 American Intelligence 發現美國空軍武器系統軟體倉庫 Iron Bank 中，存在阿里巴巴、華為、騰訊、百度及俄羅斯 Yandex 的程式碼依賴項；空軍隨後限制其旗艦軟體交付平台 Platform One 的存取權限。*(來源：[Yahoo News](https://www.yahoo.com/news/us/articles/ai-firm-found-chinese-code-173548337.html)，2026-12-11；[Modern Diplomacy](https://moderndiplomacy.eu/2026/12/11/chinese-code-discovery-prompts-us-air-force-to-tighten-software-security)，2026-12-11)*
+
+- **副總統萬斯警告 CEO：若 AI 紅利不惠及勞工，將引發「革命」：** 在 12 月 12 日邁阿密 G20 商業圓桌會議上，副總統 JD 萬斯敦促逾 250 位頂級企業高管，隨著 AI 推動生產力提升，應讓員工獲得股權，明確拒絕以全民基本收入作為解方，並警告若財富持續集中於頂層，將引發社會動盪。*(來源：[Axios](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains)，2026-12-12；[NY Post](https://nypost.com/2026/12/12/us-news/jd-vance-warns-ceos-of-revolution-if-ai-boom-fails-to-lift-workers-wages)，2026-12-12；[ExplainX.ai](https://explainx.ai/blog/jd-vance-g20-ceos-worker-stock-ai-productivity-revolution-december-2026)，2026-12-13)*
+
+- **澳洲總理在 G20 峰會前向 Altman、Amodei 及 Pichai 施壓，要求應對 AI 網路攻擊浪潮：** 澳洲總理安東尼·阿爾巴尼斯抵達邁阿密出席 G20 峰會，並分別與 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei 及 Google 的 Sundar Pichai 進行雙邊會面，警告 AI 企業必須「成為解決方案，而非推波助瀾者」，此前澳洲 Woolworths、澳洲國家銀行及澳洲郵政均遭受 AI 驅動的網路攻擊。*(來源：[ABC Australia](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938)，2026-12-13；[Australian Financial Review](https://www.afr.com/politics/federal/us-tech-giants-must-help-stop-the-cyber-hacks-pm-will-tell-ai-bosses-20261213-p61m0h)，2026-12-13；[Anadolu Agency](https://aa.com.tr/en/asia-pacific/australian-premier-urges-us-ai-companies-to-help-combat-global-hacking-wave-ahead-of-g20-summit/4157189)，2026-12-13)*
+
+- **DeepSeek 計畫以 2500 億美元估值在上海 IPO：** 路透社報導，中國 AI 實驗室 DeepSeek 內部正討論以約 2500 億美元估值在上海科創板上市，幾乎是其 10 月估值（約 900 億美元）的三倍，目標於 2027 年 2 月 6 日前提交申請，預計 2027 年中掛牌，惟時程與數字尚未最終確定。*(來源：[Silicon Republic](https://www.siliconrepublic.com/business/reuters-deepseek-china-250bn-ai-us-2027-february)，2026-12-10；[MLQ.ai](https://mlq.ai/news/deepseek-targets-250-billion-shanghai-star-market-ipo-with-february-filing-reuters-reports)，2026-12-10)*
+
+- **MiniMax 因 M4 旗艦模型具備破解加密能力，延遲發布開源權重：** MiniMax AI 安全主管 Atum Li 向南華早報表示，公司將暫緩公開其 2.74 兆參數 M4 模型的權重——該模型原定為開源旗艦——因為內部測試發現其可破解曾提交 NIST 的部分加密方案；限制版「Cyber Edition」將僅供經過審核的安全研究機構使用。*(來源：[MLQ.ai](https://mlq.ai/news/chinese-ai-lab-minimax-restricts-m4-capabilities-and-delays-open-weights-over-encryption-breaking-risks)，2026-12-07；[Hardware Busters](https://hwbusters.com/news/minimax-m4-weights-go-on-hold-as-the-lab-fences-off-its-codebreaking-skills-and-deepseek-weighs-the-same-move)，2026-12-10)*
+
+- **OpenAI 推出 Dotmail，為 ChatGPT Dot 代理提供專屬電子郵件地址：** OpenAI 於 12 月 8 日開始推出 Dotmail 功能，為每個 ChatGPT Dot 代理分配一個永久電子郵件地址（如 name@dotmail.com），使用者無需連接 Gmail 或 Outlook 收件匣，即可透過電郵轉發訊息、副本抄送代理或指派任務；目前向 Pro 及 Business 訂閱者開放，Plus 用戶即將跟進。*(來源：[9to5Mac](https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up)，2026-12-08；[MLQ.ai](https://mlq.ai/news/openai-gives-chatgpt-dots-their-own-email-addresses-with-dotmail)，2026-12-09；[Testing Catalog](https://www.testingcatalog.com/openai-gives-chatgpt-dots-their-own-email-with-dotmail)，2026-12-09)*
+
+### 分析
+
+本週新聞顯示，AI 與兩個高度敏感領域——國家安全與經濟公平——的碰撞正在急速加劇。在 22 個美國空軍軟體包中發現中俄程式碼，且這一漏洞正是由 AI 審計工具揭露的，說明用於防禦系統的 AI 能力，同時也在製造新的攻擊面與供應鏈風險。與此同時，MiniMax 因旗下 M4 模型可破解 NIST 候選加密演算法而主動扣押模型權重，標誌著一個重要轉折：一家領先的中國開源 AI 實驗室出於雙重用途風險，自願限制自身發布，此舉呼應了 DeepSeek 的類似動作，也與美國實驗室的行為趨同。這些並行決策表明，無論實驗室來自哪個國家，最強大的 AI 系統可能都過於危險、不宜自由分發，這一罕見的全球性共識正在逐漸成形。
+
+在地緣政治與經濟層面，邁阿密 G20 峰會正成為 AI 治理的關鍵時刻。澳洲總理親自遊說 OpenAI、Anthropic 和 Google 的 CEO 共同應對 AI 驅動的網路攻擊，說明各國政府已將前沿 AI 實驗室視為準主權行為者，其合作對國家韌性至關重要。與此同時，萬斯副總統向商業圓桌會議 CEO 發出「革命」警告，表明特朗普政府對 AI 驅動不平等引發的政治反彈高度警惕，並傾向以員工持股模式而非監管或再分配來化解壓力。DeepSeek 報告中 2500 億美元的 IPO 目標——幾乎是其 10 月估值的三倍——更增添了競爭維度：在華盛頓收緊出口管制的當下，一次成功的上海上市將為中國領先 AI 實驗室提供在算力、人才和模型能力上挑戰美國競爭對手的資本火力。
+
+### 來源
+- CryptoBriefing: https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim (published 2026-12-12)
+- TokenPost: https://www.tokenpost.com/news/technology/73909 (published 2026-12-12)
+- Yahoo News: https://www.yahoo.com/news/us/articles/ai-firm-found-chinese-code-173548337.html (published 2026-12-11)
+- Modern Diplomacy: https://moderndiplomacy.eu/2026/12/11/chinese-code-discovery-prompts-us-air-force-to-tighten-software-security (published 2026-12-11)
+- Axios: https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains (published 2026-12-12)
+- NY Post: https://nypost.com/2026/12/12/us-news/jd-vance-warns-ceos-of-revolution-if-ai-boom-fails-to-lift-workers-wages (published 2026-12-12)
+- ExplainX.ai: https://explainx.ai/blog/jd-vance-g20-ceos-worker-stock-ai-productivity-revolution-december-2026 (published 2026-12-13)
+- ABC Australia: https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938 (published 2026-12-13)
+- Australian Financial Review: https://www.afr.com/politics/federal/us-tech-giants-must-help-stop-the-cyber-hacks-pm-will-tell-ai-bosses-20261213-p61m0h (published 2026-12-13)
+- Anadolu Agency: https://aa.com.tr/en/asia-pacific/australian-premier-urges-us-ai-companies-to-help-combat-global-hacking-wave-ahead-of-g20-summit/4157189 (published 2026-12-13)
+- Silicon Republic: https://www.siliconrepublic.com/business/reuters-deepseek-china-250bn-ai-us-2027-february (published 2026-12-10)
+- MLQ.ai: https://mlq.ai/news/deepseek-targets-250-billion-shanghai-star-market-ipo-with-february-filing-reuters-reports (published 2026-12-10)
+- MLQ.ai: https://mlq.ai/news/chinese-ai-lab-minimax-restricts-m4-capabilities-and-delays-open-weights-over-encryption-breaking-risks (published 2026-12-07)
+- Hardware Busters: https://hwbusters.com/news/minimax-m4-weights-go-on-hold-as-the-lab-fences-off-its-codebreaking-skills-and-deepseek-weighs-the-same-move (published 2026-12-10)
+- 9to5Mac: https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up (published 2026-12-08)
+- MLQ.ai: https://mlq.ai/news/openai-gives-chatgpt-dots-their-own-email-addresses-with-dotmail (published 2026-12-09)
+- Testing Catalog: https://www.testingcatalog.com/openai-gives-chatgpt-dots-their-own-email-with-dotmail (published 2026-12-09)
+
