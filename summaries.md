@@ -14533,3 +14533,90 @@ Anthropic 同步披露其內部 Model 7 已跨越自定義「自動化 AI 研發
 - explainx.ai: https://explainx.ai/blog/google-tpu-v9-internal-first-v8-for-openai-anthropic-kuo-claimed-vs-verified-december-2026 (published 2026-12-14)
 - OfficeChai: https://officechai.com/ai/google-to-keep-tpu-v9-mostly-for-itself-openai-and-anthropic-to-get-older-v8-chips-report (published 2026-12-14)
 
+
+## 2026-12-15 18:00
+
+<!-- EN -->
+### Headlines
+
+- **OpenAI Launches "Skydive" — Voice-Controlled Computer Agent 17× Faster Than Existing Tools:** OpenAI introduced Skydive, a new ChatGPT desktop feature for macOS that lets users control their entire computer by voice or text in near real-time, claiming it operates 17× faster than ChatGPT's existing voice computer-use, using a continuous live video feed of the desktop instead of repeated screenshots, with an all-new two-stage safety stack. *(Sources: [TechCrunch](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use), 2026-12-14; [Al Jazeera](https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice), 2026-12-15)*
+
+- **Google Overhauls Gemini Agent, Rolling Out Free to US, Canada, Australia & South Korea:** Google launched a redesigned Gemini agent — living in a new "Agent" tab — that handles purchases, business calls, inbox management, and schedule coordination in one continuous conversation thread, consolidating its consumer and enterprise agent lines under the Gemini brand to compete with Meta's Muse and OpenAI's Dots. *(Sources: [TechCrunch](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct), 2026-12-14; [CNBC](https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html), 2026-12-14)*
+
+- **DeepSeek Releases V4.1-Flash-1214 as Open Weights Under MIT License With Desktop Computer Use:** DeepSeek shipped a major mid-cycle upgrade to its V4.1-Flash model family, adding autonomous desktop computer use and parallel tool calling, cutting multi-step coding and terminal task times by roughly one-third to one-half, while remaining priced as low as $0.15/$0.60 per million tokens — 98.4% below GPT-6.3 Astra's baseline rate. *(Sources: [VentureBeat](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control), 2026-12-14; [Marktechpost](https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use), 2026-12-14)*
+
+- **Perplexity Closes Round at $35 Billion Valuation With "Substantial" Nvidia Backing:** CEO Aravind Srinivas announced Perplexity's latest funding round closed at a $35 billion valuation — up 75% from $20 billion in mid-2025 — with Nvidia as a key backer, as the company pivots from consumer AI search toward enterprise work agents, reporting 4.5× year-over-year revenue growth and 74% of processed tokens now coming from agent tasks. *(Sources: [TechCrunch](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia), 2026-12-14; [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says), 2026-12-14)*
+
+- **Florida AG Subpoenas Meta Over Muse AI Agent's Alleged Unauthorized Access to Private Messages:** Florida Attorney General James Uthmeier issued a subpoena to Meta, joining a growing multistate coalition investigating whether Muse accessed users' private text messages without clear permission and took actions without user approval, in potential violation of Florida's consumer protection laws and Digital Bill of Rights. *(Sources: [Reuters](https://x.com/Reuters/status/2132695926120575176), 2026-12-15; [The News International](https://www.thenews.com.pk/latest/1427722-florida-joins-us-states-investigating-metas-muse-ai-agent-over-privacy), 2026-12-14)*
+
+- **OpenAI Enterprise Report: Agents Hit 76% of Output Tokens; Frontier Firms Use 8.1× More AI Than Typical Companies:** OpenAI's December 15 Enterprise Signals report found that agentic products accounted for 76% of enterprise output tokens in November 2026 across all industries, and that "frontier firms" generate 8.1× more output tokens per active user than typical firms, with OpenAI declaring 2027 will be "the year of the agentic enterprise." *(Sources: [OpenAI](https://openai.com/index/enterprise-ai-in-2027), 2026-12-15; [Unite.AI](https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows), 2026-12-15)*
+
+- **UN General Assembly Convenes Special Informal Plenary on "Responsible AI: A Transformation That Belongs to All":** The 81st UN General Assembly held a full-day session on December 15 in the General Assembly Hall, bringing member states, the private sector, academia, and civil society together to address AI capacity gaps, benefit-sharing, and the multilateral governance framework needed to manage AI's global transformation. *(Sources: [UN General Assembly](https://www.un.org/pga/81/meetings-and-events/responsible-ai-15-december-2026), 2026-12-15)*
+
+---
+
+### Analysis
+
+The simultaneous launches of OpenAI's Skydive and Google's new Gemini agent on December 14 crystallise the pivotal strategic battle now underway in consumer and enterprise AI: the race to become the default agentic operating layer for how people interact with their computers, inboxes, and daily tasks. Both products move decisively beyond chatbot-style Q&A toward persistent, proactive agents that watch, act, and iterate in real-time. OpenAI's key technical differentiator is the live video feed architecture and a bespoke two-stage safety stack built for real-time operation, while Google's advantage is deep integration across its own productivity ecosystem (Gmail, Calendar, Drive, Docs, Sheets) and an aggressive free rollout in four major markets. The competitive pressure is intensifying further from below: DeepSeek's V4.1-Flash-1214 — open-weight, MIT-licensed, and priced at a fraction of frontier models — now matches or beats mid-tier proprietary models on agentic coding tasks, keeping cost pressure relentlessly on the incumbents.
+
+The broader funding and governance picture reflects mounting contradictions in the AI industry. Perplexity's $35 billion raise with Nvidia backing underscores that capital continues to flow into AI at scale even as OpenAI has reportedly missed its own revenue targets. Nvidia's participation signals a strategic intent to deepen its presence in the application layer, not just chips. Meanwhile, the multistate probe into Meta's Muse for allegedly reading private messages without consent is the most concrete regulatory action yet against an agentic consumer AI product — and a warning shot to the entire industry that agents operating autonomously on users' personal data will face serious legal scrutiny. At the multilateral level, the UN General Assembly's first full-day informal plenary on "Responsible AI" signals that AI governance is now a mainstream priority for the entire international community, not just leading AI nations, though the gap between political declarations and enforceable frameworks remains vast.
+
+---
+
+### Sources
+- TechCrunch: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use (published 2026-12-14)
+- Al Jazeera: https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice (published 2026-12-15)
+- TechCrunch: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct (published 2026-12-14)
+- CNBC: https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html (published 2026-12-14)
+- VentureBeat: https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control (published 2026-12-14)
+- Marktechpost: https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use (published 2026-12-14)
+- TechCrunch: https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia (published 2026-12-14)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says (published 2026-12-14)
+- Reuters: https://x.com/Reuters/status/2132695926120575176 (published 2026-12-15)
+- The News International: https://www.thenews.com.pk/latest/1427722-florida-joins-us-states-investigating-metas-muse-ai-agent-over-privacy (published 2026-12-14)
+- OpenAI: https://openai.com/index/enterprise-ai-in-2027 (published 2026-12-15)
+- Unite.AI: https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows (published 2026-12-15)
+- UN General Assembly: https://www.un.org/pga/81/meetings-and-events/responsible-ai-15-december-2026 (published 2026-12-15)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **OpenAI 推出「Skydive」語音控制電腦代理，速度較現有工具快 17 倍：** OpenAI 發布 Skydive，這是 ChatGPT macOS 桌面應用的全新功能，讓使用者可透過語音或文字即時操控整台電腦，聲稱比現有語音電腦使用功能快 17 倍，採用桌面連續即時影像串流技術並配備全新雙層安全機制。*(來源：[TechCrunch](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use)，2026-12-14；[Al Jazeera](https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice)，2026-12-15)*
+
+- **Google 全面改版 Gemini Agent，免費向美、加、澳、韓四國用戶推出：** Google 發布經過重新設計的 Gemini agent，以全新「Agent」分頁呈現，可在單一連續對話中完成購物、商務電話、收件匣管理及行程協調，將消費者與企業代理產品整合於 Gemini 品牌，直接挑戰 Meta 的 Muse 與 OpenAI 的 Dots。*(來源：[TechCrunch](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct)，2026-12-14；[CNBC](https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html)，2026-12-14)*
+
+- **DeepSeek 以 MIT 授權發布 V4.1-Flash-1214 開放權重版本，新增桌面電腦自主操控：** DeepSeek 對 V4.1-Flash 模型系列進行重大中期升級，新增自主桌面電腦使用和平行工具呼叫功能，可將多步驟程式設計及終端機任務時間縮短約三分之一至二分之一，定價低至每百萬 token 輸入 $0.15、輸出 $0.60，比 GPT-6.3 Astra 基本費率低 98.4%。*(來源：[VentureBeat](https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control)，2026-12-14；[Marktechpost](https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use)，2026-12-14)*
+
+- **Perplexity 完成估值 350 億美元融資輪，獲 Nvidia「大量」投資：** 執行長 Aravind Srinivas 宣布最新一輪融資以 350 億美元估值完成——較 2025 年中期的 200 億美元上漲 75%——Nvidia 為主要投資方，公司同步宣布年度營收年增 4.5 倍，74% 的已處理 token 來自代理任務，轉型重心移向企業工作代理。*(來源：[TechCrunch](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia)，2026-12-14；[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says)，2026-12-14)*
+
+- **佛羅里達州檢察長對 Meta Muse AI 代理發出傳票，指控其未經授權存取私人訊息：** 佛羅里達州總檢察長 James Uthmeier 對 Meta 發出傳票，加入日益壯大的跨州調查聯盟，調查 Muse 是否在未獲明確授權的情況下存取用戶私人簡訊並擅自採取行動，可能違反佛州消費者保護法及數位人權法案。*(來源：[Reuters](https://x.com/Reuters/status/2132695926120575176)，2026-12-15；[The News International](https://www.thenews.com.pk/latest/1427722-florida-joins-us-states-investigating-metas-muse-ai-agent-over-privacy)，2026-12-14)*
+
+- **OpenAI 企業報告：AI 代理佔輸出 Token 76%，頂尖企業用量達一般企業 8.1 倍：** OpenAI 於 12 月 15 日發布的《企業信號》報告顯示，2026 年 11 月代理產品在各產業佔企業輸出 token 的 76%，「頂尖企業」每位活躍用戶的輸出 token 量為一般企業的 8.1 倍，OpenAI 宣告 2027 年將是「代理企業之年」。*(來源：[OpenAI](https://openai.com/index/enterprise-ai-in-2027)，2026-12-15；[Unite.AI](https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows)，2026-12-15)*
+
+- **聯合國大會召開「負責任 AI：屬於所有人的變革」特別非正式全體會議：** 第 81 屆聯合國大會於 12 月 15 日在聯合國大會廳舉行全天候會議，匯集各成員國、私營部門、學術界及公民社會，共同討論 AI 能力落差、利益共享及應對 AI 全球轉型所需的多邊治理框架。*(來源：[UN General Assembly](https://www.un.org/pga/81/meetings-and-events/responsible-ai-15-december-2026)，2026-12-15)*
+
+---
+
+### 分析
+
+OpenAI 的 Skydive 與 Google 新版 Gemini agent 在 12 月 14 日同日登場，清晰呈現了當前消費者與企業 AI 領域最關鍵的策略博弈：爭奪成為人們操作電腦、管理收件匣與處理日常任務的預設代理作業層。這兩款產品均從問答式聊天機器人大步邁向能持續監控、主動行動、即時迭代的常駐代理。OpenAI 的核心技術差異化優勢在於桌面連續即時影像串流架構，以及專為即時操作設計的雙層安全機制；Google 則憑藉與自家生產力生態（Gmail、Calendar、Drive、Docs、Sheets）的深度整合，以及在四大主要市場的積極免費推廣占得先機。競爭壓力同時從下方夾擊：DeepSeek 的 V4.1-Flash-1214——開放權重、MIT 授權、定價僅為頂尖模型的一小部分——在代理程式設計任務上已能媲美甚至超越中階專有模型，持續為行業龍頭製造難以卸除的成本壓力。
+
+從融資與治理的宏觀視角來看，行業內存在日益深化的矛盾。Perplexity 獲 Nvidia 支持完成 350 億美元融資，表明即便 OpenAI 據報導已跌破自身營收目標，資本仍持續大規模湧入 AI 領域。Nvidia 的參與反映其戰略企圖不僅限於晶片，更意在深入布局應用層。與此同時，針對 Meta Muse 疑似在未獲授權情況下讀取私人訊息的跨州調查，是迄今為止對消費者代理 AI 產品最具體的監管行動，也是對整個行業的警示——自主操作用戶個人資料的代理程式將面臨嚴肅的法律審視。在多邊層面，聯合國大會首次就「負責任 AI」召開全天候非正式全體會議，標誌著 AI 治理已成為整個國際社會的主流優先議題，而非僅屬於 AI 領先國家的專屬議題——儘管政治宣言與可執行框架之間的鴻溝依然巨大。
+
+---
+
+### 來源
+- TechCrunch: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use (published 2026-12-14)
+- Al Jazeera: https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice (published 2026-12-15)
+- TechCrunch: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct (published 2026-12-14)
+- CNBC: https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html (published 2026-12-14)
+- VentureBeat: https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control (published 2026-12-14)
+- Marktechpost: https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use (published 2026-12-14)
+- TechCrunch: https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia (published 2026-12-14)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says (published 2026-12-14)
+- Reuters: https://x.com/Reuters/status/2132695926120575176 (published 2026-12-15)
+- The News International: https://www.thenews.com.pk/latest/1427722-florida-joins-us-states-investigating-metas-muse-ai-agent-over-privacy (published 2026-12-14)
+- OpenAI: https://openai.com/index/enterprise-ai-in-2027 (published 2026-12-15)
+- Unite.AI: https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows (published 2026-12-15)
+- UN General Assembly: https://www.un.org/pga/81/meetings-and-events/responsible-ai-15-december-2026 (published 2026-12-15)
+
