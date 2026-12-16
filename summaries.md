@@ -14620,3 +14620,126 @@ OpenAI 的 Skydive 與 Google 新版 Gemini agent 在 12 月 14 日同日登場�
 - Unite.AI: https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows (published 2026-12-15)
 - UN General Assembly: https://www.un.org/pga/81/meetings-and-events/responsible-ai-15-december-2026 (published 2026-12-15)
 
+
+## 2026-12-16 10:53
+
+<!-- EN -->
+### Headlines
+
+- **Trump Open to AI Guardrails — Only If China Agrees:** At the close of the G20 summit in Florida, President Trump told reporters he would accept AI guardrails only if China commits to them too, calling the topic "maybe the most important" of his bilateral dinner with President Xi Jinping. *(Sources: [AFP](https://www.afp.com/en/trump-open-ai-guardrails-only-china-other-leaders-voice-concerns), 2026-12-16; [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks), 2026-12-15; [CNN](https://www.cnn.com/2026/12/14/world/live-news/g20-summit-miami-trump-doral), 2026-12-14)*
+
+- **OpenAI Proposes New U.S. Federal Agency to Oversee Advanced AI:** OpenAI CEO Sam Altman and President Greg Brockman met with lawmakers and Trump administration officials to pitch a dedicated federal AI regulator with authority to inspect AI development, set safety limits, require safety checkpoints, and establish common international standards — alongside a companion international body. *(Sources: [FedScoop](https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion), 2026-12-15; [GovExec](https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812), 2026-12-15; [Ticker News](https://tickernews.co/openai-calls-for-new-u-s-agency-to-regulate-advanced-ai), 2026-12-16)*
+
+- **OpenAI Rules Out "Full" Recursive Self-Improvement:** In an essay titled "Preserving human understanding in the age of superintelligence," OpenAI Head of Alignment Kai Chen declared the company will not pursue a closed loop in which AI designs and trains its own successors without human review — while clarifying AI may still assist with AI research under human-gated safety cases. *(Sources: [ExplainX.ai](https://explainx.ai/blog/openai-preserving-human-understanding-no-full-recursive-self-improvement-december-2026), 2026-12-15; [CellCog](https://cellcog.ai/blog/openai-not-pursuing-full-rsi), 2026-12-14)*
+
+- **Anthropic Publishes Agent-to-Employee Data: 43,000 Agents for 5,300 Staff:** An Anthropic Institute report revealed that by October 2026 the company ran ~43,000 concurrent Claude agents on its most-used internal platform — roughly 8 agents per employee, up from ~30,000 in August — with agents now authoring over 90% of code merged into the main codebase, and one team generating 61,435 permission requests in a single day. *(Sources: [Anthropic Institute](https://www.anthropic.com/institute/scaling-agents), 2026-12-15; [AI Weekly](https://aiweekly.co/alerts/anthropic-43000-internal-agents-outnumber-5300-employees), 2026-12-15; [CellCog](https://cellcog.ai/blog/anthropic-agent-teams-scaling), 2026-12-15)*
+
+- **Google DeepMind Launches Lyria 4 Music Model:** Google DeepMind released Lyria 4, a studio-grade AI music co-production model that plans a full timestamped song structure first, supports targeted edits to individual sections or stems without regenerating the whole track, accepts uploaded audio references, and produces songs up to five minutes at 48 kHz — available in Google Flow Music, the Gemini API, Google AI Studio, and in preview for Gemini Ultra subscribers. *(Sources: [Google DeepMind Blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4), 2026-12-15; [FelloAI](https://felloai.com/lyria-4), 2026-12-15; [Morphic](https://morphic.com/resources/models/lyria-4), 2026-12-16)*
+
+- **South Korea Launches Free "AI for All" Public AI Assistants:** The South Korean government launched three free, domestically built AI agent services on December 15 via SK Telecom, KT, and Kakao, accessible by phone, text, app, web, KakaoTalk, and TV — covering reservations, public certificates, and benefits applications — with a 16-day public trial running through December 30 and ₩250 billion (~$180M) earmarked in the 2027 budget. *(Sources: [The Next Web](https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch), 2026-12-14; [Anadolu Agency](https://www.aa.com.tr/en/asia-pacific/south-korea-to-launch-free-nationwide-ai-for-all-services/4158191), 2026-12-14; [Superpower Daily](https://superpowerdaily.com/posts/south-korea-sets-december-15-rollout-for-free-public-ai-assistants), 2026-12-14)*
+
+- **Allstate Discloses AI-Driven Cyberattacks Behind Weeks-Long Outage:** In a Form 8-K filed with the SEC, Allstate revealed that suspicious activity beginning November 18, 2026 — which forced it to take applications offline and suspend system access — was what it now believes to be AI-driven cyberattacks, with the full scope, nature, and impact still under investigation. *(Sources: [TechCrunch](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks), 2026-12-15; [SEC/Allstate 8-K](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm), 2026-12-15; [mlq.ai](https://mlq.ai/news/allstate-says-ai-driven-cyberattacks-were-behind-its-weeks-long-outage), 2026-12-16)*
+
+- **CodeRabbit Launches AI-Powered Supply Chain Protection:** CodeRabbit released "Supply Chain Protection" within its CodeRabbit Secure product, using AI reachability analysis to monitor 20,000+ open-source packages across npm and PyPI, detect zero-day malware and known vulnerabilities before they reach production, and flag malicious updates — including a confirmed PolinRider malware campaign found in 62 open-source pull requests. *(Sources: [CodeRabbit Newsroom](https://www.coderabbit.ai/newsroom/coderabbit-initiative-protect-open-source-customers-supply-chain-attacks), 2026-12-15; [BusinessWire](https://www.businesswire.com/news/home/20261215714010/en/CodeRabbit-Launches-New-Initiative-to-Protect-Open-Source-Software-and-Customers-from-Software-Supply-Chain-Attacks), 2026-12-15)*
+
+- **Virginia Governor Spanberger Unveils First-in-Nation AI Emergency Compute Powers:** Governor Abigail Spanberger announced a sweeping AI regulation and safety package for the 2027 General Assembly, including a first-in-the-nation proposal allowing the governor to restrict computing power to dangerous AI models during a state of emergency and fine non-compliant companies up to $1 million per day, plus criminal penalties for stripping safeguards from open-weight models. *(Sources: [Virginia Mercury](https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies), 2026-12-10; [StateScoop](https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power), 2026-12-10; [Virginia Governor's Office](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html), 2026-12-11)*
+
+---
+
+### Analysis
+
+The dominant theme of December 16, 2026 is the convergence of AI governance pressure from every institutional level simultaneously. The G20 summit produced the most geopolitically significant AI moment in months: Trump's conditional openness to AI guardrails — tethered explicitly to Chinese reciprocity — signals that US-China AI diplomacy has moved from sideline conversations to a central summit agenda item. This mirrors OpenAI's own federal agency pitch delivered the same day on Capitol Hill, where both Altman and Brockman personally lobbied for a dedicated regulator. The fact that the world's dominant AI lab is now actively asking for oversight — while simultaneously ruling out recursive self-improvement — suggests that frontier labs are strategically shaping the regulatory architecture before legislators impose it on less favorable terms.
+
+Anthropic's disclosure of an 8:1 agent-to-employee ratio is arguably the most operationally significant data point of the day. With 43,000 concurrent agents outnumbering 5,300 staff and already authoring more than 90% of code commits, Anthropic has effectively demonstrated at scale what agentic AI looks like inside a frontier lab — and the numbers are accelerating rapidly (up from ~30,000 agents just two months prior). This is no longer a speculative future: AI agents are already the primary workforce at one of the world's most consequential companies. Meanwhile, the Allstate 8-K — confirming that a weeks-long insurance outage beginning before Thanksgiving was caused by AI-driven cyberattacks — underscores that adversarial AI is simultaneously being deployed against critical commercial infrastructure, lending urgency to both the regulatory push and products like CodeRabbit's new supply chain scanner.
+
+South Korea's "AI for All" launch adds a third dimension: government-as-AI-provider. By subsidising domestically built agents for all 52 million citizens and budgeting ₩250 billion for the initiative through 2027, Seoul is treating public AI access as infrastructure on par with broadband or transit. Combined with Google DeepMind's Lyria 4 — which moves AI music from one-shot generation to iterative co-production — today's news collectively illustrates how rapidly AI is shifting from novelty to embedded utility across government services, enterprise workflows, creative industries, and security operations, all while the governance frameworks meant to manage it are still being negotiated in real time.
+
+---
+
+### Sources
+- AFP: https://www.afp.com/en/trump-open-ai-guardrails-only-china-other-leaders-voice-concerns (published 2026-12-16)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks (published 2026-12-15)
+- CNN: https://www.cnn.com/2026/12/14/world/live-news/g20-summit-miami-trump-doral (published 2026-12-14)
+- FedScoop: https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion (published 2026-12-15)
+- GovExec: https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812 (published 2026-12-15)
+- Ticker News: https://tickernews.co/openai-calls-for-new-u-s-agency-to-regulate-advanced-ai (published 2026-12-16)
+- ExplainX.ai: https://explainx.ai/blog/openai-preserving-human-understanding-no-full-recursive-self-improvement-december-2026 (published 2026-12-15)
+- CellCog: https://cellcog.ai/blog/openai-not-pursuing-full-rsi (published 2026-12-14)
+- Anthropic Institute: https://www.anthropic.com/institute/scaling-agents (published 2026-12-15)
+- AI Weekly: https://aiweekly.co/alerts/anthropic-43000-internal-agents-outnumber-5300-employees (published 2026-12-15)
+- CellCog: https://cellcog.ai/blog/anthropic-agent-teams-scaling (published 2026-12-15)
+- Google DeepMind Blog: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4 (published 2026-12-15)
+- FelloAI: https://felloai.com/lyria-4 (published 2026-12-15)
+- Morphic: https://morphic.com/resources/models/lyria-4 (published 2026-12-16)
+- The Next Web: https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch (published 2026-12-14)
+- Anadolu Agency: https://www.aa.com.tr/en/asia-pacific/south-korea-to-launch-free-nationwide-ai-for-all-services/4158191 (published 2026-12-14)
+- Superpower Daily: https://superpowerdaily.com/posts/south-korea-sets-december-15-rollout-for-free-public-ai-assistants (published 2026-12-14)
+- TechCrunch: https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks (published 2026-12-15)
+- SEC/Allstate 8-K: https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm (published 2026-12-15)
+- mlq.ai: https://mlq.ai/news/allstate-says-ai-driven-cyberattacks-were-behind-its-weeks-long-outage (published 2026-12-16)
+- CodeRabbit Newsroom: https://www.coderabbit.ai/newsroom/coderabbit-initiative-protect-open-source-customers-supply-chain-attacks (published 2026-12-15)
+- BusinessWire: https://www.businesswire.com/news/home/20261215714010/en/CodeRabbit-Launches-New-Initiative-to-Protect-Open-Source-Software-and-Customers-from-Software-Supply-Chain-Attacks (published 2026-12-15)
+- Virginia Mercury: https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies (published 2026-12-10)
+- StateScoop: https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power (published 2026-12-10)
+- Virginia Governor's Office: https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html (published 2026-12-11)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **川普願接受AI護欄——前提是中國也同意：** 在佛羅里達州G20峰會尾聲，川普總統表示願意接受AI護欄，但唯有在中國同等承諾的前提下，並稱此議題或許是他與習近平雙邊晚宴中「最重要的話題」。*(來源：[AFP](https://www.afp.com/en/trump-open-ai-guardrails-only-china-other-leaders-voice-concerns)，2026-12-16；[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks)，2026-12-15；[CNN](https://www.cnn.com/2026/12/14/world/live-news/g20-summit-miami-trump-doral)，2026-12-14)*
+
+- **OpenAI提議設立美國聯邦AI監管機構：** OpenAI執行長奧特曼與總裁布羅克曼親赴國會山莊，遊說成立專責聯邦AI監管機構，賦予其稽查AI開發、設定安全上限、要求安全檢查節點及建立國際共同標準的權力，並建議搭配設立配套國際機構。*(來源：[FedScoop](https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion)，2026-12-15；[GovExec](https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812)，2026-12-15；[Ticker News](https://tickernews.co/openai-calls-for-new-u-s-agency-to-regulate-advanced-ai)，2026-12-16)*
+
+- **OpenAI宣布不追求「完整」遞迴自我改進：** OpenAI對齊研究主管陳凱在題為〈在超級智慧時代保存人類理解力〉的文章中宣告，公司不會追求AI在無人類介入下自行設計並訓練下一代AI的封閉循環，同時澄清AI仍可在人類把關下協助AI相關研究。*(來源：[ExplainX.ai](https://explainx.ai/blog/openai-preserving-human-understanding-no-full-recursive-self-improvement-december-2026)，2026-12-15；[CellCog](https://cellcog.ai/blog/openai-not-pursuing-full-rsi)，2026-12-14)*
+
+- **Anthropic公布代理人與員工比例：43,000個代理人對應5,300名員工：** Anthropic研究所報告揭示，截至2026年10月，該公司最常用的內部代理人平台同時運行約43,000個Claude代理人，每名員工約對應8個，較8月的約30,000個持續攀升；代理人現已貢獻超過90%合併至主程式庫的程式碼，更有一個代理人團隊單日發出61,435次權限申請。*(來源：[Anthropic Institute](https://www.anthropic.com/institute/scaling-agents)，2026-12-15；[AI Weekly](https://aiweekly.co/alerts/anthropic-43000-internal-agents-outnumber-5300-employees)，2026-12-15；[CellCog](https://cellcog.ai/blog/anthropic-agent-teams-scaling)，2026-12-15)*
+
+- **Google DeepMind推出Lyria 4音樂模型：** Google DeepMind發布Lyria 4，這是一款定位為「錄音室共同製作人」的AI音樂模型，能預先規劃完整帶時間戳的歌曲結構、支援對單一段落或音軌進行精準編輯而無需重新生成整首歌，並接受上傳音訊作為參考素材，可產出長達五分鐘、48 kHz的歌曲，現已於Google Flow Music、Gemini API、Google AI Studio及Gemini Ultra訂閱預覽版上線。*(來源：[Google DeepMind Blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4)，2026-12-15；[FelloAI](https://felloai.com/lyria-4)，2026-12-15；[Morphic](https://morphic.com/resources/models/lyria-4)，2026-12-16)*
+
+- **南韓推出免費「全民AI」公共助理服務：** 南韓政府於12月15日正式啟動三項免費國產AI代理人服務，分別由SK電訊、KT與Kakao營運，可透過電話、簡訊、App、網頁、KakaoTalk及電視使用，涵蓋預約、公文申請與福利服務；公開試行期間至12月30日止，2027年預算編列約2,500億韓元（約1.8億美元）支應。*(來源：[The Next Web](https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch)，2026-12-14；[Anadolu Agency](https://www.aa.com.tr/en/asia-pacific/south-korea-to-launch-free-nationwide-ai-for-all-services/4158191)，2026-12-14；[Superpower Daily](https://superpowerdaily.com/posts/south-korea-sets-december-15-rollout-for-free-public-ai-assistants)，2026-12-14)*
+
+- **Allstate向SEC揭露AI驅動網路攻擊為長達數週停機元兇：** Allstate在向SEC提交的Form 8-K中確認，始於2026年11月18日的可疑活動——導致公司被迫將應用程式下線並暫停系統存取——現已確信為AI驅動的網路攻擊，全面影響範圍仍在調查中，公司股價隨即下跌約2%。*(來源：[TechCrunch](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks)，2026-12-15；[SEC/Allstate 8-K](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm)，2026-12-15；[mlq.ai](https://mlq.ai/news/allstate-says-ai-driven-cyberattacks-were-behind-its-weeks-long-outage)，2026-12-16)*
+
+- **CodeRabbit推出AI驅動軟體供應鏈防護：** CodeRabbit在其CodeRabbit Secure產品中新增「供應鏈防護」功能，運用AI可達性分析監控npm與PyPI共逾20,000個開源套件，可在惡意更新抵達生產環境前加以標記，並已於62個開源Pull Request中發現PolinRider惡意軟體蹤跡。*(來源：[CodeRabbit Newsroom](https://www.coderabbit.ai/newsroom/coderabbit-initiative-protect-open-source-customers-supply-chain-attacks)，2026-12-15；[BusinessWire](https://www.businesswire.com/news/home/20261215714010/en/CodeRabbit-Launches-New-Initiative-to-Protect-Open-Source-Software-and-Customers-from-Software-Supply-Chain-Attacks)，2026-12-15)*
+
+- **維吉尼亞州長史潘伯格提出全美首創AI緊急算力管制法案：** 維吉尼亞州長阿比蓋爾·史潘伯格宣布一套將於2027年議會提案的AI監管安全套件，核心亮點為全美首創的緊急算力限制條款，授權州長在宣布緊急狀態時限制危險AI模型的算力，並對不服從企業每日課以最高100萬美元罰款，另設針對移除開源模型安全防護以從事犯罪的刑事罰則。*(來源：[Virginia Mercury](https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies)，2026-12-10；[StateScoop](https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power)，2026-12-10；[Virginia Governor's Office](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html)，2026-12-11)*
+
+---
+
+### 分析
+
+2026年12月16日的核心主題，是AI治理壓力從各個制度層面同時匯聚。G20峰會產生了數月來地緣政治意義最重大的AI時刻：川普將接受AI護欄的意願明確繫於中國的對等承諾，意味著美中AI外交已從場邊對話躍升為峰會核心議程。此局面與OpenAI同日在國會山莊提出聯邦監管機構的遊說行動相互呼應——全球最具影響力的AI實驗室正主動要求受到監管，同時宣布放棄遞迴自我改進，顯示前沿實驗室正試圖在立法者以更不利條件強加規範之前，主動型塑監管架構。
+
+Anthropic揭露的8:1代理人與員工比例，或許是當日最具操作意義的數據點。43,000個並發代理人已超過5,300名員工，並貢獻逾90%的程式碼提交量，且數量在短短兩個月內仍急速攀升。這不再是未來的想像：AI代理人已實質成為世界最重要AI公司之一的主力「勞動力」。與此同時，Allstate的8-K揭露AI驅動的網路攻擊已對關鍵商業基礎設施造成週數計的癱瘓，更凸顯了對抗性AI威脅的現實緊迫性，也為CodeRabbit的供應鏈防護產品提供了強力的市場背景。
+
+南韓「全民AI」的推出則增添了第三個維度：政府化身AI服務提供者。將國產AI代理人以補貼方式提供給全體5,200萬公民，並編列2,500億韓元的專項預算，首爾正將公共AI近用視為等同寬頻或交通建設的基礎設施。結合Google DeepMind的Lyria 4將AI音樂從一次性生成進化為迭代式共同製作，今日新聞整體呈現了AI從新奇事物快速轉變為嵌入政府服務、企業工作流程、創意產業與安全維運的日常工具——而用以管理這一切的治理框架，仍在實時談判之中。
+
+---
+
+### 來源
+- AFP: https://www.afp.com/en/trump-open-ai-guardrails-only-china-other-leaders-voice-concerns (published 2026-12-16)
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks (published 2026-12-15)
+- CNN: https://www.cnn.com/2026/12/14/world/live-news/g20-summit-miami-trump-doral (published 2026-12-14)
+- FedScoop: https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion (published 2026-12-15)
+- GovExec: https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812 (published 2026-12-15)
+- Ticker News: https://tickernews.co/openai-calls-for-new-u-s-agency-to-regulate-advanced-ai (published 2026-12-16)
+- ExplainX.ai: https://explainx.ai/blog/openai-preserving-human-understanding-no-full-recursive-self-improvement-december-2026 (published 2026-12-15)
+- CellCog: https://cellcog.ai/blog/openai-not-pursuing-full-rsi (published 2026-12-14)
+- Anthropic Institute: https://www.anthropic.com/institute/scaling-agents (published 2026-12-15)
+- AI Weekly: https://aiweekly.co/alerts/anthropic-43000-internal-agents-outnumber-5300-employees (published 2026-12-15)
+- CellCog: https://cellcog.ai/blog/anthropic-agent-teams-scaling (published 2026-12-15)
+- Google DeepMind Blog: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4 (published 2026-12-15)
+- FelloAI: https://felloai.com/lyria-4 (published 2026-12-15)
+- Morphic: https://morphic.com/resources/models/lyria-4 (published 2026-12-16)
+- The Next Web: https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch (published 2026-12-14)
+- Anadolu Agency: https://www.aa.com.tr/en/asia-pacific/south-korea-to-launch-free-nationwide-ai-for-all-services/4158191 (published 2026-12-14)
+- Superpower Daily: https://superpowerdaily.com/posts/south-korea-sets-december-15-rollout-for-free-public-ai-assistants (published 2026-12-14)
+- TechCrunch: https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks (published 2026-12-15)
+- SEC/Allstate 8-K: https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm (published 2026-12-15)
+- mlq.ai: https://mlq.ai/news/allstate-says-ai-driven-cyberattacks-were-behind-its-weeks-long-outage (published 2026-12-16)
+- CodeRabbit Newsroom: https://www.coderabbit.ai/newsroom/coderabbit-initiative-protect-open-source-customers-supply-chain-attacks (published 2026-12-15)
+- BusinessWire: https://www.businesswire.com/news/home/20261215714010/en/CodeRabbit-Launches-New-Initiative-to-Protect-Open-Source-Software-and-Customers-from-Software-Supply-Chain-Attacks (published 2026-12-15)
+- Virginia Mercury: https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies (published 2026-12-10)
+- StateScoop: https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power (published 2026-12-10)
+- Virginia Governor's Office: https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html (published 2026-12-11)
+
