@@ -117,7 +117,7 @@ def md_to_html(text: str) -> str:
 
 
 def _inline(text: str) -> str:
-    """Process inline Markdown: bold, links."""
+    """Process inline Markdown: links, bold, italic, bare URLs."""
     # Links: [text](url)
     # URLs may contain balanced parentheses, e.g. https://example.com/Story_(AI)
     text = re.sub(
@@ -125,37 +125,93 @@ def _inline(text: str) -> str:
         r'<a href="\2" target="_blank">\1</a>',
         text,
     )
+    # Bold italic: ***text*** (before bold, so it nests as <strong><em>)
+    text = _BOLD_ITALIC_RE.sub(r"<strong><em>\1</em></strong>", text)
     # Bold: **text** (closed) or **text (unclosed, end of line)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*\*(.+)$", r"<strong>\1</strong>", text)
+    # Italic: *text* — hrefs and bare URLs are hidden behind placeholders first
+    if _PH not in text:
+        text, saved = _protect_anchors(text)
+        text = _italic(text, saved)
+        text = _restore_anchors(text, saved)
     # Bare URLs
     text = re.sub(
-        r"(?<![\"'=])(https?://\S+)",
+        _BARE_URL,
         r'<a href="\1" target="_blank">\1</a>',
         text,
     )
     return text
 
 
-# S1 骨架：以下輔助函式尚未接進 _inline，既有輸出不變；實作時再接上。
+# ── Italic helpers ─────────────────────────────────────────────────────────────
+# 「ASCII 英數字」與「星號」以外的字元都可以貼著斜體星號（例如中文）。
+
+_BARE_URL = r"(?<![\"'=])(https?://\S+)"
+_PH = "\x00"  # 占位符的分隔字元；輸入裡若已有這個字元，就不做斜體（寧可漏轉）
+_PH_RE = re.compile(r"\x00(\d+)\x00")
+_ANCHOR_OPEN_RE = re.compile(r"<a\s[^>]*>")
+
+_BOLD_ITALIC_RE = re.compile(
+    r"(?<![*A-Za-z0-9])\*\*\*([^*\s](?:[^*\n]*[^*\s])?)\*\*\*(?![*A-Za-z0-9])"
+)
+_ITALIC_RE = re.compile(
+    r"(?<![*A-Za-z0-9])\*(?![\s*])([^*\n]+?)(?<![\s*])\*(?![*A-Za-z0-9])"
+)
+_TAG_RE = re.compile(r"</?(?:strong|em)>|</a>|\x00\d+\x00")
+
 
 def _protect_anchors(text: str) -> tuple[str, list[str]]:
-    """把已產生的 <a …>…</a> 換成暫時占位符，避免網址與 href 內的 * 被轉成斜體。
-    回傳（換好占位符的文字, 依序保存的原始標籤）。"""
-    raise NotImplementedError("S1: _protect_anchors 尚未實作")
+    """把 <a …> 開頭標籤（含 href）與還沒轉成連結的裸網址換成占位符，
+    讓網址裡的 * 不會被轉成斜體。連結文字不受保護，仍可轉斜體。
+    回傳（換好占位符的文字, 依序保存的原文）。"""
+    saved: list[str] = []
+
+    def keep(m: re.Match) -> str:
+        saved.append(m.group(0))
+        return f"{_PH}{len(saved) - 1}{_PH}"
+
+    text = _ANCHOR_OPEN_RE.sub(keep, text)
+    text = re.sub(_BARE_URL, keep, text)
+    return text, saved
 
 
 def _restore_anchors(text: str, saved: list[str]) -> str:
-    """把 _protect_anchors 換掉的占位符依序還原。"""
-    raise NotImplementedError("S1: _restore_anchors 尚未實作")
+    """把 _protect_anchors 換掉的占位符還原。"""
+    return _PH_RE.sub(lambda m: saved[int(m.group(1))], text)
 
 
-def _italic(text: str) -> str:
+def _balanced(fragment: str, saved: list[str]) -> bool:
+    """斜體內容裡的 <strong>、<em>、<a> 必須完整成對，避免標籤交錯。"""
+    stack: list[str] = []
+    for m in _TAG_RE.finditer(fragment):
+        tok = m.group(0)
+        if tok.startswith(_PH):
+            if saved[int(tok[1:-1])].startswith("<a"):
+                stack.append("a")
+            continue  # 裸網址占位符不是標籤
+        if tok.startswith("</"):
+            name = tok[2:-1]
+            if not stack or stack.pop() != name:
+                return False
+        else:
+            stack.append(tok[1:-1])
+    return not stack
+
+
+def _italic(text: str, saved: list[str]) -> str:
     """把成對單星號 *文字* 轉成 <em>文字</em>。
     開頭 *：前一字元不是 * 或 ASCII 英數字，後一字元不是空白或 *。
     結尾 *：前一字元不是空白或 *，後一字元不是 * 或 ASCII 英數字。
-    中間不含 *。規則見 PLAN.md S1。"""
-    raise NotImplementedError("S1: _italic 尚未實作")
+    中間不含 *；內容的 HTML 標籤不成對時不轉。規則見 PLAN.md S1。"""
+
+    def repl(m: re.Match) -> str:
+        inner = m.group(1)
+        if not _balanced(inner, saved):
+            return m.group(0)
+        return f"<em>{inner}</em>"
+
+    return _ITALIC_RE.sub(repl, text)
 
 
 # ── HTML Template ──────────────────────────────────────────────────────────────
