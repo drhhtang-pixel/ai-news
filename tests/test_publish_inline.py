@@ -149,6 +149,28 @@ class StarsInUrlsTest(unittest.TestCase):
             "<em>a</em>" + a(url, "t"),
         )
 
+    # 第 2 輪重試審查意見：href 引號內的 > 不可讓保護提早結束。
+    def test_gt_in_href_single_star(self):
+        url = "https://ex.com/>-*x*-"
+        self.assertEqual(publish._inline(f"[t]({url})"), a(url, "t"))
+
+    def test_gt_in_href_triple_star(self):
+        # ** 仍由既有粗體規則處理（修改前就如此）；這裡只要求不產生 <em>，並與修改前逐字相同。
+        out = publish._inline("[t](https://ex.com/>-***x***-)")
+        self.assertNotIn("<em>", out)
+        self.assertEqual(
+            out,
+            '<a href="https://ex.com/>-<strong>*x</strong>*-" target="_blank">t</a>',
+        )
+
+    def test_unbalanced_quote_in_href_line_left_alone(self):
+        # href 含 " 時開頭標籤無法完整保護：整行不轉，與修改前逐字相同。
+        src = '[t](https://ex.com/"-*x*-) 與 *乙*'
+        self.assertEqual(
+            publish._inline(src),
+            '<a href="https://ex.com/"-*x*-" target="_blank">t</a> 與 *乙*',
+        )
+
     # 9
     def test_italic_in_link_text(self):
         url = "https://ex.com"

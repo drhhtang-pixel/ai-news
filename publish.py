@@ -150,7 +150,9 @@ def _inline(text: str) -> str:
 _BARE_URL = r"(?<![\"'=])(https?://\S+)"
 _PH = "\x00"  # 占位符的分隔字元；輸入裡若已有這個字元，就不做斜體（寧可漏轉）
 _PH_RE = re.compile(r"\x00(\d+)\x00")
-_ANCHOR_OPEN_RE = re.compile(r"<a\s[^>]*>")
+# 開頭標籤：引號內的 > 不算結尾（href 可能含 >）。
+_ANCHOR_OPEN_RE = re.compile(r"<a\s(?:[^>\"']|\"[^\"]*\"|'[^']*')*>")
+_ANCHOR_LEFT_RE = re.compile(r"<a\s")
 _BARE_URL_PROTECT_RE = re.compile(r"(?<![\"'=])https?://[^\s\x00]+")
 
 _BOLD_ITALIC_RE = re.compile(
@@ -228,7 +230,11 @@ def _emphasize(text: str, pattern: re.Pattern, open_tag: str, close_tag: str) ->
     結尾 *：前一字元不是空白或 *，後一字元不是 * 或 ASCII 英數字。
     中間不含 *。網址與 href 先換成占位符；內容的 HTML 標籤不成對時不轉。
     規則見 PLAN.md S1。"""
+    original = text
     text, saved = _protect_anchors(text)
+    if _ANCHOR_LEFT_RE.search(text):
+        # 有 <a 開頭標籤沒能完整保護（例如 href 含不成對的引號）：整行不轉，寧可漏轉。
+        return original
 
     def repl(m: re.Match) -> str:
         inner = m.group(1)
