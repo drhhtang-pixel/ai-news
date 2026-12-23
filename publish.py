@@ -125,16 +125,16 @@ def _inline(text: str) -> str:
         r'<a href="\2" target="_blank">\1</a>',
         text,
     )
-    # Bold italic: ***text*** (before bold, so it nests as <strong><em>)
-    text = _BOLD_ITALIC_RE.sub(r"<strong><em>\1</em></strong>", text)
+    # Bold italic ***text*** (before bold, so it nests as <strong><em>) and
+    # italic *text*. Both hide hrefs and bare URLs behind placeholders first;
+    # input that already contains the placeholder character is left alone.
+    if _PH not in text:
+        text = _emphasize(text, _BOLD_ITALIC_RE, "<strong><em>", "</em></strong>")
     # Bold: **text** (closed) or **text (unclosed, end of line)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*\*(.+)$", r"<strong>\1</strong>", text)
-    # Italic: *text* — hrefs and bare URLs are hidden behind placeholders first
     if _PH not in text:
-        text, saved = _protect_anchors(text)
-        text = _italic(text, saved)
-        text = _restore_anchors(text, saved)
+        text = _emphasize(text, _ITALIC_RE, "<em>", "</em>")
     # Bare URLs
     text = re.sub(
         _BARE_URL,
@@ -199,19 +199,22 @@ def _balanced(fragment: str, saved: list[str]) -> bool:
     return not stack
 
 
-def _italic(text: str, saved: list[str]) -> str:
-    """把成對單星號 *文字* 轉成 <em>文字</em>。
+def _emphasize(text: str, pattern: re.Pattern, open_tag: str, close_tag: str) -> str:
+    """把 pattern 找到的 *文字*（或 ***文字***）包成 open_tag…close_tag。
     開頭 *：前一字元不是 * 或 ASCII 英數字，後一字元不是空白或 *。
     結尾 *：前一字元不是空白或 *，後一字元不是 * 或 ASCII 英數字。
-    中間不含 *；內容的 HTML 標籤不成對時不轉。規則見 PLAN.md S1。"""
+    中間不含 *。網址與 href 先換成占位符；內容的 HTML 標籤不成對時不轉。
+    規則見 PLAN.md S1。"""
+    text, saved = _protect_anchors(text)
 
     def repl(m: re.Match) -> str:
         inner = m.group(1)
         if not _balanced(inner, saved):
             return m.group(0)
-        return f"<em>{inner}</em>"
+        return f"{open_tag}{inner}{close_tag}"
 
-    return _ITALIC_RE.sub(repl, text)
+    text = pattern.sub(repl, text)
+    return _restore_anchors(text, saved)
 
 
 # ── HTML Template ──────────────────────────────────────────────────────────────

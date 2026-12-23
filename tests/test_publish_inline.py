@@ -109,6 +109,26 @@ class StarsInUrlsTest(unittest.TestCase):
         self.assertEqual(out, f"見 {a(url, url)} 說明")
         self.assertNotIn("<em>", out)
 
+    # 第 1 輪審查意見 1：*** 不可在網址裡產生 <em>。
+    # 網址裡的 ** 會被既有的粗體規則轉成 <strong>（修改前就如此，PLAN 要求粗體輸出不變），
+    # 所以這裡只檢查沒有 <em>，並與「修改前」的輸出逐字比對。
+    def test_triple_stars_in_link_href(self):
+        out = publish._inline("[t](https://ex.com/-***x***-)")
+        self.assertNotIn("<em>", out)
+        self.assertEqual(
+            out,
+            '<a href="https://ex.com/-<strong>*x</strong>*-" target="_blank">t</a>',
+        )
+
+    def test_triple_stars_in_bare_url(self):
+        out = publish._inline("見 https://ex.com/-***x***- 說明")
+        self.assertNotIn("<em>", out)
+        self.assertEqual(
+            out,
+            '見 <a href="https://ex.com/-<strong>*x</strong>*-" target="_blank">'
+            "https://ex.com/-<strong>*x</strong>*-</a> 說明",
+        )
+
     # 9
     def test_italic_in_link_text(self):
         url = "https://ex.com"
@@ -150,6 +170,30 @@ class NoInterleavedTagsTest(unittest.TestCase):
         self.assertEqual(
             publish._inline(f"[*a]({url})*"),
             a(url, "*a") + "*",
+        )
+
+    def test_bold_italic_would_cross_anchor(self):
+        # 第 1 輪審查意見 2：*** 不可跨過 <a> 產生 <em>。
+        # 剩下的 <strong> 交錯來自既有粗體規則（修改前輸出逐字相同，PLAN 要求粗體不變）。
+        url = "https://ex.com"
+        out = publish._inline(f"[***a]({url})***")
+        self.assertNotIn("<em>", out)
+        self.assertEqual(
+            out,
+            '<a href="https://ex.com" target="_blank"><strong>*a</a></strong>*',
+        )
+        out = publish._inline(f"***[a]({url}***)")
+        self.assertNotIn("<em>", out)
+        self.assertEqual(
+            out,
+            '<strong>*<a href="https://ex.com</strong>*" target="_blank">a</a>',
+        )
+
+    def test_bold_italic_wrapping_whole_link(self):
+        url = "https://ex.com"
+        self.assertEqual(
+            publish._inline(f"***[a]({url})***"),
+            f"<strong><em>{a(url, 'a')}</em></strong>",
         )
 
     def test_placeholder_char_in_input_is_left_alone(self):
