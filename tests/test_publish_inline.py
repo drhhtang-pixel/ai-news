@@ -1,0 +1,171 @@
+"""PLAN.md S2：publish._inline 的單星號斜體。
+
+只呼叫 publish._inline 與 publish.md_to_html；不寫 docs/、不連網路、不讀 .env、不 import agent.py。
+編號對應 PLAN.md S2「必須涵蓋」的第 1–11 項。
+"""
+import unittest
+
+import publish
+
+
+def a(href: str, text: str) -> str:
+    return f'<a href="{href}" target="_blank">{text}</a>'
+
+
+class ItalicBasicTest(unittest.TestCase):
+    # 1
+    def test_single(self):
+        self.assertEqual(publish._inline("*文字*"), "<em>文字</em>")
+
+    def test_two_in_one_line(self):
+        self.assertEqual(
+            publish._inline("前 *甲* 中 *乙* 後"),
+            "前 <em>甲</em> 中 <em>乙</em> 後",
+        )
+
+    # 3
+    def test_adjacent_chinese(self):
+        self.assertEqual(publish._inline("*誰*來治理 AI"), "<em>誰</em>來治理 AI")
+
+
+class ItalicWrapsLinkTest(unittest.TestCase):
+    # 2
+    def test_source_plain(self):
+        self.assertEqual(
+            publish._inline("*(Source: Bioengineer.org, October 20)*"),
+            "<em>(Source: Bioengineer.org, October 20)</em>",
+        )
+
+    def test_source_with_link(self):
+        url = "https://example.com/a_(b)"
+        self.assertEqual(
+            publish._inline(f"*(來源：[Bioengineer.org]({url}), 10 月 20 日)*"),
+            f"<em>(來源：{a(url, 'Bioengineer.org')}, 10 月 20 日)</em>",
+        )
+
+
+class BoldUnchangedTest(unittest.TestCase):
+    # 4
+    def test_bold_closed(self):
+        self.assertEqual(publish._inline("**粗體**"), "<strong>粗體</strong>")
+
+    def test_bold_unclosed_end_of_line(self):
+        self.assertEqual(publish._inline("**粗體 到行尾"), "<strong>粗體 到行尾</strong>")
+
+    # 5
+    def test_italic_inside_bold(self):
+        self.assertEqual(
+            publish._inline("**A *b* C**"),
+            "<strong>A <em>b</em> C</strong>",
+        )
+
+    def test_italic_next_to_bold(self):
+        self.assertEqual(
+            publish._inline("*a* **B**"),
+            "<em>a</em> <strong>B</strong>",
+        )
+
+    # 6
+    def test_bold_italic(self):
+        self.assertEqual(
+            publish._inline("***粗斜體***"),
+            "<strong><em>粗斜體</em></strong>",
+        )
+
+
+class BlockLevelTest(unittest.TestCase):
+    # 7
+    def test_star_bullet_still_li(self):
+        self.assertEqual(publish.md_to_html("* 項目"), "<ul>\n<li>項目</li>\n</ul>")
+
+    def test_triple_star_still_hr(self):
+        self.assertEqual(publish.md_to_html("***"), "<hr>")
+
+    def test_italic_inside_dash_bullet(self):
+        self.assertEqual(
+            publish.md_to_html("- *斜體* 項目"),
+            "<ul>\n<li><em>斜體</em> 項目</li>\n</ul>",
+        )
+
+
+class StarsInUrlsTest(unittest.TestCase):
+    # 8
+    def test_link_href_alnum_stars(self):
+        url = "https://ex.com/a*b*c"
+        self.assertEqual(publish._inline(f"[t]({url})"), a(url, "t"))
+
+    def test_bare_url_alnum_stars(self):
+        url = "https://ex.com/a*b*c"
+        self.assertEqual(publish._inline(url), a(url, url))
+
+    def test_link_href_would_match_rule(self):
+        # 星號兩側都不是英數字：只看規則會轉，必須靠保護 <a> 才不轉。
+        url = "https://ex.com/-*x*-"
+        self.assertEqual(publish._inline(f"[t]({url})"), a(url, "t"))
+
+    def test_bare_url_would_match_rule(self):
+        url = "https://ex.com/-*x*-"
+        out = publish._inline(f"見 {url} 說明")
+        self.assertEqual(out, f"見 {a(url, url)} 說明")
+        self.assertNotIn("<em>", out)
+
+    # 9
+    def test_italic_in_link_text(self):
+        url = "https://ex.com"
+        self.assertEqual(
+            publish._inline(f"[*Nature* 報導]({url})"),
+            a(url, "<em>Nature</em> 報導"),
+        )
+
+
+class NotConvertedTest(unittest.TestCase):
+    # 10
+    def test_cases(self):
+        for s in [
+            "2*3",
+            "2*3*4",
+            "a * b",
+            "a*b*c",
+            "snake*case*x",
+            "*",
+            "單獨的 * 星號",
+            "* 開頭有空白 *",
+            "*文字",
+            "文字*",
+        ]:
+            with self.subTest(s=s):
+                self.assertEqual(publish._inline(s), s)
+
+
+class RegressionSamplesTest(unittest.TestCase):
+    # 11：修改前 _inline（main 15feafb）的輸出，逐字比對。
+    SAMPLES = [
+        ("沒有任何標記", "沒有任何標記"),
+        (
+            "[OpenAI](https://openai.com/blog)",
+            '<a href="https://openai.com/blog" target="_blank">OpenAI</a>',
+        ),
+        (
+            "[Story](https://en.wikipedia.org/wiki/Story_(AI))",
+            '<a href="https://en.wikipedia.org/wiki/Story_(AI)" target="_blank">Story</a>',
+        ),
+        (
+            "See https://example.com/x now",
+            'See <a href="https://example.com/x" target="_blank">https://example.com/x</a> now',
+        ),
+        ("**Bold** text", "<strong>Bold</strong> text"),
+        ("**Unclosed bold", "<strong>Unclosed bold</strong>"),
+        (
+            "**[OpenAI](https://openai.com)** launches",
+            '<strong><a href="https://openai.com" target="_blank">OpenAI</a></strong> launches',
+        ),
+    ]
+
+    def test_samples(self):
+        for src, expected in self.SAMPLES:
+            with self.subTest(src=src):
+                self.assertEqual(publish._inline(src), expected)
+
+
+if __name__ == "__main__":
+    unittest.main()

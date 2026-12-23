@@ -137,6 +137,27 @@ def _inline(text: str) -> str:
     return text
 
 
+# S1 骨架：以下輔助函式尚未接進 _inline，既有輸出不變；實作時再接上。
+
+def _protect_anchors(text: str) -> tuple[str, list[str]]:
+    """把已產生的 <a …>…</a> 換成暫時占位符，避免網址與 href 內的 * 被轉成斜體。
+    回傳（換好占位符的文字, 依序保存的原始標籤）。"""
+    raise NotImplementedError("S1: _protect_anchors 尚未實作")
+
+
+def _restore_anchors(text: str, saved: list[str]) -> str:
+    """把 _protect_anchors 換掉的占位符依序還原。"""
+    raise NotImplementedError("S1: _restore_anchors 尚未實作")
+
+
+def _italic(text: str) -> str:
+    """把成對單星號 *文字* 轉成 <em>文字</em>。
+    開頭 *：前一字元不是 * 或 ASCII 英數字，後一字元不是空白或 *。
+    結尾 *：前一字元不是空白或 *，後一字元不是 * 或 ASCII 英數字。
+    中間不含 *。規則見 PLAN.md S1。"""
+    raise NotImplementedError("S1: _italic 尚未實作")
+
+
 # ── HTML Template ──────────────────────────────────────────────────────────────
 
 _TOGGLE_JS = """
