@@ -216,6 +216,24 @@ class NoInterleavedTagsTest(unittest.TestCase):
             f"<strong><em>{a(url, 'a')}</em></strong>",
         )
 
+    def test_bare_url_touching_link_no_placeholder_leak(self):
+        # 第 2 輪審查意見：裸網址緊貼 Markdown 連結時，占位符不可殘留。
+        # 期待值＝修改前 _inline 的輸出（逐字相同）。
+        src = "https://a.com[t](https://b.com)"
+        out = publish._inline(src)
+        self.assertNotIn("\x00", out)
+        self.assertEqual(
+            out,
+            '<a href="https://a.com<a" target="_blank">https://a.com<a</a> '
+            'href="https://b.com" target="_blank">t</a>',
+        )
+
+    def test_italic_around_touching_urls_no_placeholder_leak(self):
+        out = publish._inline("*https://a.com[t](https://b.com)* 與 *乙*")
+        self.assertNotIn("\x00", out)
+        self.assertIn('href="https://b.com"', out)
+        self.assertTrue(out.endswith("與 <em>乙</em>"))
+
     def test_placeholder_char_in_input_is_left_alone(self):
         self.assertEqual(publish._inline("\x00*a*"), "\x00*a*")
 

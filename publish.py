@@ -151,6 +151,7 @@ _BARE_URL = r"(?<![\"'=])(https?://\S+)"
 _PH = "\x00"  # 占位符的分隔字元；輸入裡若已有這個字元，就不做斜體（寧可漏轉）
 _PH_RE = re.compile(r"\x00(\d+)\x00")
 _ANCHOR_OPEN_RE = re.compile(r"<a\s[^>]*>")
+_BARE_URL_PROTECT_RE = re.compile(r"(?<![\"'=])https?://[^\s\x00]+")
 
 _BOLD_ITALIC_RE = re.compile(
     r"(?<![*A-Za-z0-9])\*\*\*([^*\s](?:[^*\n]*[^*\s])?)\*\*\*(?![*A-Za-z0-9])"
@@ -172,7 +173,8 @@ def _protect_anchors(text: str) -> tuple[str, list[str]]:
         return f"{_PH}{len(saved) - 1}{_PH}"
 
     text = _ANCHOR_OPEN_RE.sub(keep, text)
-    text = re.sub(_BARE_URL, keep, text)
+    # 裸網址不可吃進前面已產生的占位符（否則還原後會留下 \x00）。
+    text = _BARE_URL_PROTECT_RE.sub(keep, text)
     return text, saved
 
 
