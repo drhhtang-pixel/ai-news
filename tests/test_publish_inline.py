@@ -137,6 +137,25 @@ class NotConvertedTest(unittest.TestCase):
                 self.assertEqual(publish._inline(s), s)
 
 
+class NoInterleavedTagsTest(unittest.TestCase):
+    # PLAN「風險與回滾」：<em> 不可跨過 <a>／<strong> 的邊界。
+    def test_italic_would_cross_strong(self):
+        self.assertEqual(
+            publish._inline("*a **b* c**"),
+            "*a <strong>b* c</strong>",
+        )
+
+    def test_italic_would_cross_anchor(self):
+        url = "https://ex.com"
+        self.assertEqual(
+            publish._inline(f"[*a]({url})*"),
+            a(url, "*a") + "*",
+        )
+
+    def test_placeholder_char_in_input_is_left_alone(self):
+        self.assertEqual(publish._inline("\x00*a*"), "\x00*a*")
+
+
 class RegressionSamplesTest(unittest.TestCase):
     # 11：修改前 _inline（main 15feafb）的輸出，逐字比對。
     SAMPLES = [
