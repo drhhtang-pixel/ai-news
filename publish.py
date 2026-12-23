@@ -199,6 +199,27 @@ def _balanced(fragment: str, saved: list[str]) -> bool:
     return not stack
 
 
+def _blocks_outer(ch: str) -> bool:
+    """開頭 * 的前一字元、結尾 * 的後一字元不可以是 * 或 ASCII 英數字。"""
+    return ch == "*" or (ch.isascii() and ch.isalnum())
+
+
+def _outer_ok(m: re.Match, saved: list[str]) -> bool:
+    """占位符會遮住原文的字元；星號外側緊貼占位符時，改用原文的字元判斷邊界。
+    例如 *a*https://… 的結尾 * 後面原本是 h，不可轉。"""
+    s = m.string
+    i, k = m.start(), m.end()
+    if i > 0 and s[i - 1] == _PH:
+        j = s.rfind(_PH, 0, i - 1)
+        if _blocks_outer(saved[int(s[j + 1:i - 1])][-1]):
+            return False
+    if k < len(s) and s[k] == _PH:
+        j = s.index(_PH, k + 1)
+        if _blocks_outer(saved[int(s[k + 1:j])][0]):
+            return False
+    return True
+
+
 def _emphasize(text: str, pattern: re.Pattern, open_tag: str, close_tag: str) -> str:
     """把 pattern 找到的 *文字*（或 ***文字***）包成 open_tag…close_tag。
     開頭 *：前一字元不是 * 或 ASCII 英數字，後一字元不是空白或 *。
@@ -209,7 +230,7 @@ def _emphasize(text: str, pattern: re.Pattern, open_tag: str, close_tag: str) ->
 
     def repl(m: re.Match) -> str:
         inner = m.group(1)
-        if not _balanced(inner, saved):
+        if not _balanced(inner, saved) or not _outer_ok(m, saved):
             return m.group(0)
         return f"{open_tag}{inner}{close_tag}"
 

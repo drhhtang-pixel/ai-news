@@ -129,6 +129,26 @@ class StarsInUrlsTest(unittest.TestCase):
             "https://ex.com/-<strong>*x</strong>*-</a> 說明",
         )
 
+    # 第 1 輪重試審查意見：占位符不可遮住網址開頭的 ASCII 字元。
+    def test_italic_followed_by_bare_url_not_converted(self):
+        url = "https://example.com"
+        self.assertEqual(publish._inline(f"*a*{url}"), "*a*" + a(url, url))
+
+    def test_bold_italic_followed_by_bare_url_not_converted(self):
+        url = "https://example.com"
+        # ***粗斜體*** 不轉；剩下的 ** 由既有粗體規則處理（和修改前逐字相同）。
+        out = publish._inline(f"***a***{url}")
+        self.assertNotIn("<em>", out)
+        self.assertEqual(out, "<strong>*a</strong>*" + a(url, url))
+
+    def test_italic_followed_by_link_still_converted(self):
+        # <a …> 開頭是 <，不是英數字，可以緊貼。
+        url = "https://ex.com"
+        self.assertEqual(
+            publish._inline(f"*a*[t]({url})"),
+            "<em>a</em>" + a(url, "t"),
+        )
+
     # 9
     def test_italic_in_link_text(self):
         url = "https://ex.com"
