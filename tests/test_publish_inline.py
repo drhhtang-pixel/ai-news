@@ -260,6 +260,52 @@ class NoInterleavedTagsTest(unittest.TestCase):
         self.assertEqual(publish._inline("\x00*a*"), "\x00*a*")
 
 
+class AnchorTagCaseTest(unittest.TestCase):
+    # 正式審核 R1-01（ANSWERS.md Q6）：HTML 標籤名不分大小寫，所有入口一致處理。
+    def test_uppercase_anchor_href_unchanged(self):
+        src = '<A href="https://ex.com/-*x*-">t</A>'
+        self.assertEqual(publish._inline(src), src)
+
+    def test_uppercase_href_attribute_unchanged(self):
+        src = '<A HREF="https://ex.com/-*x*-">t</a>'
+        self.assertEqual(publish._inline(src), src)
+
+    def test_uppercase_anchor_triple_star_no_em(self):
+        out = publish._inline('<A href="https://ex.com/-***x***-">t</A>')
+        self.assertNotIn("<em>", out)
+
+    def test_mixed_case_lower_open_upper_close(self):
+        src = '<a href="https://ex.com/-*y*-">t</A>'
+        self.assertEqual(publish._inline("*" + src + "*"), f"<em>{src}</em>")
+
+    def test_mixed_case_upper_open_lower_close(self):
+        src = '<A href="https://ex.com/-*y*-">t</a>'
+        self.assertEqual(publish._inline("*" + src + "*"), f"<em>{src}</em>")
+
+    def test_italic_wraps_uppercase_link(self):
+        link = '<A href="https://ex.com/-*y*-">X</A>'
+        self.assertEqual(
+            publish._inline(f"*(來源：{link}, 10 月 20 日)*"),
+            f"<em>(來源：{link}, 10 月 20 日)</em>",
+        )
+
+    def test_italic_would_cross_uppercase_anchor(self):
+        src = '<A href="https://ex.com">*a</A>*'
+        self.assertEqual(publish._inline(src), src)
+
+    def test_uppercase_strong_em_balance(self):
+        # 內容裡的 <STRONG>…</strong> 成對（不分大小寫）可以轉；<EM> 未關閉則不轉。
+        self.assertEqual(
+            publish._inline("*a <STRONG>b</strong>*"),
+            "<em>a <STRONG>b</strong></em>",
+        )
+        self.assertEqual(publish._inline("*a <EM>b*"), "*a <EM>b*")
+
+    def test_uppercase_anchor_unbalanced_quote_line_left_alone(self):
+        src = '<A href="https://ex.com/"-*x*-">t</A> 與 *乙*'
+        self.assertEqual(publish._inline(src), src)
+
+
 class RegressionSamplesTest(unittest.TestCase):
     # 11：修改前 _inline（main 15feafb）的輸出，逐字比對。
     SAMPLES = [

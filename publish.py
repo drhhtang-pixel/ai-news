@@ -150,9 +150,11 @@ def _inline(text: str) -> str:
 _BARE_URL = r"(?<![\"'=])(https?://\S+)"
 _PH = "\x00"  # 占位符的分隔字元；輸入裡若已有這個字元，就不做斜體（寧可漏轉）
 _PH_RE = re.compile(r"\x00(\d+)\x00")
+# HTML 標籤名不分大小寫（<a>／<A>、</strong>／</STRONG>）：以下三個正規式都用 IGNORECASE，
+# _balanced 的標籤分類與比較也一律轉小寫，四個入口一致。
 # 開頭標籤：引號內的 > 不算結尾（href 可能含 >）。
-_ANCHOR_OPEN_RE = re.compile(r"<a\s(?:[^>\"']|\"[^\"]*\"|'[^']*')*>")
-_ANCHOR_LEFT_RE = re.compile(r"<a\s")
+_ANCHOR_OPEN_RE = re.compile(r"<a\s(?:[^>\"']|\"[^\"]*\"|'[^']*')*>", re.IGNORECASE)
+_ANCHOR_LEFT_RE = re.compile(r"<a\s", re.IGNORECASE)
 _BARE_URL_PROTECT_RE = re.compile(r"(?<![\"'=])https?://[^\s\x00]+")
 
 _BOLD_ITALIC_RE = re.compile(
@@ -161,7 +163,7 @@ _BOLD_ITALIC_RE = re.compile(
 _ITALIC_RE = re.compile(
     r"(?<![*A-Za-z0-9])\*(?![\s*])([^*\n]+?)(?<![\s*])\*(?![*A-Za-z0-9])"
 )
-_TAG_RE = re.compile(r"</?(?:strong|em)>|</a>|\x00\d+\x00")
+_TAG_RE = re.compile(r"</?(?:strong|em)>|</a>|\x00\d+\x00", re.IGNORECASE)
 
 
 def _protect_anchors(text: str) -> tuple[str, list[str]]:
@@ -191,15 +193,16 @@ def _balanced(fragment: str, saved: list[str]) -> bool:
     for m in _TAG_RE.finditer(fragment):
         tok = m.group(0)
         if tok.startswith(_PH):
-            if saved[int(tok[1:-1])].startswith("<a"):
+            # 占位符的分類用和保護時同一個（不分大小寫的）正規式判斷
+            if _ANCHOR_OPEN_RE.fullmatch(saved[int(tok[1:-1])]):
                 stack.append("a")
             continue  # 裸網址占位符不是標籤
         if tok.startswith("</"):
-            name = tok[2:-1]
+            name = tok[2:-1].lower()
             if not stack or stack.pop() != name:
                 return False
         else:
-            stack.append(tok[1:-1])
+            stack.append(tok[1:-1].lower())
     return not stack
 
 
