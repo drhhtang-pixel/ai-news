@@ -118,6 +118,9 @@ def md_to_html(text: str) -> str:
 
 def _inline(text: str) -> str:
     """Process inline Markdown: links, bold, italic, bare URLs."""
+    # 原始文字已含 HTML 標籤（<[A-Za-z/]，<!-- 不算）的行不做斜體與粗斜體
+    # （ANSWERS.md Q8 唐老師裁決）。必須在連結轉換之前判斷，因為連結轉換本身會產生 <a href。
+    emphasis_ok = _PH not in text and not _RAW_TAG_RE.search(text)
     # Links: [text](url)
     # URLs may contain balanced parentheses, e.g. https://example.com/Story_(AI)
     text = re.sub(
@@ -128,12 +131,12 @@ def _inline(text: str) -> str:
     # Bold italic ***text*** (before bold, so it nests as <strong><em>) and
     # italic *text*. Both hide hrefs and bare URLs behind placeholders first;
     # input that already contains the placeholder character is left alone.
-    if _PH not in text:
+    if emphasis_ok:
         text = _emphasize(text, _BOLD_ITALIC_RE, "<strong><em>", "</em></strong>")
     # Bold: **text** (closed) or **text (unclosed, end of line)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*\*(.+)$", r"<strong>\1</strong>", text)
-    if _PH not in text:
+    if emphasis_ok:
         text = _emphasize(text, _ITALIC_RE, "<em>", "</em>")
     # Bare URLs
     text = re.sub(
@@ -150,6 +153,8 @@ def _inline(text: str) -> str:
 _BARE_URL = r"(?<![\"'=])(https?://\S+)"
 _PH = "\x00"  # 占位符的分隔字元；輸入裡若已有這個字元，就不做斜體（寧可漏轉）
 _PH_RE = re.compile(r"\x00(\d+)\x00")
+# 原始 HTML 標籤（含 </x>、大寫）；<!-- 註解的 ! 不在字元類裡，所以不算。
+_RAW_TAG_RE = re.compile(r"<[A-Za-z/]")
 # HTML 標籤名不分大小寫（<a>／<A>、</strong>／</STRONG>）：以下三個正規式都用 IGNORECASE，
 # _balanced 的標籤分類與比較也一律轉小寫，四個入口一致。
 # 開頭標籤：引號內的 > 不算結尾（href 可能含 >）。

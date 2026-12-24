@@ -274,36 +274,92 @@ class AnchorTagCaseTest(unittest.TestCase):
         out = publish._inline('<A href="https://ex.com/-***x***-">t</A>')
         self.assertNotIn("<em>", out)
 
+    # 下列 4 個測試的期待值在 Q8 新規則後由「轉成 <em>」改為「整行原樣」：
+    # 原始文字含 HTML 標籤的行一律不做斜體（ANSWERS.md Q8 唐老師裁決）。href 仍然不變。
     def test_mixed_case_lower_open_upper_close(self):
-        src = '<a href="https://ex.com/-*y*-">t</A>'
-        self.assertEqual(publish._inline("*" + src + "*"), f"<em>{src}</em>")
+        src = '*<a href="https://ex.com/-*y*-">t</A>*'
+        self.assertEqual(publish._inline(src), src)
 
     def test_mixed_case_upper_open_lower_close(self):
-        src = '<A href="https://ex.com/-*y*-">t</a>'
-        self.assertEqual(publish._inline("*" + src + "*"), f"<em>{src}</em>")
+        src = '*<A href="https://ex.com/-*y*-">t</a>*'
+        self.assertEqual(publish._inline(src), src)
 
     def test_italic_wraps_uppercase_link(self):
-        link = '<A href="https://ex.com/-*y*-">X</A>'
-        self.assertEqual(
-            publish._inline(f"*(來源：{link}, 10 月 20 日)*"),
-            f"<em>(來源：{link}, 10 月 20 日)</em>",
-        )
+        src = '*(來源：<A href="https://ex.com/-*y*-">X</A>, 10 月 20 日)*'
+        self.assertEqual(publish._inline(src), src)
 
     def test_italic_would_cross_uppercase_anchor(self):
         src = '<A href="https://ex.com">*a</A>*'
         self.assertEqual(publish._inline(src), src)
 
     def test_uppercase_strong_em_balance(self):
-        # 內容裡的 <STRONG>…</strong> 成對（不分大小寫）可以轉；<EM> 未關閉則不轉。
+        # 原始 HTML 標籤的行整行不轉（Q8）；大小寫成對檢查本身由下面經由粗體產生的 <strong> 測到。
         self.assertEqual(
             publish._inline("*a <STRONG>b</strong>*"),
-            "<em>a <STRONG>b</strong></em>",
+            "*a <STRONG>b</strong>*",
+        )
+        self.assertEqual(
+            publish._inline("*a **b** c*"),
+            "<em>a <strong>b</strong> c</em>",
         )
         self.assertEqual(publish._inline("*a <EM>b*"), "*a <EM>b*")
 
     def test_uppercase_anchor_unbalanced_quote_line_left_alone(self):
         src = '<A href="https://ex.com/"-*x*-">t</A> 與 *乙*'
         self.assertEqual(publish._inline(src), src)
+
+
+class RawHtmlLineTest(unittest.TestCase):
+    # 正式複審 R2-01／ANSWERS.md Q8 唐老師裁決：原始文字（連結轉換前）含 <[A-Za-z/] 的行，
+    # 整行不做斜體與粗斜體（<!-- 不算），原樣交給既有的粗體與裸網址處理。
+    def test_area_href_unchanged(self):
+        src = '<area href="https://ex.com/-*x*-">'
+        self.assertEqual(publish._inline(src), src)
+
+    def test_slash_separated_anchor_unchanged(self):
+        src = '<a/href="https://ex.com/-*x*-">t</a>'
+        self.assertEqual(publish._inline(src), src)
+
+    def test_img_src_line_unchanged(self):
+        src = '<img src="https://ex.com/-*x*-"> 與 *乙*'
+        self.assertEqual(publish._inline(src), src)
+
+    def test_uppercase_img_unchanged(self):
+        src = '<IMG SRC="https://ex.com/-*x*-"> *乙*'
+        self.assertEqual(publish._inline(src), src)
+
+    def test_closing_tag_line_unchanged(self):
+        src = "</x> *乙*"
+        self.assertEqual(publish._inline(src), src)
+
+    def test_raw_tag_line_no_bold_italic(self):
+        # ***粗斜體*** 也不轉；剩下的 ** 照既有粗體規則（與修改前逐字相同）。
+        out = publish._inline("<br> ***a***")
+        self.assertNotIn("<em>", out)
+        self.assertEqual(out, "<br> <strong>*a</strong>*")
+
+    def test_html_comment_line_still_italic(self):
+        self.assertEqual(
+            publish._inline("<!-- 註解 --> *乙*"),
+            "<!-- 註解 --> <em>乙</em>",
+        )
+
+    def test_markdown_link_line_still_italic(self):
+        url = "https://ex.com"
+        self.assertEqual(
+            publish._inline(f"[*x*]({url}) 與 *乙*"),
+            a(url, "<em>x</em>") + " 與 <em>乙</em>",
+        )
+
+    def test_bare_url_line_still_italic(self):
+        url = "https://ex.com"
+        self.assertEqual(
+            publish._inline(f"見 {url} 與 *乙*"),
+            f"見 {a(url, url)} 與 <em>乙</em>",
+        )
+
+    def test_less_than_not_a_tag_still_italic(self):
+        self.assertEqual(publish._inline("a < b 與 *乙*"), "a < b 與 <em>乙</em>")
 
 
 class RegressionSamplesTest(unittest.TestCase):
