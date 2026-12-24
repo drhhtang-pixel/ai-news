@@ -117,7 +117,10 @@ def md_to_html(text: str) -> str:
 
 
 def _inline(text: str) -> str:
-    """Process inline Markdown: bold, links."""
+    """Process inline Markdown: links, bold, italic, bare URLs."""
+    # 原始文字已含 HTML 標籤（<[A-Za-z/]，<!-- 不算）的行不做斜體與粗斜體
+    # （ANSWERS.md Q8 唐老師裁決）。必須在連結轉換之前判斷，因為連結轉換本身會產生 <a href。
+    emphasis_ok = _PH not in text and not _RAW_TAG_RE.search(text)
     # Links: [text](url)
     # URLs may contain balanced parentheses, e.g. https://example.com/Story_(AI)
     text = re.sub(
@@ -125,16 +128,130 @@ def _inline(text: str) -> str:
         r'<a href="\2" target="_blank">\1</a>',
         text,
     )
+    # Bold italic ***text*** (before bold, so it nests as <strong><em>) and
+    # italic *text*. Both hide hrefs and bare URLs behind placeholders first;
+    # input that already contains the placeholder character is left alone.
+    if emphasis_ok:
+        text = _emphasize(text, _BOLD_ITALIC_RE, "<strong><em>", "</em></strong>")
     # Bold: **text** (closed) or **text (unclosed, end of line)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*\*(.+)$", r"<strong>\1</strong>", text)
+    if emphasis_ok:
+        text = _emphasize(text, _ITALIC_RE, "<em>", "</em>")
     # Bare URLs
     text = re.sub(
-        r"(?<![\"'=])(https?://\S+)",
+        _BARE_URL,
         r'<a href="\1" target="_blank">\1</a>',
         text,
     )
     return text
+
+
+# ── Italic helpers ─────────────────────────────────────────────────────────────
+# 「ASCII 英數字」與「星號」以外的字元都可以貼著斜體星號（例如中文）。
+
+_BARE_URL = r"(?<![\"'=])(https?://\S+)"
+_PH = "\x00"  # 占位符的分隔字元；輸入裡若已有這個字元，就不做斜體（寧可漏轉）
+_PH_RE = re.compile(r"\x00(\d+)\x00")
+# 原始 HTML 標籤（含 </x>、大寫）；<!-- 註解的 ! 不在字元類裡，所以不算。
+_RAW_TAG_RE = re.compile(r"<[A-Za-z/]")
+# HTML 標籤名不分大小寫（<a>／<A>、</strong>／</STRONG>）：以下三個正規式都用 IGNORECASE，
+# _balanced 的標籤分類與比較也一律轉小寫，四個入口一致。
+# 開頭標籤：引號內的 > 不算結尾（href 可能含 >）。
+_ANCHOR_OPEN_RE = re.compile(r"<a\s(?:[^>\"']|\"[^\"]*\"|'[^']*')*>", re.IGNORECASE)
+_ANCHOR_LEFT_RE = re.compile(r"<a\s", re.IGNORECASE)
+_BARE_URL_PROTECT_RE = re.compile(r"(?<![\"'=])https?://[^\s\x00]+")
+
+_BOLD_ITALIC_RE = re.compile(
+    r"(?<![*A-Za-z0-9])\*\*\*([^*\s](?:[^*\n]*[^*\s])?)\*\*\*(?![*A-Za-z0-9])"
+)
+_ITALIC_RE = re.compile(
+    r"(?<![*A-Za-z0-9])\*(?![\s*])([^*\n]+?)(?<![\s*])\*(?![*A-Za-z0-9])"
+)
+_TAG_RE = re.compile(r"</?(?:strong|em)>|</a>|\x00\d+\x00", re.IGNORECASE)
+
+
+def _protect_anchors(text: str) -> tuple[str, list[str]]:
+    """把 <a …> 開頭標籤（含 href）與還沒轉成連結的裸網址換成占位符，
+    讓網址裡的 * 不會被轉成斜體。連結文字不受保護，仍可轉斜體。
+    回傳（換好占位符的文字, 依序保存的原文）。"""
+    saved: list[str] = []
+
+    def keep(m: re.Match) -> str:
+        saved.append(m.group(0))
+        return f"{_PH}{len(saved) - 1}{_PH}"
+
+    text = _ANCHOR_OPEN_RE.sub(keep, text)
+    # 裸網址不可吃進前面已產生的占位符（否則還原後會留下 \x00）。
+    text = _BARE_URL_PROTECT_RE.sub(keep, text)
+    return text, saved
+
+
+def _restore_anchors(text: str, saved: list[str]) -> str:
+    """把 _protect_anchors 換掉的占位符還原。"""
+    return _PH_RE.sub(lambda m: saved[int(m.group(1))], text)
+
+
+def _balanced(fragment: str, saved: list[str]) -> bool:
+    """斜體內容裡的 <strong>、<em>、<a> 必須完整成對，避免標籤交錯。"""
+    stack: list[str] = []
+    for m in _TAG_RE.finditer(fragment):
+        tok = m.group(0)
+        if tok.startswith(_PH):
+            # 占位符的分類用和保護時同一個（不分大小寫的）正規式判斷
+            if _ANCHOR_OPEN_RE.fullmatch(saved[int(tok[1:-1])]):
+                stack.append("a")
+            continue  # 裸網址占位符不是標籤
+        if tok.startswith("</"):
+            name = tok[2:-1].lower()
+            if not stack or stack.pop() != name:
+                return False
+        else:
+            stack.append(tok[1:-1].lower())
+    return not stack
+
+
+def _blocks_outer(ch: str) -> bool:
+    """開頭 * 的前一字元、結尾 * 的後一字元不可以是 * 或 ASCII 英數字。"""
+    return ch == "*" or (ch.isascii() and ch.isalnum())
+
+
+def _outer_ok(m: re.Match, saved: list[str]) -> bool:
+    """占位符會遮住原文的字元；星號外側緊貼占位符時，改用原文的字元判斷邊界。
+    例如 *a*https://… 的結尾 * 後面原本是 h，不可轉。"""
+    s = m.string
+    i, k = m.start(), m.end()
+    if i > 0 and s[i - 1] == _PH:
+        j = s.rfind(_PH, 0, i - 1)
+        if _blocks_outer(saved[int(s[j + 1:i - 1])][-1]):
+            return False
+    if k < len(s) and s[k] == _PH:
+        j = s.index(_PH, k + 1)
+        if _blocks_outer(saved[int(s[k + 1:j])][0]):
+            return False
+    return True
+
+
+def _emphasize(text: str, pattern: re.Pattern, open_tag: str, close_tag: str) -> str:
+    """把 pattern 找到的 *文字*（或 ***文字***）包成 open_tag…close_tag。
+    開頭 *：前一字元不是 * 或 ASCII 英數字，後一字元不是空白或 *。
+    結尾 *：前一字元不是空白或 *，後一字元不是 * 或 ASCII 英數字。
+    中間不含 *。網址與 href 先換成占位符；內容的 HTML 標籤不成對時不轉。
+    規則見 PLAN.md S1。"""
+    original = text
+    text, saved = _protect_anchors(text)
+    if _ANCHOR_LEFT_RE.search(text):
+        # 有 <a 開頭標籤沒能完整保護（例如 href 含不成對的引號）：整行不轉，寧可漏轉。
+        return original
+
+    def repl(m: re.Match) -> str:
+        inner = m.group(1)
+        if not _balanced(inner, saved) or not _outer_ok(m, saved):
+            return m.group(0)
+        return f"{open_tag}{inner}{close_tag}"
+
+    text = pattern.sub(repl, text)
+    return _restore_anchors(text, saved)
 
 
 # ── HTML Template ──────────────────────────────────────────────────────────────
