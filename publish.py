@@ -164,7 +164,8 @@ _RAW_TAG_RE = re.compile(r"<[A-Za-z/]")
 # 開頭標籤：引號內的 > 不算結尾（href 可能含 >）。
 _ANCHOR_OPEN_RE = re.compile(r"<a\s(?:[^>\"']|\"[^\"]*\"|'[^']*')*>", re.IGNORECASE)
 _ANCHOR_LEFT_RE = re.compile(r"<a\s", re.IGNORECASE)
-_BARE_URL_PROTECT_RE = re.compile(r"(?<![\"'=])https?://[^\s\x00]+")
+# 保護的範圍和 _BARE_URL 實際產生的連結一致：遇到 < 也結束（B07 第 1 輪審查 P2）。
+_BARE_URL_PROTECT_RE = re.compile(r"(?<![\"'=])https?://[^\s\x00<]+")
 
 _BOLD_ITALIC_RE = re.compile(
     r"(?<![*A-Za-z0-9])\*\*\*([^*\s](?:[^*\n]*[^*\s])?)\*\*\*(?![*A-Za-z0-9])"

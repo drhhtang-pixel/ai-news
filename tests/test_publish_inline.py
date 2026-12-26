@@ -428,6 +428,21 @@ class BoldUrlSafeTest(unittest.TestCase):
             self.assertNotIn("<strong>", href)
         self.assertEqual(out, f"<br> <strong>b</strong> {a(url, url)}")
 
+    # B07 第 1 輪審查 P2：裸網址的保護範圍在 < 結束，後面的粗體照轉（S1 規則 5）。
+    def test_bare_url_then_raw_tag_bold_converted(self):
+        url = "https://ex.com/a"
+        self.assertEqual(
+            publish._inline(f"{url}<br>**b**"),
+            f"{a(url, url)}<br><strong>b</strong>",
+        )
+
+    def test_bare_url_then_raw_tag_unclosed_bold_converted(self):
+        url = "https://ex.com/a"
+        self.assertEqual(
+            publish._inline(f"{url}<br>**b"),
+            f"{a(url, url)}<br><strong>b</strong>",
+        )
+
     # 6（S1 規則 4：保護做不到時整行不轉粗體）
     def test_placeholder_char_line_left_alone(self):
         src = "\x00 **a** 與 **b**"
