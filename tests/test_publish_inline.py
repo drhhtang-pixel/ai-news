@@ -1,8 +1,10 @@
 """PLAN.md S2：publish._inline 的單星號斜體。
 
 只呼叫 publish._inline 與 publish.md_to_html；不寫 docs/、不連網路、不讀 .env、不 import agent.py。
-編號對應 PLAN.md S2「必須涵蓋」的第 1–11 項。
+編號對應 B06 PLAN.md S2「必須涵蓋」的第 1–11 項；BoldUrlSafeTest、BoldUnchangedOutputsTest、
+HrefInvariantTest 對應 B07 PLAN.md S2 的第 1–8 項（粗體 ** 不改壞網址）。
 """
+import re
 import unittest
 
 import publish
@@ -110,14 +112,14 @@ class StarsInUrlsTest(unittest.TestCase):
         self.assertNotIn("<em>", out)
 
     # 第 1 輪審查意見 1：*** 不可在網址裡產生 <em>。
-    # 網址裡的 ** 會被既有的粗體規則轉成 <strong>（修改前就如此，PLAN 要求粗體輸出不變），
-    # 所以這裡只檢查沒有 <em>，並與「修改前」的輸出逐字比對。
+    # B07（PLAN.md「計畫內修改的驗收測試」）：粗體也保護網址，href 與裸網址裡的 ** 不再轉成
+    # <strong>（S1 規則 1）；舊期待值是「粗體改壞網址」的錯誤輸出。
     def test_triple_stars_in_link_href(self):
         out = publish._inline("[t](https://ex.com/-***x***-)")
         self.assertNotIn("<em>", out)
         self.assertEqual(
             out,
-            '<a href="https://ex.com/-<strong>*x</strong>*-" target="_blank">t</a>',
+            '<a href="https://ex.com/-***x***-" target="_blank">t</a>',
         )
 
     def test_triple_stars_in_bare_url(self):
@@ -125,8 +127,8 @@ class StarsInUrlsTest(unittest.TestCase):
         self.assertNotIn("<em>", out)
         self.assertEqual(
             out,
-            '見 <a href="https://ex.com/-<strong>*x</strong>*-" target="_blank">'
-            "https://ex.com/-<strong>*x</strong>*-</a> 說明",
+            '見 <a href="https://ex.com/-***x***-" target="_blank">'
+            "https://ex.com/-***x***-</a> 說明",
         )
 
     # 第 1 輪重試審查意見：占位符不可遮住網址開頭的 ASCII 字元。
@@ -155,12 +157,12 @@ class StarsInUrlsTest(unittest.TestCase):
         self.assertEqual(publish._inline(f"[t]({url})"), a(url, "t"))
 
     def test_gt_in_href_triple_star(self):
-        # ** 仍由既有粗體規則處理（修改前就如此）；這裡只要求不產生 <em>，並與修改前逐字相同。
+        # B07（PLAN.md「計畫內修改的驗收測試」）：href 受保護，裡面的 ** 不再轉成 <strong>（S1 規則 1）。
         out = publish._inline("[t](https://ex.com/>-***x***-)")
         self.assertNotIn("<em>", out)
         self.assertEqual(
             out,
-            '<a href="https://ex.com/>-<strong>*x</strong>*-" target="_blank">t</a>',
+            '<a href="https://ex.com/>-***x***-" target="_blank">t</a>',
         )
 
     def test_unbalanced_quote_in_href_line_left_alone(self):
@@ -216,7 +218,8 @@ class NoInterleavedTagsTest(unittest.TestCase):
 
     def test_bold_italic_would_cross_anchor(self):
         # 第 1 輪審查意見 2：*** 不可跨過 <a> 產生 <em>。
-        # 剩下的 <strong> 交錯來自既有粗體規則（修改前輸出逐字相同，PLAN 要求粗體不變）。
+        # 第一個斷言的 <strong>／<a> 交錯來自粗體配對規則本身（B07 S1 規則 6，不在範圍內，不變）。
+        # 第二個斷言（B07 PLAN.md「計畫內修改的驗收測試」）：href 受保護後，剩下的 ** 由行尾規則處理。
         url = "https://ex.com"
         out = publish._inline(f"[***a]({url})***")
         self.assertNotIn("<em>", out)
@@ -228,7 +231,7 @@ class NoInterleavedTagsTest(unittest.TestCase):
         self.assertNotIn("<em>", out)
         self.assertEqual(
             out,
-            '<strong>*<a href="https://ex.com</strong>*" target="_blank">a</a>',
+            '<strong>*<a href="https://ex.com***" target="_blank">a</a></strong>',
         )
 
     def test_bold_italic_wrapping_whole_link(self):
@@ -240,14 +243,15 @@ class NoInterleavedTagsTest(unittest.TestCase):
 
     def test_bare_url_touching_link_no_placeholder_leak(self):
         # 第 2 輪審查意見：裸網址緊貼 Markdown 連結時，占位符不可殘留。
-        # 期待值＝修改前 _inline 的輸出（逐字相同）。
+        # B07（PLAN.md「計畫內修改的驗收測試」）：裸網址遇到 < 就結束（S1 規則 3）；
+        # 舊期待值是裸網址吃進 <a 的壞掉 HTML。
         src = "https://a.com[t](https://b.com)"
         out = publish._inline(src)
         self.assertNotIn("\x00", out)
         self.assertEqual(
             out,
-            '<a href="https://a.com<a" target="_blank">https://a.com<a</a> '
-            'href="https://b.com" target="_blank">t</a>',
+            '<a href="https://a.com" target="_blank">https://a.com</a>'
+            '<a href="https://b.com" target="_blank">t</a>',
         )
 
     def test_italic_around_touching_urls_no_placeholder_leak(self):
@@ -360,6 +364,143 @@ class RawHtmlLineTest(unittest.TestCase):
 
     def test_less_than_not_a_tag_still_italic(self):
         self.assertEqual(publish._inline("a < b 與 *乙*"), "a < b 與 <em>乙</em>")
+
+
+_HREF_RE = re.compile(r'href="([^"]*)"')
+
+# B07 PLAN.md S2 第 1–6 項的輸入（第 8 項不變式用）。
+B07_INPUTS = [
+    "see https://ex.com/a**b**c end",  # 1
+    "[x](https://ex.com/a**b**c)",  # 2
+    "**bold** and https://ex.com/x**y",  # 3
+    "**見 https://ex.com/a**",  # 4
+    '<a href="https://ex.com/a**b**">t</a> **c**',  # 5
+    "<br> **b** https://ex.com/x**y",  # 5
+    "\x00 **a** 與 **b**",  # 6
+    '[t](https://ex.com/"-**x**-) 與 **乙**',  # 6
+]
+
+
+class BoldUrlSafeTest(unittest.TestCase):
+    """B07 PLAN.md S2 第 1–6 項：粗體 ** 不改壞網址。"""
+
+    # 1
+    def test_paired_stars_in_bare_url(self):
+        url = "https://ex.com/a**b**c"
+        self.assertEqual(
+            publish._inline(f"see {url} end"),
+            f"see {a(url, url)} end",
+        )
+
+    # 2
+    def test_stars_in_link_href(self):
+        url = "https://ex.com/a**b**c"
+        self.assertEqual(publish._inline(f"[x]({url})"), a(url, "x"))
+
+    # 3
+    def test_unclosed_rule_does_not_eat_url(self):
+        url = "https://ex.com/x**y"
+        self.assertEqual(
+            publish._inline(f"**bold** and {url}"),
+            f"<strong>bold</strong> and {a(url, url)}",
+        )
+
+    # 4（S1 規則 3：網址緊接的 ** 算網址的一部分；裸網址遇到 < 就結束）
+    def test_url_touching_closing_stars(self):
+        url = "https://ex.com/a**"
+        self.assertEqual(
+            publish._inline("**見 https://ex.com/a**"),
+            f"<strong>見 {a(url, url)}</strong>",
+        )
+
+    # 5
+    def test_raw_anchor_href_unchanged(self):
+        self.assertEqual(
+            publish._inline('<a href="https://ex.com/a**b**">t</a> **c**'),
+            '<a href="https://ex.com/a**b**">t</a> <strong>c</strong>',
+        )
+
+    def test_raw_tag_line_bold_still_converted_url_protected(self):
+        # S1 規則 5：原始 HTML 標籤的行粗體照轉，只多了網址保護。
+        url = "https://ex.com/x**y"
+        out = publish._inline(f"<br> **b** {url}")
+        for href in _HREF_RE.findall(out):
+            self.assertNotIn("<strong>", href)
+        self.assertEqual(out, f"<br> <strong>b</strong> {a(url, url)}")
+
+    # B07 第 1 輪審查 P2：裸網址的保護範圍在 < 結束，後面的粗體照轉（S1 規則 5）。
+    def test_bare_url_then_raw_tag_bold_converted(self):
+        url = "https://ex.com/a"
+        self.assertEqual(
+            publish._inline(f"{url}<br>**b**"),
+            f"{a(url, url)}<br><strong>b</strong>",
+        )
+
+    def test_bare_url_then_raw_tag_unclosed_bold_converted(self):
+        url = "https://ex.com/a"
+        self.assertEqual(
+            publish._inline(f"{url}<br>**b"),
+            f"{a(url, url)}<br><strong>b</strong>",
+        )
+
+    # 6（S1 規則 4：保護做不到時整行不轉粗體）
+    def test_placeholder_char_line_left_alone(self):
+        src = "\x00 **a** 與 **b**"
+        out = publish._inline(src)
+        self.assertEqual(out, src)
+        self.assertEqual(out.count("\x00"), 1)
+
+    def test_unbalanced_quote_in_href_bold_left_alone(self):
+        out = publish._inline('[t](https://ex.com/"-**x**-) 與 **乙**')
+        self.assertEqual(
+            out,
+            '<a href="https://ex.com/"-**x**-" target="_blank">t</a> 與 **乙**',
+        )
+        self.assertNotIn("\x00", out)
+
+
+class BoldUnchangedOutputsTest(unittest.TestCase):
+    """B07 PLAN.md S2 第 7 項：輸出與修改前逐字相同。"""
+
+    def test_inline_samples(self):
+        samples = [
+            ("**粗體**", "<strong>粗體</strong>"),
+            ("**粗體 到行尾", "<strong>粗體 到行尾</strong>"),
+            (
+                "**[x](https://ex.com/a)**",
+                f"<strong>{a('https://ex.com/a', 'x')}</strong>",
+            ),
+            (
+                "**來源：** https://ex.com/a",
+                f"<strong>來源：</strong> {a('https://ex.com/a', 'https://ex.com/a')}",
+            ),
+            (
+                "[a**b**](https://ex.com/z)",
+                a("https://ex.com/z", "a<strong>b</strong>"),
+            ),
+            ("***粗斜體***", "<strong><em>粗斜體</em></strong>"),
+            ("*斜體*", "<em>斜體</em>"),
+        ]
+        for src, expected in samples:
+            with self.subTest(src=src):
+                self.assertEqual(publish._inline(src), expected)
+
+    def test_block_level(self):
+        self.assertEqual(publish.md_to_html("* 項目"), "<ul>\n<li>項目</li>\n</ul>")
+        self.assertEqual(publish.md_to_html("***"), "<hr>")
+
+
+class HrefInvariantTest(unittest.TestCase):
+    """B07 PLAN.md S2 第 8 項：第 1–6 項每個輸出的 href 都不含 <、>、\\x00。"""
+
+    def test_hrefs_clean(self):
+        for src in B07_INPUTS:
+            out = publish._inline(src)
+            for href in _HREF_RE.findall(out):
+                with self.subTest(src=src, href=href):
+                    self.assertNotIn("<", href)
+                    self.assertNotIn(">", href)
+                    self.assertNotIn("\x00", href)
 
 
 class RegressionSamplesTest(unittest.TestCase):

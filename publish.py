@@ -133,9 +133,9 @@ def _inline(text: str) -> str:
     # input that already contains the placeholder character is left alone.
     if emphasis_ok:
         text = _emphasize(text, _BOLD_ITALIC_RE, "<strong><em>", "</em></strong>")
-    # Bold: **text** (closed) or **text (unclosed, end of line)
-    text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
-    text = re.sub(r"\*\*(.+)$", r"<strong>\1</strong>", text)
+    # Bold: **text** (closed) or **text (unclosed, end of line); hrefs and bare
+    # URLs are protected first (B07 PLAN.md S1).
+    text = _bold(text)
     if emphasis_ok:
         text = _emphasize(text, _ITALIC_RE, "<em>", "</em>")
     # Bare URLs
@@ -150,7 +150,11 @@ def _inline(text: str) -> str:
 # ── Italic helpers ─────────────────────────────────────────────────────────────
 # 「ASCII 英數字」與「星號」以外的字元都可以貼著斜體星號（例如中文）。
 
-_BARE_URL = r"(?<![\"'=])(https?://\S+)"
+# 裸網址遇到 < 就結束，粗體行尾規則產生的 </strong> 才不會被吃進網址（B07 S1 規則 3）。
+_BARE_URL = r"(?<![\"'=])(https?://[^\s<]+)"
+# 粗體的配對規則與修改前相同（B07 S1 規則 6）。
+_BOLD_CLOSED_RE = re.compile(r"\*\*(.+?)\*\*")
+_BOLD_UNCLOSED_RE = re.compile(r"\*\*(.+)$")
 _PH = "\x00"  # 占位符的分隔字元；輸入裡若已有這個字元，就不做斜體（寧可漏轉）
 _PH_RE = re.compile(r"\x00(\d+)\x00")
 # 原始 HTML 標籤（含 </x>、大寫）；<!-- 註解的 ! 不在字元類裡，所以不算。
@@ -160,7 +164,8 @@ _RAW_TAG_RE = re.compile(r"<[A-Za-z/]")
 # 開頭標籤：引號內的 > 不算結尾（href 可能含 >）。
 _ANCHOR_OPEN_RE = re.compile(r"<a\s(?:[^>\"']|\"[^\"]*\"|'[^']*')*>", re.IGNORECASE)
 _ANCHOR_LEFT_RE = re.compile(r"<a\s", re.IGNORECASE)
-_BARE_URL_PROTECT_RE = re.compile(r"(?<![\"'=])https?://[^\s\x00]+")
+# 保護的範圍和 _BARE_URL 實際產生的連結一致：遇到 < 也結束（B07 第 1 輪審查 P2）。
+_BARE_URL_PROTECT_RE = re.compile(r"(?<![\"'=])https?://[^\s\x00<]+")
 
 _BOLD_ITALIC_RE = re.compile(
     r"(?<![*A-Za-z0-9])\*\*\*([^*\s](?:[^*\n]*[^*\s])?)\*\*\*(?![*A-Za-z0-9])"
@@ -190,6 +195,23 @@ def _protect_anchors(text: str) -> tuple[str, list[str]]:
 def _restore_anchors(text: str, saved: list[str]) -> str:
     """把 _protect_anchors 換掉的占位符還原。"""
     return _PH_RE.sub(lambda m: saved[int(m.group(1))], text)
+
+
+def _bold(text: str) -> str:
+    """粗體：成對 **文字** 與行尾沒關閉的 **文字（B07 PLAN.md S1）。
+    套用前先用 _protect_anchors 把 <a …> 開頭標籤與裸網址換成占位符，套用後還原，
+    所以 href 與裸網址裡的 ** 不轉；連結文字裡的 ** 照轉。
+    輸入已含 \\x00，或還有 <a 開頭標籤沒能完整保護時，整行不轉粗體（寧可漏轉）。
+    原始 HTML 標籤的行照樣轉粗體（只多了網址保護）。粗體的配對規則本身不變。"""
+    if _PH in text:
+        return text
+    protected, saved = _protect_anchors(text)
+    if _ANCHOR_LEFT_RE.search(protected):
+        # 有 <a 開頭標籤沒能完整保護（例如 href 含不成對的引號）：整行不轉，寧可漏轉。
+        return text
+    protected = _BOLD_CLOSED_RE.sub(r"<strong>\1</strong>", protected)
+    protected = _BOLD_UNCLOSED_RE.sub(r"<strong>\1</strong>", protected)
+    return _restore_anchors(protected, saved)
 
 
 def _balanced(fragment: str, saved: list[str]) -> bool:
