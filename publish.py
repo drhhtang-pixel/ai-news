@@ -192,6 +192,16 @@ def _restore_anchors(text: str, saved: list[str]) -> str:
     return _PH_RE.sub(lambda m: saved[int(m.group(1))], text)
 
 
+def _bold(text: str) -> str:
+    """粗體：成對 **文字** 與行尾沒關閉的 **文字（B07 PLAN.md S1）。
+    套用前先用 _protect_anchors 把 <a …> 開頭標籤與裸網址換成占位符，套用後還原，
+    所以 href 與裸網址裡的 ** 不轉；連結文字裡的 ** 照轉。
+    輸入已含 \\x00，或還有 <a 開頭標籤沒能完整保護時，整行不轉粗體（寧可漏轉）。
+    原始 HTML 標籤的行照樣轉粗體（只多了網址保護）。粗體的配對規則本身不變。"""
+    # TODO(B07 S1)：骨架，尚未實作；_inline 目前仍用舊的兩條 re.sub。
+    raise NotImplementedError("B07 S1: _bold 尚未實作")
+
+
 def _balanced(fragment: str, saved: list[str]) -> bool:
     """斜體內容裡的 <strong>、<em>、<a> 必須完整成對，避免標籤交錯。"""
     stack: list[str] = []
