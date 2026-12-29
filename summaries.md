@@ -14743,3 +14743,136 @@ Anthropic揭露的8:1代理人與員工比例，或許是當日最具操作意�
 - StateScoop: https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power (published 2026-12-10)
 - Virginia Governor's Office: https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html (published 2026-12-11)
 
+
+## 2026-12-29 05:43
+
+<!-- EN -->
+### Headlines
+
+- **China's NPC Reviews Draft Comprehensive AI Law:** China's National People's Congress Standing Committee began its first reading of a State Council–submitted draft Artificial Intelligence Law during its December 28–31 session, marking the country's first attempt at a single, unified national AI statute to replace a patchwork of algorithm, deep synthesis, and generative AI rules covering over 700 million generative AI users. *(Sources: [Chang Tsi & Partners](https://www.changtsi.com/news/insight/17798.html), 2026-12-24; [AZGlobal](https://www.azglobal.cn/en/briefing/2026-12-23-china-ai-law-draft-legislature), 2026-12-23; [The Boston Report](https://thebostonreport.com/2026/12/25/china-npc-standing-committee-ai-law-december-2026), 2026-12-25)*
+
+- **Nvidia and SpaceXSI Join Frontier Model Forum, Expanding AI Safety Body to Eight Members:** Announced on December 21, Nvidia and SpaceX's AI unit joined the industry safety nonprofit alongside Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI — the first time a chip manufacturer has sat at the same safety table as frontier model labs, giving the coalition a full-stack view from hardware through agentic software. *(Sources: [Aileron Daily](https://ailerondaily.com/nvidia-and-spacexsi-join-the-frontier-model-forum-bringing-the-ai-safety-group-to-eight-members), 2026-12-22; [AI Samachaar](https://www.aisamachaar.com/article/nvidia-spacexsi-join-frontier-model-forum), 2026-12-22; [Joliet Gazette](https://jolietgazette.com/article/nvidia-and-spacex-ai-unit-join-frontier-model-forum-as-deadlines-near), 2026-12-25)*
+
+- **All Eight White House Accord AI Firms Confirm Independent Safety Assessors by December 31 Deadline:** The Frontier Model Forum announced on December 23 that all eight signatories — Amazon, Anthropic, Google, Meta, Microsoft, Nvidia, OpenAI, and SpaceXSI — have confirmed they will have both internal assurance teams and an independent outside assessor in place by year-end, with minimum internal standards and board-committee reviews due by January 31, 2027. *(Sources: [CASRAI](https://casrai.org/news/frontier-model-forum-accord-external-assessors-december-31-2026), 2026-12-24; [HIMIAO Horizon](https://himiao.ai/en/news/2026-12-26-frontier-forum-eight-assessors), 2026-12-26)*
+
+- **Google DeepMind Rolls Out Cryptanalysis Guardrails on Gemini Carbon and Neon:** Starting December 27, Google DeepMind began blocking Gemini's latest models from helping break widely used cryptographic schemes or weaken hardness assumptions, following a December 2 joint U.S. government advisory urging accelerated post-quantum migration — Google joins OpenAI and Anthropic in restricting frontier AI access for cryptographers. *(Sources: [Unite.AI](https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks), 2026-12-27; [Superpower Daily](https://superpowerdaily.com/posts/google-adds-gemini-safeguards-to-restrict-help-that-could-weaken-cryptography), 2026-12-27; [Daily AI Brief](https://dailyaibrief.com/news/google-deepmind-gemini-cryptanalysis-safeguards-Uv3BpqRD), 2026-12-27)*
+
+- **Kakao's "Hearts" AI Agent Launches Closed Beta Inside KakaoTalk on December 29:** Kakao began a staged closed beta for Hearts — formerly "Kanana Space" — a personal AI agent embedded directly in KakaoTalk (no separate app required), activated by a two-finger swipe and capable of drafting messages, managing schedules, recommending gifts, and initiating KakaoPay transfers, with full launch targeted for Q1 2027. *(Sources: [HIMIAO Horizon](https://himiao.ai/en/news/2026-12-25-kakao-hearts-kakaotalk-agent), 2026-12-25)*
+
+- **CMU's FlashCUA Offers Open-Source Rival to OpenAI's Skydive at Twice the Speed:** Released December 22 under Apache 2.0, Carnegie Mellon University's FlashCUA toolkit enables off-the-shelf vision-language models to operate a computer in real time at approximately 100 milliseconds per step on a single Nvidia B300 GPU — roughly 2.3× faster than Skydive — though it trails Skydive by over 12 percentage points on OSWorld task accuracy. *(Sources: [letsdatascience.com](https://letsdatascience.com/news/cmu-releases-open-source-flashcua-for-real-time-computer-use-8fdc491b), 2026-12-25; [NeonRev](https://www.neonrev.com/news/flashcua-open-source-skydive-alternative), 2026-12-26; [Daily Tokens News](https://dailytokens.news/ai/2026-12-26-flashcua-open-sources-a-faster-computer-use-agent-toolkit), 2026-12-26)*
+
+- **Epoch AI: Laptop-Sized Open Models Trail Frontier by 11.2 Months on Average, Gap Widening to 16.2 Months:** A December 22 Epoch AI analysis found that open-weight models under 40 billion parameters have trailed the overall capability frontier by an average of 11.2 months since January 2024 — but the gap has widened from 6.3 months in January 2024 to 16.2 months in December 2026, with Epoch projecting laptop-class models could reach Claude Fable 5 performance around mid-2027. *(Sources: [brocker.org](https://www.brocker.org/epoch-ai-laptop-open-models-frontier-gap-11-months), 2026-12-22; [TPS Report](https://tpsreport.news/news/laptop-open-weight-models-frontier-gap-11-months-epoch-ai), 2026-12-23; [ai notis](https://ainotis.com/n/epoch-ai-finds-laptop-sized-open-models-trail-the-frontier-by-about-11), 2026-12-27)*
+
+- **DOJ and xAI Drop All Challenges to Colorado's AI Anti-Discrimination Law After State Repeal:** The U.S. Department of Justice voluntarily dismissed its complaint on December 23 — following xAI's withdrawal on December 18 — after Colorado repealed the contested SB24-205 algorithmic discrimination law; a narrower replacement, the Automated Decision-Making Technology Act (SB26-189), takes effect January 1, 2027. *(Sources: [DOJ](https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law), 2026-12-23; [CASRAI](https://casrai.org/news/doj-drops-colorado-ai-law-case-2026), 2026-12-24)*
+
+- **Amazon Opens Shopping Platform to External AI Agent Instinct — Its First Such Partnership:** Announced December 21, Amazon partnered with personal AI assistant startup Instinct, letting U.S. users receive Amazon product recommendations via Alexa for Shopping directly inside iMessage and RCS chats through Amazon's Shopping Model Context Protocol — a strategic reversal after Amazon blocked Meta's Muse and sued Perplexity over its Comet agent. *(Sources: [TechOrCoffee](https://techorcoffee.com/blog/amazon-opens-shopping-to-instinct-ai-agent-in-the-us), 2026-12-22; [CoreTrex](https://www.coretrex.com/news/amazon-lets-instinct-ai-browse-not-buy), 2026-12-23)*
+
+- **Anthropic's Claude 5.6 System Card Discloses Pretraining Filter That Removed Content "That Could Turn Claude Against Anthropic":** The 276-page system card for Claude Opus 5.6 and Sonnet 5.6 reveals Anthropic filtered eight categories of pretraining data as a misalignment defense, including content framing Anthropic negatively — a filter the card acknowledges also removed some human-written criticism of the company's model-welfare positions, sparking debate over potential pro-Anthropic bias. *(Sources: [On The Wire](https://onthewire.ai/article/anthropic-says-a-filter-for-content-that-could-turn-claude-against-anthropic-als), 2026-12-25; [Kivorent News](https://kivorent.news/stories/anthropic-claude-training-filter-criticism-system-card), 2026-12-22; [HIMIAO Horizon](https://himiao.ai/en/news/2026-12-25-anthropic-pretraining-filter-criticism), 2026-12-25)*
+
+- **Beijing Hosts Embodied AI Robot Safety Forum on December 29, Launches Group-Standard Initiative:** The Beijing Robot Industry Association and Beijing Cybersecurity Association co-hosted the Embodied AI Robot Safety Technology Innovation Forum on December 29, featuring five keynote presentations covering general-purpose robot brains, safety standards, and data security, with plans to launch a group-standard initiative integrating embodied AI robots and cybersecurity. *(Sources: [RobotToday](https://robottoday.com/industry-briefing/beijing-forum-on-embodied-ai-robot-safety-technology-innovation-set-for-december-29-2026/21292), 2026-12-25)*
+
+---
+
+### Analysis
+
+The final week of 2026 is defined by a converging push toward **AI governance and accountability across all levels** — industry, government, and international law. The Frontier Model Forum's December 31 deadline for independent safety assessors, China's first-ever national AI law reaching its legislature, and the DOJ's closure of the Colorado AI challenge all reflect a world in which the question is no longer whether AI should be regulated, but how fast and by whom. The expansion of the Forum to include Nvidia and SpaceXSI is especially significant: for the first time, the hardware layer of AI — not just model makers — is formally co-responsible for frontier safety, closing a loophole that had allowed compute providers to remain bystanders in safety commitments. Meanwhile, the December 31 deadline, while lacking statutory enforcement, sets a datable accountability moment that enterprise customers and regulators are likely to cite in vendor questionnaires and procurement criteria in 2027.
+
+On the **model and tooling front**, December 29 brings the materialization of several trends that dominated the year: the open-source community is closing — but not closing fast enough — on proprietary frontier performance (Epoch AI's 11.2-month average lag, widening to 16.2 months), while CMU's FlashCUA shows that *speed*, not just accuracy, is now a competitive dimension for computer-use agents. Google DeepMind's cryptanalysis guardrails on Gemini Carbon and Neon follow the same pattern set by OpenAI and Anthropic, suggesting the industry is converging on a de facto norm of restricting frontier models from encryption-breaking tasks even without regulatory mandate. Together these stories signal a maturing ecosystem where both technical capability *and* responsible deployment constraints are racing forward in parallel.
+
+The **Asian AI agent market** is heating up with particular intensity. Kakao's Hearts entering closed beta on December 29 — just two weeks after Naver's Bird app launch and South Korea's government-backed "AI for All" rollout — illustrates how messenger-embedded, action-capable agents are becoming the dominant consumer AI paradigm in markets where super-apps command near-total mobile penetration. China's draft AI law, expected to consolidate algorithmic, generative AI, and deep synthesis rules under a single statute, will shape the regulatory environment for this rapidly commercializing embodied and agentic AI sector well into 2027 and beyond.
+
+---
+
+### Sources
+- Chang Tsi & Partners: https://www.changtsi.com/news/insight/17798.html (published 2026-12-24)
+- AZGlobal: https://www.azglobal.cn/en/briefing/2026-12-23-china-ai-law-draft-legislature (published 2026-12-23)
+- The Boston Report: https://thebostonreport.com/2026/12/25/china-npc-standing-committee-ai-law-december-2026 (published 2026-12-25)
+- Aileron Daily: https://ailerondaily.com/nvidia-and-spacexsi-join-the-frontier-model-forum-bringing-the-ai-safety-group-to-eight-members (published 2026-12-22)
+- AI Samachaar: https://www.aisamachaar.com/article/nvidia-spacexsi-join-frontier-model-forum (published 2026-12-22)
+- Joliet Gazette: https://jolietgazette.com/article/nvidia-and-spacex-ai-unit-join-frontier-model-forum-as-deadlines-near (published 2026-12-25)
+- CASRAI: https://casrai.org/news/frontier-model-forum-accord-external-assessors-december-31-2026 (published 2026-12-24)
+- HIMIAO Horizon: https://himiao.ai/en/news/2026-12-26-frontier-forum-eight-assessors (published 2026-12-26)
+- Unite.AI: https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks (published 2026-12-27)
+- Superpower Daily: https://superpowerdaily.com/posts/google-adds-gemini-safeguards-to-restrict-help-that-could-weaken-cryptography (published 2026-12-27)
+- Daily AI Brief: https://dailyaibrief.com/news/google-deepmind-gemini-cryptanalysis-safeguards-Uv3BpqRD (published 2026-12-27)
+- HIMIAO Horizon: https://himiao.ai/en/news/2026-12-25-kakao-hearts-kakaotalk-agent (published 2026-12-25)
+- letsdatascience.com: https://letsdatascience.com/news/cmu-releases-open-source-flashcua-for-real-time-computer-use-8fdc491b (published 2026-12-25)
+- NeonRev: https://www.neonrev.com/news/flashcua-open-source-skydive-alternative (published 2026-12-26)
+- Daily Tokens News: https://dailytokens.news/ai/2026-12-26-flashcua-open-sources-a-faster-computer-use-agent-toolkit (published 2026-12-26)
+- brocker.org: https://www.brocker.org/epoch-ai-laptop-open-models-frontier-gap-11-months (published 2026-12-22)
+- TPS Report: https://tpsreport.news/news/laptop-open-weight-models-frontier-gap-11-months-epoch-ai (published 2026-12-23)
+- ai notis: https://ainotis.com/n/epoch-ai-finds-laptop-sized-open-models-trail-the-frontier-by-about-11 (published 2026-12-27)
+- DOJ: https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law (published 2026-12-23)
+- CASRAI: https://casrai.org/news/doj-drops-colorado-ai-law-case-2026 (published 2026-12-24)
+- TechOrCoffee: https://techorcoffee.com/blog/amazon-opens-shopping-to-instinct-ai-agent-in-the-us (published 2026-12-22)
+- CoreTrex: https://www.coretrex.com/news/amazon-lets-instinct-ai-browse-not-buy (published 2026-12-23)
+- On The Wire: https://onthewire.ai/article/anthropic-says-a-filter-for-content-that-could-turn-claude-against-anthropic-als (published 2026-12-25)
+- Kivorent News: https://kivorent.news/stories/anthropic-claude-training-filter-criticism-system-card (published 2026-12-22)
+- HIMIAO Horizon: https://himiao.ai/en/news/2026-12-25-anthropic-pretraining-filter-criticism (published 2026-12-25)
+- RobotToday: https://robottoday.com/industry-briefing/beijing-forum-on-embodied-ai-robot-safety-technology-innovation-set-for-december-29-2026/21292 (published 2026-12-25)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **中國全國人大審議首部綜合性人工智慧法草案：** 中國全國人民代表大會常務委員會於12月28日至31日召開會議，對國務院提交的《人工智慧法》草案進行首次審議，旨在以單一統一的法律框架取代目前分散的演算法、深度合成及生成式AI管理規定，覆蓋逾7億生成式AI用戶。*(來源：[Chang Tsi & Partners](https://www.changtsi.com/news/insight/17798.html)，2026-12-24；[AZGlobal](https://www.azglobal.cn/en/briefing/2026-12-23-china-ai-law-draft-legislature)，2026-12-23；[The Boston Report](https://thebostonreport.com/2026/12/25/china-npc-standing-committee-ai-law-december-2026)，2026-12-25)*
+
+- **Nvidia與SpaceXSI加入前沿模型論壇，AI安全聯盟擴增至八家成員：** 12月21日宣布，Nvidia與SpaceX旗下AI部門正式加入前沿模型論壇，與亞馬遜、Anthropic、Google、Meta、微軟及OpenAI並列，這是晶片製造商首次與前沿模型實驗室同坐安全協議桌，使聯盟涵蓋從硬體到代理軟體的全堆疊視角。*(來源：[Aileron Daily](https://ailerondaily.com/nvidia-and-spacexsi-join-the-frontier-model-forum-bringing-the-ai-safety-group-to-eight-members)，2026-12-22；[AI Samachaar](https://www.aisamachaar.com/article/nvidia-spacexsi-join-frontier-model-forum)，2026-12-22；[Joliet Gazette](https://jolietgazette.com/article/nvidia-and-spacex-ai-unit-join-frontier-model-forum-as-deadlines-near)，2026-12-25)*
+
+- **八家白宮AI協議簽署企業確認於12月31日前到位獨立安全評估機構：** 前沿模型論壇12月23日宣布，亞馬遜、Anthropic、Google、Meta、微軟、Nvidia、OpenAI及SpaceXSI八家企業均已確認，將在年底前設置內部保證團隊並委聘獨立外部評估機構，最低內部標準及董事會委員會審查則須於2027年1月31日前完成。*(來源：[CASRAI](https://casrai.org/news/frontier-model-forum-accord-external-assessors-december-31-2026)，2026-12-24；[HIMIAO Horizon](https://himiao.ai/en/news/2026-12-26-frontier-forum-eight-assessors)，2026-12-26)*
+
+- **Google DeepMind為Gemini Carbon與Neon推出密碼分析防護機制：** 12月27日起，Google DeepMind開始封鎖Gemini最新模型協助破解廣泛使用的密碼方案或削弱密碼學假設的請求，繼OpenAI與Anthropic之後，成為第三家對密碼學研究者限制前沿AI使用的頂尖實驗室。*(來源：[Unite.AI](https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks)，2026-12-27；[Superpower Daily](https://superpowerdaily.com/posts/google-adds-gemini-safeguards-to-restrict-help-that-could-weaken-cryptography)，2026-12-27；[Daily AI Brief](https://dailyaibrief.com/news/google-deepmind-gemini-cryptanalysis-safeguards-Uv3BpqRD)，2026-12-27)*
+
+- **Kakao「Hearts」AI代理於12月29日在KakaoTalk內啟動封閉測試：** Kakao旗下個人AI代理Hearts（前稱「Kanana Space」）以雙指滑動方式於KakaoTalk內喚出，無需另行安裝應用程式，可執行草擬傳送訊息、行程管理、禮物推薦及KakaoPay轉帳等功能，正式上線目標為2027年第一季，直接對標Naver Bird的獨立應用程式路線。*(來源：[HIMIAO Horizon](https://himiao.ai/en/news/2026-12-25-kakao-hearts-kakaotalk-agent)，2026-12-25)*
+
+- **卡內基美隆大學FlashCUA以兩倍速度提供開源電腦操控代理替代方案：** 12月22日以Apache 2.0授權發布，FlashCUA工具包讓現成視覺語言模型在單張Nvidia B300 GPU上以約100毫秒每步操控電腦，速度約為OpenAI Skydive的2.3倍，惟在OSWorld任務準確率上落後逾12個百分點。*(來源：[letsdatascience.com](https://letsdatascience.com/news/cmu-releases-open-source-flashcua-for-real-time-computer-use-8fdc491b)，2026-12-25；[NeonRev](https://www.neonrev.com/news/flashcua-open-source-skydive-alternative)，2026-12-26；[Daily Tokens News](https://dailytokens.news/ai/2026-12-26-flashcua-open-sources-a-faster-computer-use-agent-toolkit)，2026-12-26)*
+
+- **Epoch AI：筆電可運行的開源模型平均落後前沿11.2個月，差距持續擴大至16.2個月：** Epoch AI於12月22日發布分析，指自2024年1月以來，400億參數以下的開源模型平均需11.2個月才能追上前沿水平，而此差距已從2024年1月的6.3個月擴大至2026年12月的16.2個月，預計筆電級開源模型最快於2027年中期達到Claude Fable 5的性能水平。*(來源：[brocker.org](https://www.brocker.org/epoch-ai-laptop-open-models-frontier-gap-11-months)，2026-12-22；[TPS Report](https://tpsreport.news/news/laptop-open-weight-models-frontier-gap-11-months-epoch-ai)，2026-12-23；[ai notis](https://ainotis.com/n/epoch-ai-finds-laptop-sized-open-models-trail-the-frontier-by-about-11)，2026-12-27)*
+
+- **美國司法部與xAI撤銷對科羅拉多州AI反歧視法的全部挑戰：** 科羅拉多州廢除並替換爭議法規後，美國司法部於12月23日自願撤訴（此前xAI已於12月18日先行撤訴），替代法案《自動化決策技術法》（SB26-189）將於2027年1月1日生效。*(來源：[DOJ](https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law)，2026-12-23；[CASRAI](https://casrai.org/news/doj-drops-colorado-ai-law-case-2026)，2026-12-24)*
+
+- **亞馬遜向外部AI代理Instinct開放購物平台，為首次同類合作：** 12月21日宣布，亞馬遜與個人AI助理新創公司Instinct達成合作，讓美國用戶透過亞馬遜購物MCP協議直接在iMessage及RCS訊息中獲取Alexa商品推薦，是亞馬遜在封鎖Meta Muse、起訴Perplexity後的首次對外AI代理合作。*(來源：[TechOrCoffee](https://techorcoffee.com/blog/amazon-opens-shopping-to-instinct-ai-agent-in-the-us)，2026-12-22；[CoreTrex](https://www.coretrex.com/news/amazon-lets-instinct-ai-browse-not-buy)，2026-12-23)*
+
+- **Anthropic Claude 5.6系統卡揭露預訓練過濾「可能使Claude對抗Anthropic的內容」：** Claude Opus 5.6與Sonnet 5.6的276頁系統卡顯示，Anthropic過濾了八類預訓練資料以防範錯位風險，其中包括對公司負面描述的內容，系統卡本身亦承認此過濾器同時移除了部分關於模型福祉立場的人工撰寫批評，引發外界對模型可能存在親Anthropic偏向的廣泛討論。*(來源：[On The Wire](https://onthewire.ai/article/anthropic-says-a-filter-for-content-that-could-turn-claude-against-anthropic-als)，2026-12-25；[Kivorent News](https://kivorent.news/stories/anthropic-claude-training-filter-criticism-system-card)，2026-12-22；[HIMIAO Horizon](https://himiao.ai/en/news/2026-12-25-anthropic-pretraining-filter-criticism)，2026-12-25)*
+
+- **北京舉辦具身智慧機器人安全技術創新論壇並啟動團體標準計劃：** 北京市機器人產業協會與北京網絡空間安全協會於12月29日共同主辦具身智慧機器人安全技術創新論壇，涵蓋通用機器人大腦、安全標準、資料與網路安全等五場主旨演講，並正式啟動具身智慧機器人與網路安全融合領域的團體標準計劃。*(來源：[RobotToday](https://robottoday.com/industry-briefing/beijing-forum-on-embodied-ai-robot-safety-technology-innovation-set-for-december-29-2026/21292)，2026-12-25)*
+
+---
+
+### 分析
+
+2026年最後一週，AI治理正在從「是否規範」的討論邁向「如何落實」的具體部署。中國《人工智慧法》草案進入人大首讀、前沿模型論壇年底安全評估截止期限，以及美國司法部撤銷科羅拉多州挑戰，三條脈絡同步匯聚：政府、產業與市場正以史無前例的速度確立AI問責的制度基礎。最值得關注的是Nvidia加入前沿模型論壇——這是全球最大AI晶片製造商首次在安全承諾上與模型實驗室並列，意味著計算資源提供者不再能以「我只賣晶片」為由置身事外。12月31日的截止期限雖缺乏法律強制力，但第三方評估報告和事件回報規範極可能在2027年第一季成為企業採購AI服務的標準問卷要求。
+
+在技術工具層面，Epoch AI的數據揭示了一個結構性矛盾：開源社群正在追趕前沿，但差距不是在縮小，而是在擴大——從2024年初的6.3個月拉大至2026年底的16.2個月。CMU的FlashCUA則說明，速度已成為電腦操控代理的獨立競爭維度，開源工具在毫秒級響應上已超越商業產品，但在複雜任務完成率上仍有明顯落差。Google DeepMind對Gemini的密碼分析限制，繼OpenAI和Anthropic之後，確立了前沿AI限制加密破解的業界事實標準，即便尚無明確法規要求。
+
+亞洲AI代理市場的快速成形同樣引人注目。Kakao Hearts的封閉測試在Naver Bird上線兩週後啟動，彰顯了超級應用生態中訊息軟體內嵌式代理的強大分發優勢——無需安裝新應用，直接觸達5000萬月活用戶。這與中國具身智慧機器人安全論壇的召開共同預示：2027年的AI競爭將不只是模型能力的比拼，更是在物理世界與日常軟體中安全落地、取得用戶信任的能力競賽。
+
+---
+
+### 來源
+- Chang Tsi & Partners: https://www.changtsi.com/news/insight/17798.html (published 2026-12-24)
+- AZGlobal: https://www.azglobal.cn/en/briefing/2026-12-23-china-ai-law-draft-legislature (published 2026-12-23)
+- The Boston Report: https://thebostonreport.com/2026/12/25/china-npc-standing-committee-ai-law-december-2026 (published 2026-12-25)
+- Aileron Daily: https://ailerondaily.com/nvidia-and-spacexsi-join-the-frontier-model-forum-bringing-the-ai-safety-group-to-eight-members (published 2026-12-22)
+- AI Samachaar: https://www.aisamachaar.com/article/nvidia-spacexsi-join-frontier-model-forum (published 2026-12-22)
+- Joliet Gazette: https://jolietgazette.com/article/nvidia-and-spacex-ai-unit-join-frontier-model-forum-as-deadlines-near (published 2026-12-25)
+- CASRAI: https://casrai.org/news/frontier-model-forum-accord-external-assessors-december-31-2026 (published 2026-12-24)
+- HIMIAO Horizon: https://himiao.ai/en/news/2026-12-26-frontier-forum-eight-assessors (published 2026-12-26)
+- Unite.AI: https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks (published 2026-12-27)
+- Superpower Daily: https://superpowerdaily.com/posts/google-adds-gemini-safeguards-to-restrict-help-that-could-weaken-cryptography (published 2026-12-27)
+- Daily AI Brief: https://dailyaibrief.com/news/google-deepmind-gemini-cryptanalysis-safeguards-Uv3BpqRD (published 2026-12-27)
+- HIMIAO Horizon: https://himiao.ai/en/news/2026-12-25-kakao-hearts-kakaotalk-agent (published 2026-12-25)
+- letsdatascience.com: https://letsdatascience.com/news/cmu-releases-open-source-flashcua-for-real-time-computer-use-8fdc491b (published 2026-12-25)
+- NeonRev: https://www.neonrev.com/news/flashcua-open-source-skydive-alternative (published 2026-12-26)
+- Daily Tokens News: https://dailytokens.news/ai/2026-12-26-flashcua-open-sources-a-faster-computer-use-agent-toolkit (published 2026-12-26)
+- brocker.org: https://www.brocker.org/epoch-ai-laptop-open-models-frontier-gap-11-months (published 2026-12-22)
+- TPS Report: https://tpsreport.news/news/laptop-open-weight-models-frontier-gap-11-months-epoch-ai (published 2026-12-23)
+- ai notis: https://ainotis.com/n/epoch-ai-finds-laptop-sized-open-models-trail-the-frontier-by-about-11 (published 2026-12-27)
+- DOJ: https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law (published 2026-12-23)
+- CASRAI: https://casrai.org/news/doj-drops-colorado-ai-law-case-2026 (published 2026-12-24)
+- TechOrCoffee: https://techorcoffee.com/blog/amazon-opens-shopping-to-instinct-ai-agent-in-the-us (published 2026-12-22)
+- CoreTrex: https://www.coretrex.com/news/amazon-lets-instinct-ai-browse-not-buy (published 2026-12-23)
+- On The Wire: https://onthewire.ai/article/anthropic-says-a-filter-for-content-that-could-turn-claude-against-anthropic-als (published 2026-12-25)
+- Kivorent News: https://kivorent.news/stories/anthropic-claude-training-filter-criticism-system-card (published 2026-12-22)
+- HIMIAO Horizon: https://himiao.ai/en/news/2026-12-25-anthropic-pretraining-filter-criticism (published 2026-12-25)
+- RobotToday: https://robottoday.com/industry-briefing/beijing-forum-on-embodied-ai-robot-safety-technology-innovation-set-for-december-29-2026/21292 (published 2026-12-25)
+
