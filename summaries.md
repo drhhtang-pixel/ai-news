@@ -14876,3 +14876,104 @@ The **Asian AI agent market** is heating up with particular intensity. Kakao's H
 - HIMIAO Horizon: https://himiao.ai/en/news/2026-12-25-anthropic-pretraining-filter-criticism (published 2026-12-25)
 - RobotToday: https://robottoday.com/industry-briefing/beijing-forum-on-embodied-ai-robot-safety-technology-innovation-set-for-december-29-2026/21292 (published 2026-12-25)
 
+
+## 2026-12-30 04:41
+
+<!-- EN -->
+### Headlines
+
+- **Anthropic Removes Hidden "Umber Finch" Device-Fingerprinting Module From Claude Desktop:** Anthropic confirmed on December 29 that it had disabled and removed a secret fraud-prevention device-scan (internally named "Umber Finch") that ran inside Claude Desktop from December 15–27, reached fewer than 10% of Free/Pro/Max/Ultra accounts, and collected up to 136 device-environment data fields — the company is now deleting all gathered data and apologized for shipping code "broader than the test required." *(Sources: [Unite.AI](https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test), 2026-12-29; [Developers Digest](https://www.developersdigest.tech/blog/anthropic-claude-desktop-fraud-prevention-test-removal-2026), 2026-12-29)*
+
+- **Microsoft CEO Satya Nadella Calls for Emergency Kill Switches on AI Agents:** In a December 27 essay titled "A Golden Age for the Living," Nadella argued that autonomous AI agents with credentials and file access must be treated as corporate insider risks, and called for each agent to have its own identity, access limited to its task, human-readable audit logs, and a mandatory emergency brake that any authorized person can pull. *(Sources: [Yahoo Finance / 24-7 Wall St.](https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-wants-132240346.html), 2026-12-28; [The Next Web](https://thenextweb.com/news/satya-nadella-ai-golden-age-people-better-off), 2026-12-28)*
+
+- **Moore Threads Launches Flagship MTT S6000 GPU and 100,000-GPU Cluster Blueprint at MDC 2026:** China's Moore Threads unveiled the MTT S6000 — claiming 3× the AI compute of its predecessor S5000 with native FP4–FP64 support — alongside the MTT T1000 inference GPU, a 256-GPU C256 supernode, and the KUAE 3.0 design for a 100,000-GPU cluster capable of training 10-trillion-parameter models; the company acknowledged the new products have not yet generated sales revenue. *(Sources: [HIMIAO Horizon](https://himiao.ai/en/news/2026-12-29-moore-threads-mtt-s6000-kuae3), 2026-12-29; [PiQ Markets](https://piqmarkets.com/story/moore-threads-unveils-mtt-s6000-ai-chip-and-100-000-gpu-cluster-plan), 2026-12-29)*
+
+- **OpenAI Launches Voyager — an Invite-Only Program Gating Frontier Model GPT-Ada Behind Enterprise Deals:** Announced December 21, OpenAI Voyager gives a handpicked roster of partners — including AMD, Shopify, Epic Games, Higgsfield, and Diode Computers — exclusive access to GPT-Ada, a multimodal reasoning model that reportedly designed a RISC-V CPU core that booted Linux in simulation; GPT-Ada is not available in ChatGPT or on the public API. *(Sources: [Tech AI Latest](https://techailatest.news/ai-models/openai-voyager-gpt-ada-invite-only-partners), 2026-12-23; [UpdateNext](https://updatenext.com/news/openai-launches-voyager-enterprise-program-unreleased-gpt-ada-designs-risc-v-cpu-december-2026), 2026-12-23; [inaflash.news](https://inaflash.news/en/ai/openai-voyager-gpt-ada-partner-program), 2026-12-26)*
+
+- **Google's Gemini Business Agent Gains Admin Controls to Run Claude and OpenAI Models Mid-Task:** Starting December 9–10, Google's Gemini agent for business allowed enterprise admins to swap in Anthropic's Claude Opus/Sonnet 5.5 and later OpenAI models for individual tasks, with Google explicitly betting that owning the agent orchestration layer matters more than which model processes each token. *(Sources: [The Morning Dev](https://themorning.dev/story/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-min-a370e01f287b8834), 2026-12-26; [aitoolsrecap.com](https://aitoolsrecap.com/ai-news-today), 2026-12-30)*
+
+- **TechCrunch Coins "Pace-Quitting" After 16+ Safety Researchers Exit OpenAI, Anthropic, and Google DeepMind:** A December 25 TechCrunch year-end report tallied at least 16 safety researchers and engineers who have resigned or been pushed out of the three leading frontier labs since February 2026 — many warning AI is advancing faster than safety controls can keep up — with departures landing at independent evaluator METR, including Google DeepMind interpretability lead Neel Nanda (December 18). *(Sources: [AI Weekly (citing TechCrunch)](https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026), 2026-12-26; [We Are The Frontier](https://wearethefrontier.org/world/2026/12/28/neel-nanda-resigns-google-deepmind-slow-ai), 2026-12-28)*
+
+- **AWS Launches Amazon Bedrock Managed Agents for OpenAI in Preview:** Amazon Web Services opened a preview on December 28 of a managed service that runs OpenAI's Codex agent loop directly on Amazon Bedrock — using AWS IAM instead of OpenAI API keys, keeping inference and session state on AWS while tool execution stays on customer-controlled compute — available at no extra BMA fee during preview in four regions. *(Sources: [emergent.sh](https://emergent.sh/news/amazon-bedrock-managed-agents-openai-preview), 2026-12-29; [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview), 2026-12-28)*
+
+- **OpenAI Adds Live iPhone and iPad App Previews to Codex Cloud:** On December 28, OpenAI enabled users to describe an iOS app in ChatGPT, interact with a live browser-based SwiftUI preview alongside the conversation, and iterate — all without Xcode setup — available to Plus, Pro, and Business subscribers, though native installation still requires a Mac. *(Sources: [letsdatascience.com](https://letsdatascience.com/news/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-fef3d07c), 2026-12-28; [Zeniteq](https://www.zeniteq.com/news/openai-adds-live-iphone-and-ipad-previews-to-codex-cloud-hiq8ms), 2026-12-29)*
+
+- **Tencent Releases Hy4.1 Flash Open Weights — 220B MoE Model Scoring 74.9% on OSWorld 2.1:** Released on December 24 with weights on Hugging Face, Tencent's Hy4.1 Flash is a 220B-total / 12B-active-parameter multimodal MoE model with a 1-million-token context window, vendor-reported 74.9% computer-use success on OSWorld 2.1 (up 6.8 points from Hy4 Flash), and API pricing held flat at 0.5 yuan per million input tokens. *(Sources: [aiintelreport.com](https://aiintelreport.com/frontier-models/tencent-hy4-1-flash-open-weights), 2026-12-24; [aitecharchive.com](https://aitecharchive.com/articles/tencent-hy4-1-flash-open-weights-74-9-osworld-api-price), 2026-12-29)*
+
+### Analysis
+
+The defining theme across December 29–30 AI news is a deepening tension between capability acceleration and trust. Anthropic's "Umber Finch" episode — a hidden device scanner quietly deployed to millions of users, discovered by outside reverse-engineers, and hastily retracted within two weeks — illustrates how the competitive pressure to ship features fast is now colliding with user-trust expectations at a consumer-product level. Meanwhile Satya Nadella's emergency-brake essay and Neel Nanda's high-profile exit from Google DeepMind to independent evaluator METR both reflect a growing consensus among senior industry figures that the governance infrastructure for autonomous AI agents is not keeping pace with their deployment. TechCrunch's "pace-quitting" framing has crystallized what had been a diffuse pattern of departures into a named public-policy concern, increasing the likelihood of legislative action in 2027.
+
+On the infrastructure and model front, the week's announcements reveal a rapidly bifurcating market. At the frontier, OpenAI's Voyager program represents a deliberate move to monetize the very top of its capability stack through curated enterprise deals rather than broad API access — a structural shift that could widen the gap between frontier-model haves and have-nots. Simultaneously, China's Moore Threads used its MUSA Developer Conference to unveil the MTT S6000 and a 100,000-GPU cluster blueprint, signaling continued domestic investment in building an Nvidia-independent AI hardware stack even as the company conceded zero revenue from the new products to date. AWS's move to run OpenAI's Codex agent loop natively on Bedrock, combined with Google's decision to let its own Gemini business agent invoke Claude or GPT mid-task, points toward an emerging "model-agnostic orchestration layer" strategy in which the infrastructure and agent-loop providers — not the model builders — may ultimately capture the most enterprise value.
+
+---
+
+### Sources
+- Unite.AI: https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test (published 2026-12-29)
+- Developers Digest: https://www.developersdigest.tech/blog/anthropic-claude-desktop-fraud-prevention-test-removal-2026 (published 2026-12-29)
+- Yahoo Finance / 24-7 Wall St.: https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-wants-132240346.html (published 2026-12-28)
+- The Next Web: https://thenextweb.com/news/satya-nadella-ai-golden-age-people-better-off (published 2026-12-28)
+- HIMIAO Horizon: https://himiao.ai/en/news/2026-12-29-moore-threads-mtt-s6000-kuae3 (published 2026-12-29)
+- PiQ Markets: https://piqmarkets.com/story/moore-threads-unveils-mtt-s6000-ai-chip-and-100-000-gpu-cluster-plan (published 2026-12-29)
+- Tech AI Latest: https://techailatest.news/ai-models/openai-voyager-gpt-ada-invite-only-partners (published 2026-12-23)
+- UpdateNext: https://updatenext.com/news/openai-launches-voyager-enterprise-program-unreleased-gpt-ada-designs-risc-v-cpu-december-2026 (published 2026-12-23)
+- inaflash.news: https://inaflash.news/en/ai/openai-voyager-gpt-ada-partner-program (published 2026-12-26)
+- The Morning Dev: https://themorning.dev/story/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-min-a370e01f287b8834 (published 2026-12-26)
+- aitoolsrecap.com: https://aitoolsrecap.com/ai-news-today (published 2026-12-30)
+- AI Weekly (citing TechCrunch): https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026 (published 2026-12-26)
+- We Are The Frontier: https://wearethefrontier.org/world/2026/12/28/neel-nanda-resigns-google-deepmind-slow-ai (published 2026-12-28)
+- emergent.sh: https://emergent.sh/news/amazon-bedrock-managed-agents-openai-preview (published 2026-12-29)
+- AWS Machine Learning Blog: https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview (published 2026-12-28)
+- letsdatascience.com: https://letsdatascience.com/news/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-fef3d07c (published 2026-12-28)
+- Zeniteq: https://www.zeniteq.com/news/openai-adds-live-iphone-and-ipad-previews-to-codex-cloud-hiq8ms (published 2026-12-29)
+- aiintelreport.com: https://aiintelreport.com/frontier-models/tencent-hy4-1-flash-open-weights (published 2026-12-24)
+- aitecharchive.com: https://aitecharchive.com/articles/tencent-hy4-1-flash-open-weights-74-9-osworld-api-price (published 2026-12-29)
+
+<!-- ZH -->
+### 頭條新聞
+
+- **Anthropic 從 Claude Desktop 移除隱藏裝置指紋模組「Umber Finch」：** Anthropic 於 12 月 29 日確認，已停用並移除一個名為「Umber Finch」的秘密防詐騙裝置掃描器，該模組於 12 月 15 至 27 日在 Claude Desktop 中運行，影響不到 10% 的免費／Pro／Max／Ultra 帳號，最多可蒐集 136 個裝置環境資料欄位；公司正在刪除所有已蒐集的資料，並為「程式碼涵蓋範圍超出測試需求」正式道歉。*(來源：[Unite.AI](https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test)，2026-12-29；[Developers Digest](https://www.developersdigest.tech/blog/anthropic-claude-desktop-fraud-prevention-test-removal-2026)，2026-12-29)*
+
+- **微軟執行長 Satya Nadella 呼籲為 AI 代理建立緊急中止機制：** Nadella 於 12 月 27 日發表題為「生機盎然的黃金時代」的文章，主張擁有帳號憑證與檔案存取權的自主 AI 代理必須被視為企業內部風險，並呼籲每個代理應有獨立身分識別、僅限任務所需的存取範圍、人類可讀的稽核日誌，以及任何授權人員均可觸發的緊急制動器。*(來源：[Yahoo Finance / 24-7 Wall St.](https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-wants-132240346.html)，2026-12-28；[The Next Web](https://thenextweb.com/news/satya-nadella-ai-golden-age-people-better-off)，2026-12-28)*
+
+- **摩爾線程在 MDC 2026 發布旗艦 GPU MTT S6000 及十萬卡叢集藍圖：** 中國摩爾線程推出 MTT S6000，宣稱 AI 算力為前代 S5000 的三倍，原生支援 FP4 至 FP64，並同步發布 MTT T1000 推理 GPU、256 卡 C256 超節點，以及可支援訓練超過十兆參數模型的 KUAE 3.0 十萬卡叢集設計；公司坦承新品目前尚未產生銷售收入。*(來源：[HIMIAO Horizon](https://himiao.ai/en/news/2026-12-29-moore-threads-mtt-s6000-kuae3)，2026-12-29；[PiQ Markets](https://piqmarkets.com/story/moore-threads-unveils-mtt-s6000-ai-chip-and-100-000-gpu-cluster-plan)，2026-12-29)*
+
+- **OpenAI 推出邀請制「Voyager」計畫，將前沿模型 GPT-Ada 鎖在企業合作協議後方：** 12 月 21 日宣布的 OpenAI Voyager 計畫，向包括 AMD、Shopify、Epic Games、Higgsfield 及 Diode Computers 在內的精選合作夥伴，提供多模態推理模型 GPT-Ada 的獨家存取權；據報導，GPT-Ada 能從規格文件設計出可在模擬環境中啟動 Linux 的 RISC-V 處理器核心，但不對 ChatGPT 用戶或公開 API 開放。*(來源：[Tech AI Latest](https://techailatest.news/ai-models/openai-voyager-gpt-ada-invite-only-partners)，2026-12-23；[UpdateNext](https://updatenext.com/news/openai-launches-voyager-enterprise-program-unreleased-gpt-ada-designs-risc-v-cpu-december-2026)，2026-12-23；[inaflash.news](https://inaflash.news/en/ai/openai-voyager-gpt-ada-partner-program)，2026-12-26)*
+
+- **Google 的 Gemini 企業代理新增管理員控制項，可在任務中途調用 Claude 與 OpenAI 模型：** 自 12 月 9 至 10 日起，Google Gemini 企業代理允許管理員為特定任務切換至 Anthropic 的 Claude Opus/Sonnet 5.5，以及其後的 OpenAI 模型；Google 明確押注在擁有代理編排層，而非強迫所有運算都流經 Gemini。*(來源：[The Morning Dev](https://themorning.dev/story/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-min-a370e01f287b8834)，2026-12-26；[aitoolsrecap.com](https://aitoolsrecap.com/ai-news-today)，2026-12-30)*
+
+- **TechCrunch 創造「趕進度離職」一詞，記錄 2026 年 16 名以上 AI 安全研究員出走三大前沿實驗室：** TechCrunch 於 12 月 25 日發布的年度回顧統計，自 2026 年 2 月以來，已有至少 16 名安全研究員與工程師從 OpenAI、Anthropic 及 Google DeepMind 辭職或遭解僱，許多人警告 AI 發展速度已超越安全管控能力；離職者多轉赴獨立評估機構 METR，包括 12 月 18 日離職的 Google DeepMind 可解釋性團隊負責人 Neel Nanda。*(來源：[AI Weekly (citing TechCrunch)](https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026)，2026-12-26；[We Are The Frontier](https://wearethefrontier.org/world/2026/12/28/neel-nanda-resigns-google-deepmind-slow-ai)，2026-12-28)*
+
+- **AWS 推出 Amazon Bedrock Managed Agents for OpenAI 預覽版：** 亞馬遜網路服務於 12 月 28 日開放預覽，這項託管服務直接在 Amazon Bedrock 上運行 OpenAI 的 Codex 代理迴圈，以 AWS IAM 取代 OpenAI API 金鑰，推理與對話狀態保留在 AWS，工具執行則在客戶自控的運算環境中進行，預覽期間不收取額外的 BMA 費用，目前在四個區域上線。*(來源：[emergent.sh](https://emergent.sh/news/amazon-bedrock-managed-agents-openai-preview)，2026-12-29；[AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview)，2026-12-28)*
+
+- **OpenAI 在 Codex Cloud 新增 iPhone 與 iPad 應用程式即時預覽：** 12 月 28 日，OpenAI 讓使用者可在 ChatGPT 中描述一款 iOS 應用，並在對話旁即時預覽基於 SwiftUI 的瀏覽器版本、反覆修改，全程無需安裝 Xcode；功能向 Plus、Pro 和 Business 訂閱者開放，但安裝至裝置仍需 Mac。*(來源：[letsdatascience.com](https://letsdatascience.com/news/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-fef3d07c)，2026-12-28；[Zeniteq](https://www.zeniteq.com/news/openai-adds-live-iphone-and-ipad-previews-to-codex-cloud-hiq8ms)，2026-12-29)*
+
+- **騰訊發布 Hy4.1 Flash 開源權重 — OSWorld 2.1 電腦操作成功率達 74.9%：** 12 月 24 日發布的 Hy4.1 Flash 是一個 220B 總參數 / 12B 激活參數的多模態 MoE 模型，支援百萬 token 上下文視窗，廠商自測 OSWorld 2.1 電腦操作成功率 74.9%（較 Hy4 Flash 提升 6.8 個百分點），API 定價與前代相同，維持每百萬輸入 token 0.5 人民幣。*(來源：[aiintelreport.com](https://aiintelreport.com/frontier-models/tencent-hy4-1-flash-open-weights)，2026-12-24；[aitecharchive.com](https://aitecharchive.com/articles/tencent-hy4-1-flash-open-weights-74-9-osworld-api-price)，2026-12-29)*
+
+### 分析
+
+縱觀 12 月 29 至 30 日的 AI 新聞，最核心的主題是能力加速與使用者信任之間日益加深的張力。Anthropic 的「Umber Finch」事件——一個悄悄部署給數百萬用戶、被外部逆向工程師發現、並在兩週內緊急撤回的隱藏裝置掃描器——清楚說明，快速推出功能的競爭壓力正在消費產品層面與用戶的信任預期產生正面衝突。與此同時，Satya Nadella 的緊急制動文章，以及 Neel Nanda 高調離開 Google DeepMind 轉赴獨立評估機構 METR，都反映出業界高層逐漸形成的共識：自主 AI 代理的治理基礎設施遠遠跟不上其部署速度。TechCrunch 的「趕進度離職」這一說法，將原本分散的離職潮凝結成一個可供命名的公共政策議題，大幅提升了 2027 年立法行動的可能性。
+
+在基礎設施與模型層面，本週的公告揭示出一個快速分化的市場。在前沿端，OpenAI 的 Voyager 計畫代表著一種刻意的商業轉型：透過精選企業合作協議而非廣泛的 API 存取，將能力堆疊頂端的資源貨幣化，這一結構性轉變可能拉大前沿模型「有者」與「無者」之間的鴻溝。與此同時，中國摩爾線程藉 MUSA 開發者大會發布 MTT S6000 及十萬卡叢集藍圖，顯示國內仍在持續投資建構不依賴 Nvidia 的 AI 硬體生態——儘管公司坦承新品尚未產生任何收入。AWS 選擇在 Bedrock 上原生運行 OpenAI 的 Codex 代理迴圈，加上 Google 允許自家 Gemini 企業代理在任務中途調用 Claude 或 GPT，共同指向一個新興的「模型不可知編排層」策略：在此策略下，掌握基礎設施與代理迴圈的供應商，而非模型建構者，可能才是最終捕獲最多企業價值的一方。
+
+### 來源
+- Unite.AI: https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test (published 2026-12-29)
+- Developers Digest: https://www.developersdigest.tech/blog/anthropic-claude-desktop-fraud-prevention-test-removal-2026 (published 2026-12-29)
+- Yahoo Finance / 24-7 Wall St.: https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-wants-132240346.html (published 2026-12-28)
+- The Next Web: https://thenextweb.com/news/satya-nadella-ai-golden-age-people-better-off (published 2026-12-28)
+- HIMIAO Horizon: https://himiao.ai/en/news/2026-12-29-moore-threads-mtt-s6000-kuae3 (published 2026-12-29)
+- PiQ Markets: https://piqmarkets.com/story/moore-threads-unveils-mtt-s6000-ai-chip-and-100-000-gpu-cluster-plan (published 2026-12-29)
+- Tech AI Latest: https://techailatest.news/ai-models/openai-voyager-gpt-ada-invite-only-partners (published 2026-12-23)
+- UpdateNext: https://updatenext.com/news/openai-launches-voyager-enterprise-program-unreleased-gpt-ada-designs-risc-v-cpu-december-2026 (published 2026-12-23)
+- inaflash.news: https://inaflash.news/en/ai/openai-voyager-gpt-ada-partner-program (published 2026-12-26)
+- The Morning Dev: https://themorning.dev/story/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-min-a370e01f287b8834 (published 2026-12-26)
+- aitoolsrecap.com: https://aitoolsrecap.com/ai-news-today (published 2026-12-30)
+- AI Weekly (citing TechCrunch): https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026 (published 2026-12-26)
+- We Are The Frontier: https://wearethefrontier.org/world/2026/12/28/neel-nanda-resigns-google-deepmind-slow-ai (published 2026-12-28)
+- emergent.sh: https://emergent.sh/news/amazon-bedrock-managed-agents-openai-preview (published 2026-12-29)
+- AWS Machine Learning Blog: https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview (published 2026-12-28)
+- letsdatascience.com: https://letsdatascience.com/news/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-fef3d07c (published 2026-12-28)
+- Zeniteq: https://www.zeniteq.com/news/openai-adds-live-iphone-and-ipad-previews-to-codex-cloud-hiq8ms (published 2026-12-29)
+- aiintelreport.com: https://aiintelreport.com/frontier-models/tencent-hy4-1-flash-open-weights (published 2026-12-24)
+- aitecharchive.com: https://aitecharchive.com/articles/tencent-hy4-1-flash-open-weights-74-9-osworld-api-price (published 2026-12-29)
+
