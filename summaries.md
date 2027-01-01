@@ -15102,3 +15102,85 @@ The simultaneous collapse of standalone no-code AI agent platforms at Baidu, Ten
 - Alloy Press: https://alloypress.com/news/openai-eim1-report-ai-agent-access-checklist (published 2026-12-24)
 - AI Samachaar: https://aisamachaar.com/article/openai-resumes-eim1-agent-goal-drift-review (published 2026-12-26)
 
+
+## 2027-01-01 05:02
+
+<!-- EN -->
+### Headlines
+
+- **New York's RAISE Act Takes Effect, Ushering In the U.S.'s Strictest Frontier AI Law:** New York's Responsible AI Safety and Education (RAISE) Act became enforceable on January 1, 2027, requiring all frontier AI model developers (trained with more than 10²⁶ operations) to publish per-model transparency reports and report critical safety incidents to the state's new DIGIT office within 72 hours; large developers with over $500 million in annual revenue must also register and publish a frontier AI safety framework, with fines of up to $1 million for a first violation and $3 million for repeat offenses. *(Sources: [Aileron Daily](https://ailerondaily.com/new-yorks-raise-act-starts-january-1-giving-frontier-ai-developers-72-hours-to-report-critical-safety-incidents-but-attorney-general-penalties-target-only-large-ones), 2026-12-27; [CEA Digital Law](https://ceadigilaw.org/en/blog/new-yorks-raise-act-on-frontier-ai-takes-effect-on-1-january), 2026-12-27; [SDAD Writes](https://blog.sdad.pro/blog/new-york-raise-act-registration-january-2027), 2026-12-29)*
+
+- **Wave of U.S. State AI Laws Kick In on January 1:** Alongside the RAISE Act, Colorado's automated-decision law (SB 26-189) and Chatbot Safety Act (HB 26-1263), California's CCPA automated-decision rules and AI Transparency Act platform duties, and companion-chatbot disclosure laws in Washington, Oregon, Connecticut, and Rhode Island all took effect simultaneously, forming the broadest single-day expansion of U.S. AI consumer-protection law to date. *(Sources: [Moring AI](https://www.moring.ai/learn/ai-laws-january-2027), 2026-12-29; [Arrow AI](https://arrow-ai.us/blog/ai-laws-2027), 2026-12-29; [All AI Tool Hub](https://allaitoolhub.com/blog/what-changes-in-ai-on-january-1-2027-new-laws-prices-and-shutdowns), 2026-12-26)*
+
+- **Google Doubles Gemini 3.8 Flash and 3.6 Flash API Prices:** Google's introductory pricing on its Gemini 3.8 Flash and 3.6 Flash API tiers expired on December 31, with standard input costs rising from $0.75 to $1.50 per million tokens and output (including thinking tokens) from $3.75 to $7.50 — a 100% increase across all billing tiers including Batch, Flex, Priority, and cache reads — effective January 1, 2027. *(Sources: [Unicorn API](https://unicornapi.net/blog/google-doubles-gemini-3-8-and-3-6-flash-api-prices-january-1), 2026-12-27; [DEV Community (Deshu)](https://dev.to/deshu/gemini-api-price-doubles-jan-1-2027-migration-fixes-54b1), 2026-12-29; [VibeFix](https://vibefix.work/en/explore/gemini-3-8-flash-api-price-doubles-january-2027), 2026-12-30)*
+
+- **Nvidia Confirms 2-Trillion-Parameter Nemotron Flagship in Development for Late 2027:** Pretraining researcher George Grigorev disclosed at the NeurIPS Sydney conference that Nvidia is building a flagship open-weight Nemotron model with approximately 2 trillion total parameters and 100 billion active parameters per inference using a sparse Mixture-of-Experts architecture, targeting Nvidia's next-generation Vera Rubin hardware platform and aiming for roughly 6× inference throughput gains; no firm release date was given beyond "later in 2027." *(Sources: [BigGo Finance](https://finance.biggo.com/news/1b13a671-f453-41c8-b837-828c4b238d49), 2026-12-29; [Polylog News](https://polylog.news/ai/2026-12-30/nvidia-researcher-says-2-trillion-parameter-open-nemotron-is), 2026-12-30; [TL, DR Daily News](https://tldrdailynews.com/news/business/technology/nvidia-develops-2-trillion-parameter-nemotron-model-for-2027-launch-wxsq2ivk5), 2026-12-28)*
+
+- **CES 2027 Shapes Up as a Major Physical AI and Humanoid Robot Showcase:** The Consumer Electronics Show (January 6–9 in Las Vegas, with media days January 4–5) is set to feature Samsung's debut of two in-house humanoid robots — the industrial "Human Reference" (HR, 176 cm, powered by Nvidia Jetson Thor) and the agile research-focused "Humanoid Extreme" (HE) — alongside LG's bipedal CLOiD robot reveal, Nvidia's Physical AI Foundry sessions, AMD's 50+ AI technology showcase, Waymo's autonomous ride-hailing keynote, and Lenovo's Hybrid AI presentation inside the Las Vegas Sphere. *(Sources: [Korea JoongAng Daily](https://www.koreajoongangdaily.com/business/hands-legs-and-a-twist-koreas-humanoids-gear-up-for-ces-2027/13038328), 2026-12-28; [Yahoo Tech / CNET](https://tech.yahoo.com/general/breaking-news/article/ces-2027-ai-robots-tech-trends-and-everything-else-we-expect-this-year-in-las-vegas-154811144.html), 2026-12-30; [CryptoBriefing](https://cryptobriefing.com/nvidia-physical-ai-ces-2027-las-vegas), 2026-12-30)*
+
+- **Denmark Bans Non-Consensual AI Deepfakes Starting January 1:** Under Act No. 1302 amending the Danish Copyright Act, publishing realistic AI-generated imitations of a living person's appearance or a performer's act without consent became broadly prohibited in Denmark from January 1, 2027, with a 50-year post-mortem protection window and carve-outs for satire and parody that do not constitute harmful misinformation. *(Sources: [i10x News](https://i10x.ai/news/denmark-ai-deepfakes-consent-law-january-2027), 2026-12-30)*
+
+### Analysis
+
+January 1, 2027 marks a pivotal inflection point where AI governance shifts from aspiration to enforcement. The simultaneous activation of New York's RAISE Act, Colorado's automated-decision and chatbot laws, California's CCPA AI rules and Transparency Act platform duties, and companion-chatbot mandates in four additional states represents the largest coordinated expansion of U.S. state-level AI regulation in history — all on a single calendar day and all in the absence of any equivalent federal framework. For frontier labs like OpenAI, Anthropic, Google, and Meta, January 1 is no longer just a new year; it is a new legal environment with real fines, incident-reporting clocks (72 hours in New York), and mandatory public safety documentation. The contrast with the federal vacuum is sharp and is likely to intensify pressure on Congress to preempt or harmonize a growing patchwork of state laws.
+
+On the technology side, the themes of scale and physical AI dominate the opening days of 2027. Nvidia's disclosure of a 2-trillion-parameter Nemotron model — the largest open-weight model ever publicly confirmed to be in development — signals that the open-weights frontier, long trailing closed labs, is preparing a significant leap. Meanwhile, CES 2027 is shaping up as the moment humanoid robotics transitions from niche research demos to credible near-commercial products, with Samsung, LG, and Hyundai/Boston Dynamics all unveiling or previewing bipedal machines tuned for manufacturing and home environments. Anthropic's careful management of its next training run, with voluntary safety delays now formalized into a documented "cooling-off" protocol, illustrates the growing tension between competitive pressure and governance commitments at the frontier — a tension that will define the industry's credibility with regulators throughout the year ahead.
+
+### Sources
+- Aileron Daily: https://ailerondaily.com/new-yorks-raise-act-starts-january-1-giving-frontier-ai-developers-72-hours-to-report-critical-safety-incidents-but-attorney-general-penalties-target-only-large-ones (published 2026-12-27)
+- CEA Digital Law: https://ceadigilaw.org/en/blog/new-yorks-raise-act-on-frontier-ai-takes-effect-on-1-january (published 2026-12-27)
+- SDAD Writes: https://blog.sdad.pro/blog/new-york-raise-act-registration-january-2027 (published 2026-12-29)
+- Moring AI: https://www.moring.ai/learn/ai-laws-january-2027 (published 2026-12-29)
+- Arrow AI: https://arrow-ai.us/blog/ai-laws-2027 (published 2026-12-29)
+- All AI Tool Hub: https://allaitoolhub.com/blog/what-changes-in-ai-on-january-1-2027-new-laws-prices-and-shutdowns (published 2026-12-26)
+- Unicorn API: https://unicornapi.net/blog/google-doubles-gemini-3-8-and-3-6-flash-api-prices-january-1 (published 2026-12-27)
+- DEV Community (Deshu): https://dev.to/deshu/gemini-api-price-doubles-jan-1-2027-migration-fixes-54b1 (published 2026-12-29)
+- VibeFix: https://vibefix.work/en/explore/gemini-3-8-flash-api-price-doubles-january-2027 (published 2026-12-30)
+- BigGo Finance: https://finance.biggo.com/news/1b13a671-f453-41c8-b837-828c4b238d49 (published 2026-12-29)
+- Polylog News: https://polylog.news/ai/2026-12-30/nvidia-researcher-says-2-trillion-parameter-open-nemotron-is (published 2026-12-30)
+- TL, DR Daily News: https://tldrdailynews.com/news/business/technology/nvidia-develops-2-trillion-parameter-nemotron-model-for-2027-launch-wxsq2ivk5 (published 2026-12-28)
+- Korea JoongAng Daily: https://www.koreajoongangdaily.com/business/hands-legs-and-a-twist-koreas-humanoids-gear-up-for-ces-2027/13038328 (published 2026-12-28)
+- Yahoo Tech / CNET: https://tech.yahoo.com/general/breaking-news/article/ces-2027-ai-robots-tech-trends-and-everything-else-we-expect-this-year-in-las-vegas-154811144.html (published 2026-12-30)
+- CryptoBriefing: https://cryptobriefing.com/nvidia-physical-ai-ces-2027-las-vegas (published 2026-12-30)
+- i10x News: https://i10x.ai/news/denmark-ai-deepfakes-consent-law-january-2027 (published 2026-12-30)
+---
+
+<!-- ZH -->
+### 頭條新聞
+
+- **紐約RAISE法案正式生效，成為美國最嚴格的前沿AI法規：** 紐約州《負責任AI安全與教育法》（RAISE Act）於2027年1月1日起正式執行，要求所有訓練算力超過10²⁶次運算的前沿AI模型開發商在發布或重大更新時公布透明度報告，並須在72小時內向州金融服務廳下設的新監管辦公室DIGIT通報重大安全事故；年收入逾5億美元的大型開發商還必須完成登記註冊並公開前沿AI安全框架，首次違規最高罰款100萬美元，再犯最高罰300萬美元。*(來源：[Aileron Daily](https://ailerondaily.com/new-yorks-raise-act-starts-january-1-giving-frontier-ai-developers-72-hours-to-report-critical-safety-incidents-but-attorney-general-penalties-target-only-large-ones)，2026-12-27；[CEA Digital Law](https://ceadigilaw.org/en/blog/new-yorks-raise-act-on-frontier-ai-takes-effect-on-1-january)，2026-12-27；[SDAD Writes](https://blog.sdad.pro/blog/new-york-raise-act-registration-january-2027)，2026-12-29)*
+
+- **美國多州AI法規同日生效，創單日最大規模AI立法擴張：** 除RAISE法案外，科羅拉多州自動化決策法（SB 26-189）與聊天機器人安全法（HB 26-1263）、加州CCPA自動化決策規則與AI透明度法平台義務，以及華盛頓州、俄勒岡州、康涅狄格州、羅德島州的伴侶聊天機器人披露法規均於1月1日同步生效，形成迄今美國最大規模的單日AI消費者保護法規擴張。*(來源：[Moring AI](https://www.moring.ai/learn/ai-laws-january-2027)，2026-12-29；[Arrow AI](https://arrow-ai.us/blog/ai-laws-2027)，2026-12-29；[All AI Tool Hub](https://allaitoolhub.com/blog/what-changes-in-ai-on-january-1-2027-new-laws-prices-and-shutdowns)，2026-12-26)*
+
+- **谷歌Gemini 3.8 Flash與3.6 Flash API價格翻倍：** 谷歌對Gemini 3.8 Flash及3.6 Flash的優惠介紹期定價於2026年12月31日到期，自2027年1月1日起，標準輸入費用從每百萬token 0.75美元漲至1.50美元，輸出（含思考token）從3.75美元漲至7.50美元，Batch、Flex、Priority及快取讀取等所有計費層級均同步上調100%。*(來源：[Unicorn API](https://unicornapi.net/blog/google-doubles-gemini-3-8-and-3-6-flash-api-prices-january-1)，2026-12-27；[DEV Community (Deshu)](https://dev.to/deshu/gemini-api-price-doubles-jan-1-2027-migration-fixes-54b1)，2026-12-29；[VibeFix](https://vibefix.work/en/explore/gemini-3-8-flash-api-price-doubles-january-2027)，2026-12-30)*
+
+- **英偉達確認正在研發2萬億參數Nemotron旗艦模型，預計2027年底推出：** 英偉達預訓練研究員George Grigorev在NeurIPS悉尼大會期間披露，公司正在開發總參數量約2萬億、每次推理激活約1000億參數的稀疏混合專家（MoE）架構旗艦Nemotron開放權重模型，目標針對下一代Vera Rubin硬體平台，推理吞吐量提升約6倍；預計於2027年晚些時候發布，無確定具體日期。*(來源：[BigGo Finance](https://finance.biggo.com/news/1b13a671-f453-41c8-b837-828c4b238d49)，2026-12-29；[Polylog News](https://polylog.news/ai/2026-12-30/nvidia-researcher-says-2-trillion-parameter-open-nemotron-is)，2026-12-30；[TL, DR Daily News](https://tldrdailynews.com/news/business/technology/nvidia-develops-2-trillion-parameter-nemotron-model-for-2027-launch-wxsq2ivk5)，2026-12-28)*
+
+- **CES 2027將成為物理AI與人形機器人的最大展示舞台：** 消費電子展（1月6至9日，媒體日1月4至5日，美國拉斯維加斯）預計將見證三星首次公開兩款自研人形機器人——工業型「Human Reference」（HR，176公分，搭載英偉達Jetson Thor）及靈活研究型「Humanoid Extreme」（HE），同時LG將發布雙足步行機器人CLOiD，英偉達將舉辦物理AI Foundry工作坊，AMD展示逾50項AI技術進展，Waymo發表自動駕駛計程車主題演講，聯想則在拉斯維加斯球形場館發表混合AI策略。*(來源：[Korea JoongAng Daily](https://www.koreajoongangdaily.com/business/hands-legs-and-a-twist-koreas-humanoids-gear-up-for-ces-2027/13038328)，2026-12-28；[Yahoo Tech / CNET](https://tech.yahoo.com/general/breaking-news/article/ces-2027-ai-robots-tech-trends-and-everything-else-we-expect-this-year-in-las-vegas-154811144.html)，2026-12-30；[CryptoBriefing](https://cryptobriefing.com/nvidia-physical-ai-ces-2027-las-vegas)，2026-12-30)*
+
+- **丹麥AI深度偽造同意法規1月1日起生效：** 根據修訂丹麥著作權法的第1302號法令，自2027年1月1日起，在丹麥未經當事人同意公開發布對真實人物外貌或表演者演出進行AI仿真的深度偽造內容將被廣泛禁止，保護範圍延伸至逝世後50年，諷刺、戲仿及社會評論性質的內容在不構成嚴重危害的前提下可豁免。*(來源：[i10x News](https://i10x.ai/news/denmark-ai-deepfakes-consent-law-january-2027)，2026-12-30)*
+
+### 分析
+
+2027年1月1日標誌著AI治理從政策宣示正式轉向強制執行的關鍵轉捩點。紐約RAISE法案、科羅拉多自動化決策與聊天機器人法規、加州CCPA AI規則與透明度法平台義務，以及另外四州的伴侶聊天機器人披露規定在同一天同步生效，是美國歷史上規模最大的單日AI州法規擴張——而這一切均發生在聯邦層面尚無對等法律框架的背景之下。對OpenAI、Anthropic、Google、Meta等前沿實驗室而言，1月1日不再只是新年伊始，而是意味著真實罰款、72小時事故報告計時器與強制公開安全文件的全新法律環境。各州法規的零散化趨勢也將持續加大國會統一立法或聯邦預占的壓力。
+
+在技術面，「規模擴張」與「物理AI」是2027年開局的核心主題。英偉達披露2萬億參數Nemotron模型，是迄今公開確認在研的最大開放權重模型，意味著開放模型陣營正在醞釀對閉源前沿的一次重大反攻。與此同時，CES 2027儼然成為人形機器人從小眾研究原型邁向準商業產品的歷史性舞台，三星、LG與現代/波士頓動力均將展示或預告面向製造業及家庭環境的雙足機器人。Anthropic對下一輪訓練的審慎管理——將自願延遲正式制度化為記錄在案的「冷卻期」協議——則生動呈現了前沿競爭壓力與治理承諾之間日趨緊張的張力，這一張力將在整個2027年持續考驗AI產業在監管機構面前的公信力。
+
+### 來源
+- Aileron Daily: https://ailerondaily.com/new-yorks-raise-act-starts-january-1-giving-frontier-ai-developers-72-hours-to-report-critical-safety-incidents-but-attorney-general-penalties-target-only-large-ones (published 2026-12-27)
+- CEA Digital Law: https://ceadigilaw.org/en/blog/new-yorks-raise-act-on-frontier-ai-takes-effect-on-1-january (published 2026-12-27)
+- SDAD Writes: https://blog.sdad.pro/blog/new-york-raise-act-registration-january-2027 (published 2026-12-29)
+- Moring AI: https://www.moring.ai/learn/ai-laws-january-2027 (published 2026-12-29)
+- Arrow AI: https://arrow-ai.us/blog/ai-laws-2027 (published 2026-12-29)
+- All AI Tool Hub: https://allaitoolhub.com/blog/what-changes-in-ai-on-january-1-2027-new-laws-prices-and-shutdowns (published 2026-12-26)
+- Unicorn API: https://unicornapi.net/blog/google-doubles-gemini-3-8-and-3-6-flash-api-prices-january-1 (published 2026-12-27)
+- DEV Community (Deshu): https://dev.to/deshu/gemini-api-price-doubles-jan-1-2027-migration-fixes-54b1 (published 2026-12-29)
+- VibeFix: https://vibefix.work/en/explore/gemini-3-8-flash-api-price-doubles-january-2027 (published 2026-12-30)
+- BigGo Finance: https://finance.biggo.com/news/1b13a671-f453-41c8-b837-828c4b238d49 (published 2026-12-29)
+- Polylog News: https://polylog.news/ai/2026-12-30/nvidia-researcher-says-2-trillion-parameter-open-nemotron-is (published 2026-12-30)
+- TL, DR Daily News: https://tldrdailynews.com/news/business/technology/nvidia-develops-2-trillion-parameter-nemotron-model-for-2027-launch-wxsq2ivk5 (published 2026-12-28)
+- Korea JoongAng Daily: https://www.koreajoongangdaily.com/business/hands-legs-and-a-twist-koreas-humanoids-gear-up-for-ces-2027/13038328 (published 2026-12-28)
+- Yahoo Tech / CNET: https://tech.yahoo.com/general/breaking-news/article/ces-2027-ai-robots-tech-trends-and-everything-else-we-expect-this-year-in-las-vegas-154811144.html (published 2026-12-30)
+- CryptoBriefing: https://cryptobriefing.com/nvidia-physical-ai-ces-2027-las-vegas (published 2026-12-30)
+- i10x News: https://i10x.ai/news/denmark-ai-deepfakes-consent-law-january-2027 (published 2026-12-30)
+
