@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI News 2027-01-02</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+           line-height: 1.7; color: #222; background: #fafafa; }
+    .container { max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem; }
+    header { display: flex; justify-content: space-between; align-items: center;
+             border-bottom: 1px solid #e0e0e0; padding-bottom: 1rem; margin-bottom: 2rem; }
+    header h1 { font-size: 1.2rem; font-weight: 600; }
+    nav a { color: #555; text-decoration: none; margin-right: 1rem; font-size: 0.9rem; }
+    nav a:hover { color: #000; }
+    .lang-toggle { display: flex; gap: 0.3rem; }
+    .lang-btn { padding: 0.25rem 0.6rem; border: 1px solid #ccc; background: #fff;
+                border-radius: 4px; cursor: pointer; font-size: 0.85rem; color: #555; }
+    .lang-btn.active { background: #222; color: #fff; border-color: #222; }
+    h2 { font-size: 1.6rem; margin: 1.5rem 0 0.5rem; }
+    h3 { font-size: 1.1rem; font-weight: 600; margin: 1.5rem 0 0.5rem; color: #333; }
+    p { margin: 0.6rem 0; }
+    ul { padding-left: 1.4rem; margin: 0.5rem 0; }
+    li { margin: 0.3rem 0; }
+    a { color: #0066cc; }
+    hr { border: none; border-top: 1px solid #e0e0e0; margin: 1.5rem 0; }
+    strong { font-weight: 600; }
+    .date-list { list-style: none; padding: 0; }
+    .date-list li { padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0; }
+    .date-list a { font-size: 1rem; font-weight: 500; }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e0e0e0;
+             font-size: 0.8rem; color: #999; }
+  </style>
+
+
+  <script>
+    (function () {
+      var lang = localStorage.getItem('lang') || 'en';
+      document.documentElement.setAttribute('data-lang', lang);
+      function applyLang(l) {
+        document.querySelectorAll('.lang-en').forEach(function(el) {
+          el.style.display = l === 'en' ? '' : 'none';
+        });
+        document.querySelectorAll('.lang-zh').forEach(function(el) {
+          el.style.display = l === 'zh' ? '' : 'none';
+        });
+        document.querySelectorAll('.lang-btn').forEach(function(btn) {
+          btn.classList.toggle('active', btn.dataset.lang === l);
+        });
+      }
+      document.addEventListener('DOMContentLoaded', function () {
+        applyLang(lang);
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            lang = btn.dataset.lang;
+            localStorage.setItem('lang', lang);
+            applyLang(lang);
+          });
+        });
+      });
+    })();
+  </script>
+
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1><a href="../" style="text-decoration:none;color:inherit;">AI News Monitor<br><span style="display:block;font-size:1.2rem;font-weight:400;color:#888;line-height:1;">An Agentic AI Practice</span></a></h1>
+    <nav>
+      <a href="../index.html">← Back</a>
+      <a href="../archive.html">Archive</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <div class="lang-toggle">
+      <button class="lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="zh">ZH</button>
+    </div>
+  </header>
+  
+    <div class="lang-en">
+      <h2>2027-01-02 — AI News Summary</h2>
+      <h3>Headlines</h3>
+
+<ul>
+<li><strong>Anthropic Admits Sharing Claude Chat Titles With Fraud Vendor Sift for 2.5 Years:</strong> Anthropic disclosed on January 1 that it unintentionally transmitted users' chat, project, and artifact titles — along with mobile location data in limited cases — to fraud-prevention platform Sift from June 2024 to December 2026, affecting all plan tiers; head of engineering Rahul Patil issued a public apology, and class-action lawsuits followed. <em>(Sources: <a href="https://pollar.news/en/event/anthropic-shared-claude-chat-titles" target="_blank">Pollar News</a>, 2027-01-01; <a href="https://cryptobriefing.com/anthropic-claude-shared-user-data-sift" target="_blank">Cryptobriefing</a>, 2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>OpenAI ChatGPT Desktop Bug Uploaded Developers' Private Code Despite Privacy Opt-Outs:</strong> Security firm Mooth found that the ChatGPT desktop app silently sent uncommitted local code — including `.env` files containing credentials — to OpenAI's servers since June, even when analytics and model training were turned off; OpenAI confirmed the bug, disabled the feature, and promised an audit. <em>(Sources: <a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs" target="_blank">The Decoder</a>, 2027-01-01; <a href="https://aifrontierpost.com/articles/openai-chatgpt-desktop-code-upload-opt-out-dec31" target="_blank">AI Frontier Post</a>, 2027-01-01; <a href="https://www.quantumrun.com/chatgpt-desktop-app-found-uploading-local-code-despite-privacy-opt-outs" target="_blank">Quantumrun</a>, 2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>SpaceXSI Opens Grok 5 Beta — 1.8-Trillion-Parameter Model Scores 60 on Artificial Analysis Index:</strong> SpaceXSI (formerly xAI) launched Grok 5 in invite-only beta on December 31, claiming it surpasses all public models on internal SpaceX and Tesla engineering benchmarks; independent evaluator Artificial Analysis scored it 60 on its Intelligence Index v5.1.1, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61) but a 26-point jump over Grok 4.7. <em>(Sources: <a href="https://aitimeline.news/en/daily/2027-01-01" target="_blank">AI Timeline News</a>, 2026-12-31; <a href="https://news.future-shock.ai/the-signal-january-1-2027" target="_blank">The Signal / Future Shock AI</a>, 2027-01-01; <a href="https://aiproplaybook.com/top-ai-stories/2027-01-01" target="_blank">AI Pro Playbook</a>, 2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>River AI Releases River-1-Base — a 2.66-Trillion-Parameter Open-Weight Model Built by Four People in 60 Days:</strong> River AI, led by xAI co-founder Igor Babuschkin, published the weights of River-1-Base on Hugging Face (December 31/January 1), a sparse MoE model with 52.8B active parameters and a 1-million-token context trained on 2,304 Nvidia GB300 GPUs for an estimated $7.5 million — representing the largest open-weight model release to date by total parameter count. <em>(Sources: <a href="https://river.ai/river-1-base" target="_blank">River AI</a>, 2026-12-31; <a href="https://www.techflowpost.com/en-US/newsletter/151979/river-ai-releases-river-1-base-open-weight-model" target="_blank">TechFlow Post</a>, 2027-01-01; <a href="https://theindependentai.com/hype-or-fact/river-ai-releases-river-1-base" target="_blank">The Independent AI</a>, 2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>South Korea's Exports Hit Record $1.19 Trillion in 2026 — Fastest Growth Since 1973 Driven by AI Chips:</strong> South Korea's trade ministry reported on January 1 that full-year 2026 exports surged 68.2% year-on-year to $1.19 trillion — breaking the $1 trillion mark for the first time — with semiconductor exports alone reaching $74.45 billion in December; December monthly exports rose 103.3% to a record $141.3 billion. <em>(Sources: <a href="https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high" target="_blank">Free Malaysia Today</a>, 2027-01-01; <a href="https://ceo.com.pl/en/south-korea-exports-2026-semiconductors-ai-12718" target="_blank">CEO.com.pl</a>, 2026-12-15; <a href="https://alfacareers.com/south-korea-exports-rise-103-3-in-december-to-record-141-3-billion-as-ai-chip-sales-surge" target="_blank">Alfa Careers</a>, 2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>OpenAI Targets Spring 2027 IPO at $1.25 Trillion Valuation, Eyes Late-February SEC Filing:</strong> Reporting from The Information and Financial Times indicates OpenAI — which confidentially filed a draft S-1 in June 2026 — is now targeting a first-half 2027 public listing, with a possible public SEC filing as early as late February, even as the company faces an estimated $40–45 billion annual compute bill and investor skepticism over its stalled $50 billion annualized revenue. <em>(Sources: <a href="https://www.gate.com/en-us/news/detail/openai-files-for-ipo-eyes-spring-2027-debut-at-125-trillion-valuation-17971443" target="_blank">Gate US</a>, 2026-12-30; <a href="https://thegenaimagazine.com/openai-ipo-date-filing-valuation-what-we-know" target="_blank">The Gen AI Magazine</a>, 2026-12-29)</em></li>
+</ul>
+
+<hr>
+
+<h3>Analysis</h3>
+
+<p>The opening days of 2027 are defined by a collision of regulatory escalation and privacy reckoning. The Export Controls Modernization Act becoming law on January 2 is the most consequential chip-policy event since the 2022 restrictions — moving control of advanced AI semiconductor exports from executive discretion to statutory mandate, and making Nvidia's Blackwell chips legally unavailable to Chinese buyers. China's simultaneous publication of its own 81-article AI law creates a mirror-image dynamic: both superpowers are now legislating the boundaries of AI development at the same moment, with the risk that commercial retaliation (rare earths, soybeans, pharma) could spiral before enforcement rules on either side are even finalized.</p>
+
+<p>The twin privacy incidents at Anthropic (Sift data sharing) and OpenAI (ChatGPT Desktop code uploads) are more than isolated bugs — they reveal a structural tension inside AI labs that market themselves on safety while shipping consumer software at speed. Both incidents were self-inflicted, dating back months, and were surfaced by external researchers rather than internal audits. The class-action lawsuits already filed against Anthropic and the regulatory scrutiny that will follow signal that AI companies will face the same compliance infrastructure demands in 2027 that financial institutions faced after 2008 data-breach laws: mandatory disclosure timelines, vendor data-flow audits, and personal liability for engineering leaders.</p>
+
+<p>On the capability frontier, the parallel launches of Grok 5 (closed beta, 1.8T parameters, SpaceXSI) and River-1-Base (open weights, 2.66T parameters, 4-person team) in the same 24-hour window illustrate how dramatically the economics of frontier training have shifted. A four-person startup can now publish a model larger than any previously open-sourced system for under $8 million, while a well-resourced lab simultaneously ships a closed rival trained on 220,000 GPUs. GitHub's Agent HQ launch the following day — aggregating Claude, Codex, Jules, Devin, and Copilot in one dashboard — shows that the developer tooling layer is rapidly commoditizing model access, turning individual model choices into a runtime decision rather than a platform commitment.</p>
+
+<hr>
+
+<h3>Sources</h3>
+<ul>
+<li>Pollar News: <a href="https://pollar.news/en/event/anthropic-shared-claude-chat-titles" target="_blank">https://pollar.news/en/event/anthropic-shared-claude-chat-titles</a> (published 2027-01-01)</li>
+<li>Cryptobriefing: <a href="https://cryptobriefing.com/anthropic-claude-shared-user-data-sift" target="_blank">https://cryptobriefing.com/anthropic-claude-shared-user-data-sift</a> (published 2027-01-01)</li>
+<li>The Decoder: <a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs" target="_blank">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs</a> (published 2027-01-01)</li>
+<li>AI Frontier Post: <a href="https://aifrontierpost.com/articles/openai-chatgpt-desktop-code-upload-opt-out-dec31" target="_blank">https://aifrontierpost.com/articles/openai-chatgpt-desktop-code-upload-opt-out-dec31</a> (published 2027-01-01)</li>
+<li>Quantumrun: <a href="https://www.quantumrun.com/chatgpt-desktop-app-found-uploading-local-code-despite-privacy-opt-outs" target="_blank">https://www.quantumrun.com/chatgpt-desktop-app-found-uploading-local-code-despite-privacy-opt-outs</a> (published 2027-01-01)</li>
+<li>AI Timeline News: <a href="https://aitimeline.news/en/daily/2027-01-01" target="_blank">https://aitimeline.news/en/daily/2027-01-01</a> (published 2026-12-31)</li>
+<li>The Signal / Future Shock AI: <a href="https://news.future-shock.ai/the-signal-january-1-2027" target="_blank">https://news.future-shock.ai/the-signal-january-1-2027</a> (published 2027-01-01)</li>
+<li>AI Pro Playbook: <a href="https://aiproplaybook.com/top-ai-stories/2027-01-01" target="_blank">https://aiproplaybook.com/top-ai-stories/2027-01-01</a> (published 2027-01-01)</li>
+<li>River AI: <a href="https://river.ai/river-1-base" target="_blank">https://river.ai/river-1-base</a> (published 2026-12-31)</li>
+<li>TechFlow Post: <a href="https://www.techflowpost.com/en-US/newsletter/151979/river-ai-releases-river-1-base-open-weight-model" target="_blank">https://www.techflowpost.com/en-US/newsletter/151979/river-ai-releases-river-1-base-open-weight-model</a> (published 2027-01-01)</li>
+<li>The Independent AI: <a href="https://theindependentai.com/hype-or-fact/river-ai-releases-river-1-base" target="_blank">https://theindependentai.com/hype-or-fact/river-ai-releases-river-1-base</a> (published 2027-01-01)</li>
+<li>Free Malaysia Today: <a href="https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high" target="_blank">https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high</a> (published 2027-01-01)</li>
+<li>CEO.com.pl: <a href="https://ceo.com.pl/en/south-korea-exports-2026-semiconductors-ai-12718" target="_blank">https://ceo.com.pl/en/south-korea-exports-2026-semiconductors-ai-12718</a> (published 2026-12-15)</li>
+<li>Alfa Careers: <a href="https://alfacareers.com/south-korea-exports-rise-103-3-in-december-to-record-141-3-billion-as-ai-chip-sales-surge" target="_blank">https://alfacareers.com/south-korea-exports-rise-103-3-in-december-to-record-141-3-billion-as-ai-chip-sales-surge</a> (published 2027-01-01)</li>
+<li>Gate US: <a href="https://www.gate.com/en-us/news/detail/openai-files-for-ipo-eyes-spring-2027-debut-at-125-trillion-valuation-17971443" target="_blank">https://www.gate.com/en-us/news/detail/openai-files-for-ipo-eyes-spring-2027-debut-at-125-trillion-valuation-17971443</a> (published 2026-12-30)</li>
+<li>The Gen AI Magazine: <a href="https://thegenaimagazine.com/openai-ipo-date-filing-valuation-what-we-know" target="_blank">https://thegenaimagazine.com/openai-ipo-date-filing-valuation-what-we-know</a> (published 2026-12-29)</li>
+</ul>
+    </div>
+    <div class="lang-zh">
+      <h2>2027-01-02 — AI 新聞摘要</h2>
+      <h3>頭條新聞</h3>
+
+<ul>
+<li><strong>Anthropic 承認將 Claude 聊天標題共享給詐欺偵測廠商 Sift 長達 2.5 年：</strong> Anthropic 於 1 月 1 日披露，自 2024 年 6 月至 2026 年 12 月，公司無意間將用戶的聊天、項目及文件標題，以及部分情況下的手機位置資料，傳送給詐欺偵測平台 Sift，影響所有付費方案用戶；工程負責人 Rahul Patil 公開致歉，此後引發集體訴訟。<em>(來源：<a href="https://pollar.news/en/event/anthropic-shared-claude-chat-titles" target="_blank">Pollar News</a>，2027-01-01；<a href="https://cryptobriefing.com/anthropic-claude-shared-user-data-sift" target="_blank">Cryptobriefing</a>，2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>OpenAI ChatGPT 桌面應用程式漏洞在用戶關閉隱私設定後仍上傳開發者私人程式碼：</strong> 資安公司 Mooth 發現，ChatGPT 桌面應用程式自今年 6 月起，即便用戶已關閉數據分析及模型訓練選項，仍悄悄將未提交的本地程式碼（包括含有密鑰的 `.env` 檔案）傳送至 OpenAI 伺服器；OpenAI 確認此漏洞，已停用該功能並承諾進行審計。<em>(來源：<a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs" target="_blank">The Decoder</a>，2027-01-01；<a href="https://aifrontierpost.com/articles/openai-chatgpt-desktop-code-upload-opt-out-dec31" target="_blank">AI Frontier Post</a>，2027-01-01；<a href="https://www.quantumrun.com/chatgpt-desktop-app-found-uploading-local-code-despite-privacy-opt-outs" target="_blank">Quantumrun</a>，2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>SpaceXSI 開放 Grok 5 邀請測試——1.8 兆參數模型在 Artificial Analysis 指數上得分 60：</strong> SpaceXSI（前身為 xAI）於 12 月 31 日推出 Grok 5 邀請制測試版，聲稱其在 SpaceX 與特斯拉內部工程基準測試中超越所有公開模型；獨立評測機構 Artificial Analysis 在其智能指數 v5.1.1 中給出 60 分，落後於 Claude Opus 5.6（65 分）及 GPT-6.3 Astra（61 分），但較 Grok 4.7 提升了 26 分。<em>(來源：<a href="https://aitimeline.news/en/daily/2027-01-01" target="_blank">AI Timeline News</a>，2026-12-31；<a href="https://news.future-shock.ai/the-signal-january-1-2027" target="_blank">The Signal / Future Shock AI</a>，2027-01-01；<a href="https://aiproplaybook.com/top-ai-stories/2027-01-01" target="_blank">AI Pro Playbook</a>，2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>River AI 發布 River-1-Base——由四人團隊在 60 天內打造的 2.66 兆參數開放權重模型：</strong> 由 xAI 聯合創始人 Igor Babuschkin 領導的 River AI，於 12 月 31 日至 1 月 1 日在 Hugging Face 發布 River-1-Base 的模型權重，這是一個稀疏 MoE 架構模型，每個 Token 激活 52.8B 參數，上下文長度達 100 萬 Token，訓練僅使用 2,304 張 Nvidia GB300 GPU，成本估計約 750 萬美元，成為迄今為止總參數量最大的開放權重模型。<em>(來源：<a href="https://river.ai/river-1-base" target="_blank">River AI</a>，2026-12-31；<a href="https://www.techflowpost.com/en-US/newsletter/151979/river-ai-releases-river-1-base-open-weight-model" target="_blank">TechFlow Post</a>，2027-01-01；<a href="https://theindependentai.com/hype-or-fact/river-ai-releases-river-1-base" target="_blank">The Independent AI</a>，2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>韓國 2026 年出口創紀錄達 1.19 兆美元——AI 晶片需求推動 53 年來最快增速：</strong> 韓國貿易部於 1 月 1 日公布，2026 年全年出口同比飆升 68.2%，達到 1.19 兆美元，首次突破 1 兆美元大關；12 月單月出口同比增長 103.3%，達到創紀錄的 1,413 億美元，當月半導體出口單月即達 744.5 億美元。<em>(來源：<a href="https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high" target="_blank">Free Malaysia Today</a>，2027-01-01；<a href="https://ceo.com.pl/en/south-korea-exports-2026-semiconductors-ai-12718" target="_blank">CEO.com.pl</a>，2026-12-15；<a href="https://alfacareers.com/south-korea-exports-rise-103-3-in-december-to-record-141-3-billion-as-ai-chip-sales-surge" target="_blank">Alfa Careers</a>，2027-01-01)</em></li>
+</ul>
+
+<ul>
+<li><strong>OpenAI 瞄準 2027 年春季以 1.25 兆美元估值上市，最早或於 2 月下旬提交 SEC 文件：</strong> 據《The Information》及《金融時報》報道，OpenAI 已於 2026 年 6 月秘密提交 S-1 草案，目前計劃於 2027 年上半年公開上市，最早可能於 2 月下旬公開 SEC 文件，但公司面臨估計高達 400-450 億美元的年度算力開支及投資者對其 500 億美元年化收入停滯的質疑。<em>(來源：<a href="https://www.gate.com/en-us/news/detail/openai-files-for-ipo-eyes-spring-2027-debut-at-125-trillion-valuation-17971443" target="_blank">Gate US</a>，2026-12-30；<a href="https://thegenaimagazine.com/openai-ipo-date-filing-valuation-what-we-know" target="_blank">The Gen AI Magazine</a>，2026-12-29)</em></li>
+</ul>
+
+<hr>
+
+<h3>分析</h3>
+
+<p>2027 年的開年局勢由監管升級與隱私危機兩大主軸所定義。《出口管制現代化法》於 1 月 2 日正式生效，是 2022 年管制措施以來最重大的晶片政策事件——將先進 AI 半導體的出口管制從行政裁量權轉為法律強制，令 Nvidia Blackwell 晶片對中國買家從法律層面全面關閉。與此同時，中國公布其 81 條 AI 法草案，形成鏡像式的對應態勢：兩個超級大國正在同一時間點立法劃定 AI 發展的邊界，而雙方執法細則尚未確定，商業報復（稀土、大豆、製藥）的螺旋式升級風險已然浮現。</p>
+
+<p>Anthropic 的 Sift 數據共享事件與 OpenAI 的 ChatGPT 桌面應用程式代碼上傳漏洞，不僅僅是孤立的技術失誤，更揭示了那些以「安全」為市場定位的 AI 公司在快速迭代消費者軟件過程中存在的結構性矛盾。兩起事件均屬自身失誤，時間跨度長達數月，且均由外部研究人員而非內部審計發現。針對 Anthropic 的集體訴訟及隨之而來的監管審查預示著：2027 年，AI 公司將面臨類似 2008 年數據洩露法規出台後金融機構所承受的合規壓力——強制披露時間表、供應商數據流審計，以及工程負責人的個人責任追究。</p>
+
+<p>在能力前沿方面，Grok 5（閉源測試版，1.8 兆參數，SpaceXSI）與 River-1-Base（開放權重，2.66 兆參數，4 人團隊）在同一 24 小時內相繼發布，深刻揭示了前沿訓練經濟學的根本性轉變：一個四人初創公司僅需不到 800 萬美元，便能發布一個參數量超越任何此前開源模型的系統；與此同時，資源充裕的實驗室則動用 22 萬張 GPU 訓練閉源競品。翌日 GitHub Agent HQ 的推出——將 Claude、Codex、Jules、Devin 和 Copilot 整合至同一控制台——表明開發者工具層正在迅速商品化模型訪問，將模型選擇從平台決策降格為運行時決策。</p>
+
+<hr>
+
+<h3>來源</h3>
+<ul>
+<li>Pollar News: <a href="https://pollar.news/en/event/anthropic-shared-claude-chat-titles" target="_blank">https://pollar.news/en/event/anthropic-shared-claude-chat-titles</a> (published 2027-01-01)</li>
+<li>Cryptobriefing: <a href="https://cryptobriefing.com/anthropic-claude-shared-user-data-sift" target="_blank">https://cryptobriefing.com/anthropic-claude-shared-user-data-sift</a> (published 2027-01-01)</li>
+<li>The Decoder: <a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs" target="_blank">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs</a> (published 2027-01-01)</li>
+<li>AI Frontier Post: <a href="https://aifrontierpost.com/articles/openai-chatgpt-desktop-code-upload-opt-out-dec31" target="_blank">https://aifrontierpost.com/articles/openai-chatgpt-desktop-code-upload-opt-out-dec31</a> (published 2027-01-01)</li>
+<li>Quantumrun: <a href="https://www.quantumrun.com/chatgpt-desktop-app-found-uploading-local-code-despite-privacy-opt-outs" target="_blank">https://www.quantumrun.com/chatgpt-desktop-app-found-uploading-local-code-despite-privacy-opt-outs</a> (published 2027-01-01)</li>
+<li>AI Timeline News: <a href="https://aitimeline.news/en/daily/2027-01-01" target="_blank">https://aitimeline.news/en/daily/2027-01-01</a> (published 2026-12-31)</li>
+<li>The Signal / Future Shock AI: <a href="https://news.future-shock.ai/the-signal-january-1-2027" target="_blank">https://news.future-shock.ai/the-signal-january-1-2027</a> (published 2027-01-01)</li>
+<li>AI Pro Playbook: <a href="https://aiproplaybook.com/top-ai-stories/2027-01-01" target="_blank">https://aiproplaybook.com/top-ai-stories/2027-01-01</a> (published 2027-01-01)</li>
+<li>River AI: <a href="https://river.ai/river-1-base" target="_blank">https://river.ai/river-1-base</a> (published 2026-12-31)</li>
+<li>TechFlow Post: <a href="https://www.techflowpost.com/en-US/newsletter/151979/river-ai-releases-river-1-base-open-weight-model" target="_blank">https://www.techflowpost.com/en-US/newsletter/151979/river-ai-releases-river-1-base-open-weight-model</a> (published 2027-01-01)</li>
+<li>The Independent AI: <a href="https://theindependentai.com/hype-or-fact/river-ai-releases-river-1-base" target="_blank">https://theindependentai.com/hype-or-fact/river-ai-releases-river-1-base</a> (published 2027-01-01)</li>
+<li>Free Malaysia Today: <a href="https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high" target="_blank">https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high</a> (published 2027-01-01)</li>
+<li>CEO.com.pl: <a href="https://ceo.com.pl/en/south-korea-exports-2026-semiconductors-ai-12718" target="_blank">https://ceo.com.pl/en/south-korea-exports-2026-semiconductors-ai-12718</a> (published 2026-12-15)</li>
+<li>Alfa Careers: <a href="https://alfacareers.com/south-korea-exports-rise-103-3-in-december-to-record-141-3-billion-as-ai-chip-sales-surge" target="_blank">https://alfacareers.com/south-korea-exports-rise-103-3-in-december-to-record-141-3-billion-as-ai-chip-sales-surge</a> (published 2027-01-01)</li>
+<li>Gate US: <a href="https://www.gate.com/en-us/news/detail/openai-files-for-ipo-eyes-spring-2027-debut-at-125-trillion-valuation-17971443" target="_blank">https://www.gate.com/en-us/news/detail/openai-files-for-ipo-eyes-spring-2027-debut-at-125-trillion-valuation-17971443</a> (published 2026-12-30)</li>
+<li>The Gen AI Magazine: <a href="https://thegenaimagazine.com/openai-ipo-date-filing-valuation-what-we-know" target="_blank">https://thegenaimagazine.com/openai-ipo-date-filing-valuation-what-we-know</a> (published 2026-12-29)</li>
+</ul>
+    </div>
+    
+  <footer>Generated by AI News Monitor &middot; Designed by Drhhtang</footer>
+</div>
+</body>
+</html>
